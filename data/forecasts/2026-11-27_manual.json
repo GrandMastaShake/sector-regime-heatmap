@@ -1,0 +1,755 @@
+{
+  "generated_at_utc": "2026-11-30T03:22:24.125784+00:00",
+  "source_input": "data/inputs/2026-11-27_manual.json",
+  "as_of_date": "2026-11-27",
+  "run_type": "manual",
+  "weights": {
+    "day": {
+      "regime_fit": 0.2,
+      "breadth": 0.25,
+      "relative_momentum": 0.25,
+      "volume_confirmation": 0.2,
+      "macro_catalyst": 0.1,
+      "risk_penalty_max": 0.05
+    },
+    "week": {
+      "regime_fit": 0.35,
+      "breadth": 0.2,
+      "relative_momentum": 0.2,
+      "volume_confirmation": 0.15,
+      "macro_catalyst": 0.1,
+      "risk_penalty_max": 0.05
+    },
+    "month": {
+      "regime_fit": 0.45,
+      "breadth": 0.15,
+      "relative_momentum": 0.15,
+      "volume_confirmation": 0.1,
+      "macro_catalyst": 0.15,
+      "risk_penalty_max": 0.05
+    }
+  },
+  "bands": {
+    "favorable": 70,
+    "constructive": 55,
+    "neutral": 45,
+    "unfavorable": 30,
+    "defensive": 0
+  },
+  "regime": {
+    "label": "Hiking cycle, December hike ~95-99 pct priced -- equities repaired on the tape (SPY +5.58 pct, 63.5 pct of members over the 50-day) while credit widened (HY OAS 377, HY-IG 278); the pre-registered -10 pct forward-test trigger fired on the 2026-11-20 close and its diagnosis is owed; the 10Y held under 5.00 pct a second Friday; payrolls Dec 4 into the Dec 9 FOMC; archetype-1 label retained in name only pending taxonomy review",
+    "confidence": "low",
+    "evidence": [
+      "FORWARD-TEST TRIGGER FIRED: episode start SPY 634.09 (2026-03-27); the 2026-11-20 close 689.81 was -11.40 pct from the 778.57 peak (2026-10-09), through the 700.71 trigger; the 2026-11-27 close 728.32 (+14.86 pct from start) is -6.45 pct from peak and 27.61 above the trigger. The recovery does not retire the trigger; the mechanism diagnosis is still owed (docs/audits/2026-11-29.md; macro/facts.json cross_asset). The 10-23 forecast carried 779.09 (2026-10-06) as the peak; the audit's 778.57 is used here and the basis difference is open.",
+      "Policy unchanged and priced: fed funds 3.75-4.00 pct, stance Hike; held Oct 28; December hike ~95 pct (CME via AP, Nov 18), later reports near 99 pct; FOMC Dec 8-9 (macro/facts.json policy; wiki/synthesis.md Section 3).",
+      "Rates: 10Y 4.936 pct, its second Friday under 5.00 pct, held through a 5.6 pct equity rally; 5Y 4.746, 3M 4.153, 10Y-3M +78; real 10Y ~2.79 pct; three desks acted on it (macro/facts.json rates; wiki/synthesis.md Section 3 and 4).",
+      "The data took the growth scare back: Q3 GDP revised to 4.3 pct, Conference Board 103.3, claims 189K, core capex orders +1.2 pct, new home sales +14.2 pct; core PCE +0.3 pct M/M, 3.3 pct Y/Y (wiki/synthesis.md Section 3; wiki/economic-calendar.md).",
+      "Breadth repaired: 63.5 pct of S&P members over the 50-day (from 42.7), 59.5 pct over the 200-day, new lows zero Friday; RSP +5.27 pct; 12 of 12 sector funds up, 7 of 12 over their 50-day (wiki/canary-watch.md MARKET BREADTH; wiki/synthesis.md Section 2).",
+      "Last week's losers led: SMH +10.0, XLB +7.88, XLK +7.48, XLC +7.45 pct; shelters lagged (XLU +2.44, XLP +2.45, XLE +1.92) though XLP made a 52-week closing high (macro/facts.json sector_etf; wiki/synthesis.md Section 2).",
+      "Volatility eased but not to green: VIX 23.81 (-33.7 pct W/W), over 20 every session; VIX/VIX3M 1.000 after three sessions of backwardation; VVIX 107.84 (macro/facts.json volatility; wiki/canary-watch.md VOLATILITY REGIME).",
+      "Canary Watch HIGH CAUTION (down from ELEVATED): 'equities repaired, credit did not'; two of four strict criteria met (VIX > 20, HY-IG > 250 and widening) (wiki/canary-watch.md Overall Assessment).",
+      "Cycle 8 follows four skipped weeks: there are no 2026-10-30, 11-06, 11-13 or 11-20 forecasts, so the carry-forward set is taken from 2026-10-23, five weeks old, and re-checked against the 2026-11-30 snapshot (data/forecasts/2026-10-23_manual.json).",
+      "CLEAN EX-ANTE RUN: judgment proposed Sun 2026-11-29 ~11:30 ET from the Fri 2026-11-27 close and approved by the owner as drafted Sun 2026-11-29 ~22:20 ET, before the Mon 2026-11-30 open; zero week-horizon and zero month-horizon sessions had traded. Sunday's OPEC+ ministerial is not in the pinned snapshot and was not consulted."
+    ],
+    "disconfirming_evidence": [
+      "THE PRE-REGISTERED RE-EXAMINATION TRIGGER HAS FIRED (2026-09-16: priced hike delivered, 10Y close above 5.00 pct). The archetype-1 label is retained in name only pending a taxonomy review against the 44-episode set. Carried forward from 2026-09-18, unchanged.",
+      "THE FORWARD-TEST MECHANICAL TRIGGER HAS FIRED (2026-11-20 close, -11.40 pct). A recovery to -6.45 pct does not retire it; until the mechanism diagnosis is written, every regime call in this cycle rests on an episode whose own exit rule has been hit (docs/audits/2026-11-29.md). New.",
+      "CREDIT VS EQUITIES -- STRENGTHENED. HY OAS 377 (+25 bps), HY-IG 278 (eighth print over 250), CCC 1,417, EM 202, all wider in a 5.6 pct up week: 'the opposite of what a durable bottom does'; Friday's print posts Monday (wiki/canary-watch.md CREDIT SPREADS; wiki/synthesis.md Section 4). Carried forward from 'credit -- the trigger crossed' and strengthened.",
+      "THE RATES OBJECTION -- MODIFIED. Archetype 1 requires stable-to-easing rates. The Fed is hiking with December ~95-99 pct priced; the 10Y is under 5.00 pct a second Friday, but payrolls over 150K with AHE >= +0.4 pct puts it back over 5.00 pct in one session (macro/facts.json; wiki/synthesis.md Section 4). Carried forward and modified.",
+      "THE CONSUMER -- MODIFIED. Confidence 103.3 and claims 189K against real spending 0.0 pct, a -$149.5B goods deficit and a payrolls consensus of 90K; the confidence survey closed Nov 17 (wiki/synthesis.md Wire 5). Carried forward and modified (October's housing break is partly reversed: new home sales +14.2 pct).",
+      "THE LABOR FLAG -- CARRIED. NFP < 150K is likely to raise Friday Dec 4 with consensus 90K; regime flags up: VIX > 22 and CPI M/M > 0.3 pct (wiki/economic-calendar.md REGIME RISK FLAGS; wiki/synthesis.md Section 3). Carried forward and modified.",
+      "CONCENTRATION RISK -- STRENGTHENED. Ten of twelve correlations rose: XLK 0.946, XLC 0.817, XLU 0.591; only XLP (0.168) and XLE (0.113) are low (wiki/synthesis.md Section 2). Carried forward and strengthened.",
+      "THE AI FUNDING LOOP -- MODIFIED. The question moved to 'who pays': SpaceX's $44B GPU financing, JPMorgan's $450B of AI bonds in 2027, record Alphabet CDS; peaks are sold (ADI -17.4, HPE -16.3 pct on beats) while troughs are paid (wiki/synthesis.md Section 1 and Wire 1). Carried forward and modified.",
+      "THE NVIDIA GOVERNANCE BINARY (NEW). Huang reinstated after government input; S&P AA on watch negative; SEC matter and BIS licences open; House interviews Tue Dec 1, Senate Banking Thu Dec 3 (wiki/semiconductors.md; wiki/synthesis.md Section 4).",
+      "THE FORMAL CONTRADICTION ON DURATION -- NARROWED. Real estate goes to normal size and the calendar starts a third of its duration add; utilities' Ophelia says a hiking Fed is not a reason to add duration; Canary's Marky adds no size until VIX < 20 or SPY > $733.34 (wiki/synthesis.md Section 4 and 8). Carried forward and modified.",
+      "VOLATILITY CUSHION -- MODIFIED. VIX/VIX3M backwardated Mon-Wed and 1.000 Friday on a thin half session; VIX over 20 every session (wiki/canary-watch.md VOLATILITY REGIME). Carried forward and modified.",
+      "THE DOLLAR AND THE GULF (NEW). DXY made a 52-week closing high (104.32) Monday; Houthi strikes on three Saudi sites lifted Brent's expiring contract to $95.44 while WTI was flat; OPEC+ met Sunday Nov 29, outcome not in this snapshot (wiki/synthesis.md Section 3 and Wire 3).",
+      "UPSTREAM FACTUAL DISPUTES OPEN: 2Y basis (4.61 FRED Wed vs 4.69 Treasury par Fri) and so 2s10s (+33 mixed-day vs +25 par vs +24 same-day Wed); 3M basis (4.153 ^IRX vs 4.35 par); HY not read on the sector pages; WTI and gold contract rolls; SPY's 200-day ($733.34 vs $730.98); December odds not re-pulled after PCE; the forward-test peak (778.57 audit vs 779.09 prior forecast) (wiki/synthesis.md Section 7.A and 7.C).",
+      "RESOLVED AND DROPPED FROM THE CARRY-FORWARD SET: (a) the cost-push shock -- WTI is $83.08, not over $100 (macro/facts.json); (b) 'breadth and credit disagree' is folded into the credit item; (c) 'gold falling with real yields' -- gold rose 3.6 pct this week; (d) the Oct 27-29 event cluster (FOMC, MSFT/GOOGL, GDP, PCE) has printed."
+    ]
+  },
+  "scores": {
+    "Communication Services": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 66.5,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 38,
+          "breadth": 100.0,
+          "relative_momentum": 70.0,
+          "volume_confirmation": 100.0,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "XLC +7.45 pct to $107.48, about a third of it Meta; flat 47 cents under the 50-day ($107.95) (wiki/communication-services.md COUNCIL READ; macro/facts.json sector_etf).",
+          "Ophelia keeps platforms and broadband underweight; 42 pct of the fund is two issuers that split (Meta +12.2, Alphabet +3.7 with its debt costs in the conversation) (wiki/communication-services.md; wiki/synthesis.md Section 3)."
+        ],
+        "risks": [
+          "A close over $107.95 buys Marky's starter and the carriers' upgrade to positive broadens the sector beyond the two platforms (wiki/communication-services.md).",
+          "Alphabet's funding worry (record CDS on $51.36B quarterly capex) eases and the concentration becomes a tailwind (wiki/synthesis.md Wire 1)."
+        ]
+      },
+      "month": {
+        "score": 57.0,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 40,
+          "breadth": 80.0,
+          "relative_momentum": 100.0,
+          "volume_confirmation": 56.5,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Telecom yield upgraded to positive: TMUS +16.1, VZ +14.1, VZ at 6.0 pct ~105 bps over the 10Y (wiki/communication-services.md; wiki/synthesis.md Section 1).",
+          "The AI question is moving from 'how much' to 'who pays', and comm services' wild card names Alphabet's funding (wiki/synthesis.md Wire 1)."
+        ],
+        "risks": [
+          "A risk-on month with the 10Y under 4.75 pct lifts the platforms and the duration-like carriers together (wiki/synthesis.md Section 5).",
+          "Charter's unexplained +19.5 pct and Disney leaving Cecil's buy zone show buyers the underweight is missing (wiki/communication-services.md)."
+        ]
+      }
+    },
+    "Consumer Discretionary": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 65.1,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 45,
+          "breadth": 90.0,
+          "relative_momentum": 60.0,
+          "volume_confirmation": 99.3,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Conference Board 103.3 (consensus 92.5, best since January 2025), claims 189K; Ophelia moves from cautious to neutral on the non-megacap names (wiki/consumer-discretionary.md; wiki/synthesis.md Section 3).",
+          "Marky re-long at $116.93 on the first close over the 200-day; XLY +6.68 pct to $119.97; retail beats paid (DKS +14.6, DLTR +11.2, ANF +19.7) (wiki/synthesis.md Section 2 and Wire 5; macro/facts.json sector_etf)."
+        ],
+        "risks": [
+          "Payrolls over 150K with AHE >= +0.4 pct sends the 10Y over 5.00 pct and hits the housing names first (wiki/synthesis.md Section 4).",
+          "A close under the 200-day ($115.03) or no adds until VIX < 20 leaves the re-entry stranded (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "month": {
+        "score": 57.6,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 42,
+          "breadth": 80.0,
+          "relative_momentum": 80.0,
+          "volume_confirmation": 79.7,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Real spending 0.0 pct in October, goods deficit -$149.5B, payrolls consensus 90K; the confidence survey closed Nov 17 before the worst of the selloff (wiki/synthesis.md Wire 5).",
+          "Ophelia stays underweight the index: 40 pct is two stocks, one up 16 pct on merger talk (wiki/consumer-discretionary.md)."
+        ],
+        "risks": [
+          "Holiday spending confirms Adobe's >$13B Black Friday forecast and mortgages keep easing (7.21 pct), broadening the rally (wiki/synthesis.md Wire 2 and Wire 5).",
+          "A weak payrolls print takes the 10Y under 4.75 pct, a rate tailwind for housing-linked names (wiki/synthesis.md Section 5)."
+        ]
+      }
+    },
+    "Consumer Staples": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 50.3,
+        "rating": "neutral",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 52,
+          "breadth": 70.0,
+          "relative_momentum": 0.0,
+          "volume_confirmation": 92.9,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "XLP closed at a 52-week high ($92.68) in a risk-on week; Marky full size, Ophelia defensive-lean unchanged (wiki/consumer-staples.md COUNCIL READ; wiki/synthesis.md Section 2).",
+          "XLP correlation to SPY 0.168, one of two low readings: still a hedge with VIX at 23.81 (wiki/synthesis.md Section 2; macro/facts.json volatility)."
+        ],
+        "risks": [
+          "Sugar +10.2 pct and a dollar at a 52-week high hit HSY, MDLZ, KO and PEP margins and translation (wiki/consumer-staples.md; wiki/synthesis.md Wire 3).",
+          "A close under the 20-day ($91.10) takes the new half; a risk-on week pulls money out of shelters (wiki/synthesis.md Section 5 and 7.B.5)."
+        ]
+      },
+      "month": {
+        "score": 64.9,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 50,
+          "breadth": 90.0,
+          "relative_momentum": 90.0,
+          "volume_confirmation": 91.3,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Staples' dividend sits -248 bps under the 10Y yet the fund rose: it trades as a low-beta stock, not a bond proxy (wiki/synthesis.md Section 1).",
+          "KR and DG report Thu Dec 3 after DLTR's +11 pct, testing grocer margins with food inflation (wiki/synthesis.md Section 5)."
+        ],
+        "risks": [
+          "Staples' own 30 pct scenario warns a risk-on month pulls money out of the sector (wiki/synthesis.md Section 4).",
+          "Costco at 44x and Campbell's 14 pct over target: valuation limits the shelter bid (wiki/synthesis.md Section 1)."
+        ]
+      }
+    },
+    "Energy": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 59.3,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 45,
+          "breadth": 90.0,
+          "relative_momentum": 30.0,
+          "volume_confirmation": 96.9,
+          "macro_catalyst": 50
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Ophelia lifts reduce to neutral with no new size before OPEC+ (Sun Nov 29); Marky long half at $61.67 over $61.29, stop under the 200-day $59.38 (wiki/energy.md COUNCIL READ).",
+          "Houthi strikes on Rabigh, Ras Tanura and Jazan; Brent January +3.1 pct to $95.44 with the Jan-Feb spread ~$4.60, WTI flat at $83.08 (wiki/energy.md; macro/facts.json cross_asset)."
+        ],
+        "risks": [
+          "OPEC+ sets higher 2027 baselines into a forecast surplus: energy's bear case; the outcome is NOT in the pinned snapshot and was not consulted (wiki/synthesis.md Section 8).",
+          "XLE correlation 0.113 and +1.92 pct in a 5.58 pct SPY week: the hedge role costs relative momentum in a risk-on tape (wiki/synthesis.md Section 2; macro/facts.json sector_etf)."
+        ]
+      },
+      "month": {
+        "score": 27.2,
+        "rating": "defensive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 42,
+          "breadth": 0.0,
+          "relative_momentum": 10.0,
+          "volume_confirmation": 0.0,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Month components 0/10/0: XLE fell from $69.33 (Oct 23) to $61.67 and WTI from $103.27 to $83.08 as the Gulf premium left U.S. crude (macro/facts.json; wiki/energy.md).",
+          "Forecasters warn of a 2027 surplus; the U.S. diesel crack narrowed ~$7 and refiners fell in an up week (wiki/energy.md; wiki/synthesis.md Wire 3)."
+        ],
+        "risks": [
+          "Tight quotas with Saudi sites under attack push Brent toward $100 and re-ignite the oil input to CPI (wiki/energy.md Bull Case; wiki/synthesis.md Section 5).",
+          "Cecil's XOM at 12.8x, first on the list after Sunday, is a value start if OPEC+ holds (wiki/synthesis.md Section 1)."
+        ]
+      }
+    },
+    "Financials": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 65.2,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 45,
+          "breadth": 100.0,
+          "relative_momentum": 50.0,
+          "volume_confirmation": 100.0,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "XLF +4.75 pct to $57.16, over the 50-day since Tuesday; Ophelia neutral, unchanged: 'the bank rally is fear leaving, not a better curve' (wiki/financials.md COUNCIL READ; macro/facts.json sector_etf).",
+          "HY OAS 377 (+25 bps), HY-IG 278, CCC 1,417 -- the widening the financials page could not read (wiki/canary-watch.md CREDIT SPREADS; wiki/synthesis.md Section 7.A)."
+        ],
+        "risks": [
+          "Monday's HY-IG print tightens toward 250 and XLF makes a full-session close over $57.21: the second add and a stronger regime_fit (wiki/synthesis.md Section 5).",
+          "On facts.json's +33 bps 2s10s the +30 gate is crossed; on Treasury par (+25) it is not -- the basis decides the call (wiki/synthesis.md Section 4 and 7.A)."
+        ]
+      },
+      "month": {
+        "score": 40.1,
+        "rating": "unfavorable",
+        "confidence": "medium",
+        "components": {
+          "regime_fit": 42,
+          "breadth": 50.0,
+          "relative_momentum": 30.0,
+          "volume_confirmation": 24.8,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "The front end prices a December hike and probably January (97 pct / 63 pct, Grid A secondary): banks fund at the front end (wiki/financials.md; wiki/synthesis.md Section 3).",
+          "The underwriters are where the AI funding question shows first: SpaceX's $44B GPU financing, JPMorgan's $450B of AI bonds in 2027 (wiki/synthesis.md Wire 1)."
+        ],
+        "risks": [
+          "Credit catches up with equities in December and the Council's JPM name starts (wiki/synthesis.md Section 4).",
+          "A hike that 'ends a cycle' steepens the curve and helps net interest margins (wiki/synthesis.md Section 7.B.2)."
+        ]
+      }
+    },
+    "Healthcare": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 65.7,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 52,
+          "breadth": 100.0,
+          "relative_momentum": 40.0,
+          "volume_confirmation": 100.0,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "The drug-price round (Cycle-3, 13 drugs, ~45 pct, first Part B) landed and the sector rose; pharma neutral, the risk 'is now a known number' (wiki/healthcare.md COUNCIL READ; wiki/synthesis.md Wire 6).",
+          "Marky back to full at $183.68 on the second close over $181.30; XLV +3.93 pct to $184.20, above both its 50-day and 200-day (wiki/synthesis.md Section 2 and 5; macro/facts.json sector_etf)."
+        ],
+        "risks": [
+          "A close under $181.30 takes the re-added half and under the 50-day $177.69 the rest (wiki/synthesis.md Section 5).",
+          "A final word on either Medicare Advantage proposal (~$107B reported) hits UNH and ELV (wiki/healthcare.md; wiki/synthesis.md Section 5)."
+        ]
+      },
+      "month": {
+        "score": 35.9,
+        "rating": "unfavorable",
+        "confidence": "medium",
+        "components": {
+          "regime_fit": 48,
+          "breadth": 22.2,
+          "relative_momentum": 20.0,
+          "volume_confirmation": 16.9,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Managed care stays cautious: two Medicare Advantage proposals in eight days, neither a final rule (wiki/healthcare.md Ophelia Verdict).",
+          "Month components 22.2/20/16.9: the shelter role did not hold through the prior selloff; one week of behaving like a shelter is not a trend (wiki/healthcare.md; staged inputs)."
+        ],
+        "risks": [
+          "REGN at 13.7x at a two-year high and XBI's move to neutral on the $41B Insmed deal broaden the sector (wiki/synthesis.md Section 1; wiki/healthcare.md).",
+          "Data-quality: HIMS -45.81 pct in the month window may be an unhandled corporate action, distorting the computed month components (staged inputs data_quality)."
+        ]
+      }
+    },
+    "Industrials": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 71.7,
+        "rating": "favorable",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 42,
+          "breadth": 100.0,
+          "relative_momentum": 90.0,
+          "volume_confirmation": 100.0,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Eleven consecutive Friday closes below the 200-day ($172.51) with the 20-day and 50-day above and falling; Marky holds only a starter third from $162.47 (wiki/industrials.md COUNCIL READ).",
+          "ISM Manufacturing Tue Dec 1 (cons 55.0) follows two halved regional surveys; under 53 tests the $155.81 stop (wiki/synthesis.md Section 5 and 8)."
+        ],
+        "risks": [
+          "Defense contracts (RTX/NOC $3.6B Navy, Boeing's 50-jet China order) lead and seventeen of seventeen large names rose: leadership can broaden (wiki/industrials.md; wiki/synthesis.md Section 3).",
+          "A close over the 50-day $167.44 adds the second third (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "month": {
+        "score": 39.6,
+        "rating": "unfavorable",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 42,
+          "breadth": 30.0,
+          "relative_momentum": 60.0,
+          "volume_confirmation": 4.6,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "AI power faded: GEV and ETN gave back more than half of Monday by Wednesday and the Street cut targets again (wiki/industrials.md; wiki/synthesis.md Section 3).",
+          "China pulls both ways: Beijing's market-support pledge vs tariff proposals on 14 partners, a 20 pct China levy and a truce that expires Jan 10 (wiki/synthesis.md Wire 4)."
+        ],
+        "risks": [
+          "Deere's trough call and CAT's estimates stopping their fall make machinery's 'cautious' too low (wiki/industrials.md Ophelia Verdict).",
+          "ETN, first on Cecil's list, starts if credit confirms (wiki/synthesis.md Section 1 and 4)."
+        ]
+      }
+    },
+    "Materials": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 67.2,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 35,
+          "breadth": 100.0,
+          "relative_momentum": 80.0,
+          "volume_confirmation": 100.0,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Ophelia's restriction on new commodity longs stays ON: DXY 104.01, a 52-week closing high (104.32) Monday; only a weekly close under 99 lifts it (wiki/materials.md COUNCIL READ; macro/facts.json cross_asset).",
+          "Friday's metals bounce was a China market-support headline and short covering, not stimulus; Saxo says it is early to call the low (wiki/materials.md; wiki/synthesis.md Section 7.B.6)."
+        ],
+        "risks": [
+          "XLB +7.88 pct and Marky long from $51.21 over the 200-day; the rate chain (VMC +8.9, MLM +8.4, CRH +11.4) carries the fund regardless of the dollar (wiki/synthesis.md Section 2 and Wire 2).",
+          "A close under the 200-day $50.91 ends the long (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "month": {
+        "score": 42.0,
+        "rating": "unfavorable",
+        "confidence": "medium",
+        "components": {
+          "regime_fit": 35,
+          "breadth": 60.0,
+          "relative_momentum": 50.0,
+          "volume_confirmation": 34.7,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "The miners bounced on estimates that still have to come down; Deutsche Bank has started cutting (wiki/synthesis.md Section 1).",
+          "Gold +3.6 pct to $3,639.60 and copper +0.73 pct on the same contracts -- smaller than the pages' rolled figures (macro/facts.json; wiki/synthesis.md Section 7.A)."
+        ],
+        "risks": [
+          "A weekly DXY close under 99 lifts the restriction and NUE/STLD (under 11x) become starts (wiki/materials.md; wiki/synthesis.md Section 1).",
+          "Beijing's support turns into stimulus and copper breaks out (wiki/synthesis.md Wire 4)."
+        ]
+      }
+    },
+    "Real Estate": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 59.8,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 48,
+          "breadth": 100.0,
+          "relative_momentum": 20.0,
+          "volume_confirmation": 100.0,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Ophelia back to normal size: second Friday under 5.00 pct (10Y 4.936) and the fund over its 200-day ($44.14 vs $43.09) (wiki/real-estate.md COUNCIL READ; macro/facts.json rates).",
+          "Freddie Mac 30-year 7.21 pct from 7.28, new home sales +14.2 pct, SPG at a two-year high, O over its 200-day (wiki/synthesis.md Wire 2)."
+        ],
+        "risks": [
+          "Payrolls over 150K with AHE >= +0.4 pct puts the 10Y back over 5.00 pct and undoes the size; defensive over 5.30 pct or under $42.13 (wiki/synthesis.md Section 4; wiki/real-estate.md).",
+          "EQIX and DLR recovered less than a third of last week: data centers carry the AI-funding risk (wiki/synthesis.md Wire 1)."
+        ]
+      },
+      "month": {
+        "score": 53.4,
+        "rating": "neutral",
+        "confidence": "medium",
+        "components": {
+          "regime_fit": 45,
+          "breadth": 55.6,
+          "relative_momentum": 70.0,
+          "volume_confirmation": 75.4,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "The calendar starts a third of its duration add at a ~2.79 pct real 10Y; the rest waits for payrolls (wiki/synthesis.md Section 3 and 8).",
+          "Real estate's 3.34 pct yield sits -160 bps under the 10Y; the funds trade as low-beta stocks, not bonds (wiki/synthesis.md Section 1)."
+        ],
+        "risks": [
+          "A Fed that hikes Dec 9 with hawkish guidance and CPI Dec 10 hot again keeps the 10Y over 5.00 pct (wiki/synthesis.md Section 8).",
+          "A weak payrolls print takes the 10Y under 4.75 pct and makes this too low (wiki/synthesis.md Section 5)."
+        ]
+      }
+    },
+    "Technology": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 70.5,
+        "rating": "favorable",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 40,
+          "breadth": 90.0,
+          "relative_momentum": 100.0,
+          "volume_confirmation": 96.9,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "XLK +7.48 pct to $160.15 but 6.5 pct under its 200-day; Ophelia 'reduced, no adds -- unchanged' with HY unread (wiki/tech.md COUNCIL READ; macro/facts.json sector_etf).",
+          "NVIDIA got one answer of three: Huang reinstated, S&P put the AA rating on watch negative, SEC scope and BIS licences open; Huang testifies to Senate Banking Thu Dec 3 (wiki/semiconductors.md; wiki/synthesis.md Section 4).",
+          "Higher low at $148.39 vs $148.09 and SMH +10.0 pct are the first buyers in three weeks, but Marky is flat 54 cents under $160.69 (wiki/synthesis.md Section 2)."
+        ],
+        "risks": [
+          "A close over $160.69 on volume with HY tightening Monday turns the rally into the start of a trend and the low regime_fit is wrong (wiki/tech.md; wiki/synthesis.md Section 5).",
+          "Huang's hearing or CRM/MRVL prints clear the governance and demand questions and the growth bloc (XLK corr 0.946) leads again (wiki/synthesis.md Section 8; wiki/earnings-surveillance.md)."
+        ]
+      },
+      "month": {
+        "score": 23.9,
+        "rating": "defensive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 38,
+          "breadth": 0.0,
+          "relative_momentum": 0.0,
+          "volume_confirmation": 0.0,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "The month window holds the Dec 9 hike (~95-99 pct priced) with Broadcom and Adobe that evening, CPI Dec 10, Oracle Dec 14 and Micron Dec 17 (macro/facts.json policy; wiki/synthesis.md Section 8).",
+          "Multiples rose on price alone: SMH 23.8x from 21.6x, XLK ~28.2x, no estimate raised; ADI fell 17.4 pct on a flat guide -- the market sells peaks (wiki/synthesis.md Section 1; wiki/semiconductors.md COUNCIL READ)."
+        ],
+        "risks": [
+          "Credit tightens with stocks and SPY regains $733.34: the single biggest opportunity in the synthesis would pull the month components (0/0/0) up fast (wiki/synthesis.md Section 4).",
+          "AI demand stays firm (Dell beat and raise, OpenAI-TensorWave 457MW) and the funding worry fades (wiki/synthesis.md Section 4 and 7.B.3)."
+        ]
+      }
+    },
+    "Utilities": {
+      "day": {
+        "score": null,
+        "rating": "unavailable",
+        "confidence": "none",
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "why": [],
+        "risks": [],
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only."
+      },
+      "week": {
+        "score": 56.8,
+        "rating": "constructive",
+        "confidence": "low",
+        "components": {
+          "regime_fit": 45,
+          "breadth": 100.0,
+          "relative_momentum": 10.0,
+          "volume_confirmation": 100.0,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "Ophelia constructive on the regulated wires at half size, avoid the merchant pair; no trigger this week (wiki/utilities.md COUNCIL READ).",
+          "Marky flat: four up closes, none over the 200-day $43.91; XLU +2.44 pct caught under half the index bounce (wiki/utilities.md; macro/facts.json sector_etf)."
+        ],
+        "risks": [
+          "A close over $43.91 buys Marky's starter; Duke and WEC at highs show the sector's bid (wiki/utilities.md; wiki/synthesis.md Section 5).",
+          "XLU correlation to SPY rose to 0.591 (+0.246): it is no longer a hedge, and a risk-off week hits it with the index (wiki/synthesis.md Section 2)."
+        ]
+      },
+      "month": {
+        "score": 45.8,
+        "rating": "neutral",
+        "confidence": "high",
+        "components": {
+          "regime_fit": 45,
+          "breadth": 50.0,
+          "relative_momentum": 40.0,
+          "volume_confirmation": 52.5,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "risk_penalty_capped": false,
+        "why": [
+          "A Fed that leans to hikes on Dec 9 is not a reason to add duration; the 10Y under 5 pct has not been the driver (wiki/utilities.md Ophelia Verdict).",
+          "The AI-power pair did not heal: CEG a new 52-week closing low, VST -19.3 pct from Cecil's basis (wiki/synthesis.md Section 1 and 5)."
+        ],
+        "risks": [
+          "Utilities' own wild card: a risk-on month pulls money out and they lag outright (wiki/synthesis.md Section 7.B.5).",
+          "A close under the 50-day $42.09 turns Marky bearish (wiki/synthesis.md Section 5)."
+        ]
+      }
+    }
+  },
+  "grading": {
+    "week": {
+      "gradeable": true,
+      "reason": "Values proposed Sun 2026-11-29 from the Fri 2026-11-27 close and approved unchanged by the owner Sun 2026-11-29 ~22:20 ET, before the Mon 2026-11-30 open; zero of five week-horizon sessions had traded. Clean ex-ante."
+    },
+    "month": {
+      "gradeable": true,
+      "reason": "Approved before any month-horizon session traded; clean ex-ante. Disclosure: Sunday's OPEC+ outcome postdates the pinned snapshot and was not consulted."
+    }
+  }
+}
