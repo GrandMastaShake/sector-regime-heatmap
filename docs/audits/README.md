@@ -51,3 +51,4 @@ failed.
 | 2026-11-27 | 2026-11-20 | 333/338 | 7.0 (across both weeks) | -11.40% (URGENT: trigger fired) | 7/0 | 2 (SPY trigger, evaluation coverage) |
 | 2026-11-28 | 2026-11-20 | 333/338 | 7.0 (across both weeks) | -11.40% (URGENT: trigger fired) | 7/0 | 2 (SPY trigger, evaluation coverage) |
 | 2026-11-29 | 2026-11-27 | 333/338 | 7.0 (across both weeks) | -6.45% (ALERT; trigger fired 2026-11-20) | 7/0 | 1 (evaluation coverage) |
+| 2026-11-30 | 2026-11-27 | 333/338 | 7.0 (across both weeks) | -6.45% (ALERT; trigger fired 2026-11-20) | 8/0 | 1 (evaluation coverage) |
