@@ -1,0 +1,139 @@
+{
+  "sector": "Healthcare",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "warn",
+    "missing_tickers": [
+      "BLFS"
+    ],
+    "stale_tickers": [],
+    "anomalies": [
+      {
+        "horizon": "month",
+        "ticker": "HIMS",
+        "return_pct": -45.81,
+        "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+      }
+    ],
+    "coverage_notes": [
+      "week: 9 of 10",
+      "month: 9 of 10"
+    ]
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 40.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 52,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 3.402,
+      "equal_weight_return_pct": 4.567,
+      "sector_return_vs_spy_pct": -1.016,
+      "sector_rank_among_eleven": 7,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 39.3,
+      "constituents_used": 9,
+      "constituents_expected": 10,
+      "coverage_pct": 90.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "The drug-price round (Cycle-3, 13 drugs, ~45 pct, first Part B) landed and the sector rose; pharma neutral, the risk 'is now a known number' (wiki/healthcare.md COUNCIL READ; wiki/synthesis.md Wire 6).",
+      "Marky back to full at $183.68 on the second close over $181.30; XLV +3.93 pct to $184.20, above both its 50-day and 200-day (wiki/synthesis.md Section 2 and 5; macro/facts.json sector_etf)."
+    ],
+    "risks": [
+      "A close under $181.30 takes the re-added half and under the 50-day $177.69 the rest (wiki/synthesis.md Section 5).",
+      "A final word on either Medicare Advantage proposal (~$107B reported) hits UNH and ELV (wiki/healthcare.md; wiki/synthesis.md Section 5)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 22.2,
+      "relative_momentum": 20.0,
+      "volume_confirmation": 16.9,
+      "regime_fit": 48,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 22.2,
+      "median_return_pct": -2.003,
+      "equal_weight_return_pct": -8.649,
+      "sector_return_vs_spy_pct": -5.024,
+      "sector_rank_among_eleven": 9,
+      "up_volume_share_pct": 16.9,
+      "top_two_contribution_pct": 67.9,
+      "constituents_used": 9,
+      "constituents_expected": 10,
+      "coverage_pct": 90.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Managed care stays cautious: two Medicare Advantage proposals in eight days, neither a final rule (wiki/healthcare.md Ophelia Verdict).",
+      "Month components 22.2/20/16.9: the shelter role did not hold through the prior selloff; one week of behaving like a shelter is not a trend (wiki/healthcare.md; staged inputs)."
+    ],
+    "risks": [
+      "REGN at 13.7x at a two-year high and XBI's move to neutral on the $41B Insmed deal broaden the sector (wiki/synthesis.md Section 1; wiki/healthcare.md).",
+      "Data-quality: HIMS -45.81 pct in the month window may be an unhandled corporate action, distorting the computed month components (staged inputs data_quality)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/healthcare.md",
+        "source_file_sha": "d4c0d73ceef4dce61f26d4e0f0ce499b969ce4f3",
+        "lead_summary": "The policy week the sector feared came, and the sector rose. XLV gained 3.93% to $184.20 in four sessions, recovering about 60% of last week's loss. On Monday, Nov 23, CMS published the third cycle of negotiated Medicare prices, 13 drugs from 2028 at an estimated 45% ($9.2B) saving, the first to include Part B, and the same day insurers slid again on a second Medicare Advantage proposal aimed at star ratings. Then Tuesday was the sector's day: XLV +3.0%, Amgen +5.5% and Regeneron +4.8% as money left chips for defensives, and Sanofi agreed to buy Insmed for about $41B. XBI rose 13.1%, its best week on the two-year bars, and closed a Friday over its 50D for the first time in twelve weeks. Medtronic's mixed quarter (-4.6% Tuesday) and an FDA delay at Vertex (-5.2% Friday) were the losers. VIX 23.81.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLV"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

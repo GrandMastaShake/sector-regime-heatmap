@@ -1,0 +1,127 @@
+{
+  "sector": "Financials",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 50.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 45,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 5.447,
+      "equal_weight_return_pct": 5.827,
+      "sector_return_vs_spy_pct": 0.244,
+      "sector_rank_among_eleven": 6,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 33.3,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "XLF +4.75 pct to $57.16, over the 50-day since Tuesday; Ophelia neutral, unchanged: 'the bank rally is fear leaving, not a better curve' (wiki/financials.md COUNCIL READ; macro/facts.json sector_etf).",
+      "HY OAS 377 (+25 bps), HY-IG 278, CCC 1,417 -- the widening the financials page could not read (wiki/canary-watch.md CREDIT SPREADS; wiki/synthesis.md Section 7.A)."
+    ],
+    "risks": [
+      "Monday's HY-IG print tightens toward 250 and XLF makes a full-session close over $57.21: the second add and a stronger regime_fit (wiki/synthesis.md Section 5).",
+      "On facts.json's +33 bps 2s10s the +30 gate is crossed; on Treasury par (+25) it is not -- the basis decides the call (wiki/synthesis.md Section 4 and 7.A)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 50.0,
+      "relative_momentum": 30.0,
+      "volume_confirmation": 24.8,
+      "regime_fit": 42,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 50.0,
+      "median_return_pct": -1.243,
+      "equal_weight_return_pct": -6.228,
+      "sector_return_vs_spy_pct": -2.602,
+      "sector_rank_among_eleven": 8,
+      "up_volume_share_pct": 24.8,
+      "top_two_contribution_pct": 47.7,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "The front end prices a December hike and probably January (97 pct / 63 pct, Grid A secondary): banks fund at the front end (wiki/financials.md; wiki/synthesis.md Section 3).",
+      "The underwriters are where the AI funding question shows first: SpaceX's $44B GPU financing, JPMorgan's $450B of AI bonds in 2027 (wiki/synthesis.md Wire 1)."
+    ],
+    "risks": [
+      "Credit catches up with equities in December and the Council's JPM name starts (wiki/synthesis.md Section 4).",
+      "A hike that 'ends a cycle' steepens the curve and helps net interest margins (wiki/synthesis.md Section 7.B.2)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/financials.md",
+        "source_file_sha": "bbe0ba42b4b1764fba6264f25d8ea01166ebbdd7",
+        "lead_summary": "XLF rose 4.75% to $57.16 in a four-session week, up every day, its best week since Apr 11, 2025, and back over its 50D. It recovered about two-thirds of last week's 7.0% loss. Unlike tech, it did not need Monday: the fund rose 2.0% that day and kept climbing while chips gave back. Payments led (V +6.9%, MA +6.6%), then BlackRock and the regionals; the dealers that led the fall lagged the rebound (GS +2.8%, MS +3.1%). All seventeen large names rose. On Friday the WSJ reported Citi's $35B bookkeeping error has led to a shake-up in its upper ranks, and Bloomberg reported banks facing a bond price-fixing trial agreed to pay over $400 million. The 2-year rose 6bp to 4.69% as a December hike was priced at about 97%; 2s10s narrowed to +25bp. HY OAS was not re-read (FRED timed out). VIX 23.81.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLF"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

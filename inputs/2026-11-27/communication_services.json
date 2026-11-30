@@ -1,0 +1,127 @@
+{
+  "sector": "Communication Services",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 70.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 38,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 7.681,
+      "equal_weight_return_pct": 7.267,
+      "sector_return_vs_spy_pct": 1.685,
+      "sector_rank_among_eleven": 4,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 30.4,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "XLC +7.45 pct to $107.48, about a third of it Meta; flat 47 cents under the 50-day ($107.95) (wiki/communication-services.md COUNCIL READ; macro/facts.json sector_etf).",
+      "Ophelia keeps platforms and broadband underweight; 42 pct of the fund is two issuers that split (Meta +12.2, Alphabet +3.7 with its debt costs in the conversation) (wiki/communication-services.md; wiki/synthesis.md Section 3)."
+    ],
+    "risks": [
+      "A close over $107.95 buys Marky's starter and the carriers' upgrade to positive broadens the sector beyond the two platforms (wiki/communication-services.md).",
+      "Alphabet's funding worry (record CDS on $51.36B quarterly capex) eases and the concentration becomes a tailwind (wiki/synthesis.md Wire 1)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 80.0,
+      "relative_momentum": 100.0,
+      "volume_confirmation": 56.5,
+      "regime_fit": 40,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 80.0,
+      "median_return_pct": 2.665,
+      "equal_weight_return_pct": 5.042,
+      "sector_return_vs_spy_pct": 8.668,
+      "sector_rank_among_eleven": 1,
+      "up_volume_share_pct": 56.5,
+      "top_two_contribution_pct": 52.9,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Telecom yield upgraded to positive: TMUS +16.1, VZ +14.1, VZ at 6.0 pct ~105 bps over the 10Y (wiki/communication-services.md; wiki/synthesis.md Section 1).",
+      "The AI question is moving from 'how much' to 'who pays', and comm services' wild card names Alphabet's funding (wiki/synthesis.md Wire 1)."
+    ],
+    "risks": [
+      "A risk-on month with the 10Y under 4.75 pct lifts the platforms and the duration-like carriers together (wiki/synthesis.md Section 5).",
+      "Charter's unexplained +19.5 pct and Disney leaving Cecil's buy zone show buyers the underweight is missing (wiki/communication-services.md)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/communication-services.md",
+        "source_file_sha": "31007e949212ed9e8464d4b08ea22bbe2d94d65c",
+        "lead_summary": "A week ago this fund closed thirteen cents over its 52-week closing low. This week it rose 7.5% to $107.48, beat the index's 5.6% bounce, and every one of the thirteen large caps on this page went up. The low held; the trigger is the size of the move. But read who did the lifting: Meta +12.2% is about a third of it, and the other two-fifths of the platform weight barely moved. Alphabet rose 3.7%, sold again Wednesday on AI spending and its debt, and sits 3.6% over last week's 52-week low. The rest came from places this page had written off: Charter +19.5% with no company news, Disney three new 52-week closing highs, Netflix +7.4% off its two-year low, Take-Two +9.6% after its launch week. No platform print, no ruling, no ad-budget cut.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLC"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

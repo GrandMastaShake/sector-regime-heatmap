@@ -1,0 +1,46 @@
+{
+  "as_of_date": "2026-11-27",
+  "run_type": "manual",
+  "regime": {
+    "label": "Hiking cycle, December hike ~95-99 pct priced -- equities repaired on the tape (SPY +5.58 pct, 63.5 pct of members over the 50-day) while credit widened (HY OAS 377, HY-IG 278); the pre-registered -10 pct forward-test trigger fired on the 2026-11-20 close and its diagnosis is owed; the 10Y held under 5.00 pct a second Friday; payrolls Dec 4 into the Dec 9 FOMC; archetype-1 label retained in name only pending taxonomy review",
+    "confidence": "low",
+    "evidence": [
+      "FORWARD-TEST TRIGGER FIRED: episode start SPY 634.09 (2026-03-27); the 2026-11-20 close 689.81 was -11.40 pct from the 778.57 peak (2026-10-09), through the 700.71 trigger; the 2026-11-27 close 728.32 (+14.86 pct from start) is -6.45 pct from peak and 27.61 above the trigger. The recovery does not retire the trigger; the mechanism diagnosis is still owed (docs/audits/2026-11-29.md; macro/facts.json cross_asset). The 10-23 forecast carried 779.09 (2026-10-06) as the peak; the audit's 778.57 is used here and the basis difference is open.",
+      "Policy unchanged and priced: fed funds 3.75-4.00 pct, stance Hike; held Oct 28; December hike ~95 pct (CME via AP, Nov 18), later reports near 99 pct; FOMC Dec 8-9 (macro/facts.json policy; wiki/synthesis.md Section 3).",
+      "Rates: 10Y 4.936 pct, its second Friday under 5.00 pct, held through a 5.6 pct equity rally; 5Y 4.746, 3M 4.153, 10Y-3M +78; real 10Y ~2.79 pct; three desks acted on it (macro/facts.json rates; wiki/synthesis.md Section 3 and 4).",
+      "The data took the growth scare back: Q3 GDP revised to 4.3 pct, Conference Board 103.3, claims 189K, core capex orders +1.2 pct, new home sales +14.2 pct; core PCE +0.3 pct M/M, 3.3 pct Y/Y (wiki/synthesis.md Section 3; wiki/economic-calendar.md).",
+      "Breadth repaired: 63.5 pct of S&P members over the 50-day (from 42.7), 59.5 pct over the 200-day, new lows zero Friday; RSP +5.27 pct; 12 of 12 sector funds up, 7 of 12 over their 50-day (wiki/canary-watch.md MARKET BREADTH; wiki/synthesis.md Section 2).",
+      "Last week's losers led: SMH +10.0, XLB +7.88, XLK +7.48, XLC +7.45 pct; shelters lagged (XLU +2.44, XLP +2.45, XLE +1.92) though XLP made a 52-week closing high (macro/facts.json sector_etf; wiki/synthesis.md Section 2).",
+      "Volatility eased but not to green: VIX 23.81 (-33.7 pct W/W), over 20 every session; VIX/VIX3M 1.000 after three sessions of backwardation; VVIX 107.84 (macro/facts.json volatility; wiki/canary-watch.md VOLATILITY REGIME).",
+      "Canary Watch HIGH CAUTION (down from ELEVATED): 'equities repaired, credit did not'; two of four strict criteria met (VIX > 20, HY-IG > 250 and widening) (wiki/canary-watch.md Overall Assessment).",
+      "Cycle 8 follows four skipped weeks: there are no 2026-10-30, 11-06, 11-13 or 11-20 forecasts, so the carry-forward set is taken from 2026-10-23, five weeks old, and re-checked against the 2026-11-30 snapshot (data/forecasts/2026-10-23_manual.json).",
+      "CLEAN EX-ANTE RUN: judgment proposed Sun 2026-11-29 ~11:30 ET from the Fri 2026-11-27 close and approved by the owner as drafted Sun 2026-11-29 ~22:20 ET, before the Mon 2026-11-30 open; zero week-horizon and zero month-horizon sessions had traded. Sunday's OPEC+ ministerial is not in the pinned snapshot and was not consulted."
+    ],
+    "disconfirming_evidence": [
+      "THE PRE-REGISTERED RE-EXAMINATION TRIGGER HAS FIRED (2026-09-16: priced hike delivered, 10Y close above 5.00 pct). The archetype-1 label is retained in name only pending a taxonomy review against the 44-episode set. Carried forward from 2026-09-18, unchanged.",
+      "THE FORWARD-TEST MECHANICAL TRIGGER HAS FIRED (2026-11-20 close, -11.40 pct). A recovery to -6.45 pct does not retire it; until the mechanism diagnosis is written, every regime call in this cycle rests on an episode whose own exit rule has been hit (docs/audits/2026-11-29.md). New.",
+      "CREDIT VS EQUITIES -- STRENGTHENED. HY OAS 377 (+25 bps), HY-IG 278 (eighth print over 250), CCC 1,417, EM 202, all wider in a 5.6 pct up week: 'the opposite of what a durable bottom does'; Friday's print posts Monday (wiki/canary-watch.md CREDIT SPREADS; wiki/synthesis.md Section 4). Carried forward from 'credit -- the trigger crossed' and strengthened.",
+      "THE RATES OBJECTION -- MODIFIED. Archetype 1 requires stable-to-easing rates. The Fed is hiking with December ~95-99 pct priced; the 10Y is under 5.00 pct a second Friday, but payrolls over 150K with AHE >= +0.4 pct puts it back over 5.00 pct in one session (macro/facts.json; wiki/synthesis.md Section 4). Carried forward and modified.",
+      "THE CONSUMER -- MODIFIED. Confidence 103.3 and claims 189K against real spending 0.0 pct, a -$149.5B goods deficit and a payrolls consensus of 90K; the confidence survey closed Nov 17 (wiki/synthesis.md Wire 5). Carried forward and modified (October's housing break is partly reversed: new home sales +14.2 pct).",
+      "THE LABOR FLAG -- CARRIED. NFP < 150K is likely to raise Friday Dec 4 with consensus 90K; regime flags up: VIX > 22 and CPI M/M > 0.3 pct (wiki/economic-calendar.md REGIME RISK FLAGS; wiki/synthesis.md Section 3). Carried forward and modified.",
+      "CONCENTRATION RISK -- STRENGTHENED. Ten of twelve correlations rose: XLK 0.946, XLC 0.817, XLU 0.591; only XLP (0.168) and XLE (0.113) are low (wiki/synthesis.md Section 2). Carried forward and strengthened.",
+      "THE AI FUNDING LOOP -- MODIFIED. The question moved to 'who pays': SpaceX's $44B GPU financing, JPMorgan's $450B of AI bonds in 2027, record Alphabet CDS; peaks are sold (ADI -17.4, HPE -16.3 pct on beats) while troughs are paid (wiki/synthesis.md Section 1 and Wire 1). Carried forward and modified.",
+      "THE NVIDIA GOVERNANCE BINARY (NEW). Huang reinstated after government input; S&P AA on watch negative; SEC matter and BIS licences open; House interviews Tue Dec 1, Senate Banking Thu Dec 3 (wiki/semiconductors.md; wiki/synthesis.md Section 4).",
+      "THE FORMAL CONTRADICTION ON DURATION -- NARROWED. Real estate goes to normal size and the calendar starts a third of its duration add; utilities' Ophelia says a hiking Fed is not a reason to add duration; Canary's Marky adds no size until VIX < 20 or SPY > $733.34 (wiki/synthesis.md Section 4 and 8). Carried forward and modified.",
+      "VOLATILITY CUSHION -- MODIFIED. VIX/VIX3M backwardated Mon-Wed and 1.000 Friday on a thin half session; VIX over 20 every session (wiki/canary-watch.md VOLATILITY REGIME). Carried forward and modified.",
+      "THE DOLLAR AND THE GULF (NEW). DXY made a 52-week closing high (104.32) Monday; Houthi strikes on three Saudi sites lifted Brent's expiring contract to $95.44 while WTI was flat; OPEC+ met Sunday Nov 29, outcome not in this snapshot (wiki/synthesis.md Section 3 and Wire 3).",
+      "UPSTREAM FACTUAL DISPUTES OPEN: 2Y basis (4.61 FRED Wed vs 4.69 Treasury par Fri) and so 2s10s (+33 mixed-day vs +25 par vs +24 same-day Wed); 3M basis (4.153 ^IRX vs 4.35 par); HY not read on the sector pages; WTI and gold contract rolls; SPY's 200-day ($733.34 vs $730.98); December odds not re-pulled after PCE; the forward-test peak (778.57 audit vs 779.09 prior forecast) (wiki/synthesis.md Section 7.A and 7.C).",
+      "RESOLVED AND DROPPED FROM THE CARRY-FORWARD SET: (a) the cost-push shock -- WTI is $83.08, not over $100 (macro/facts.json); (b) 'breadth and credit disagree' is folded into the credit item; (c) 'gold falling with real yields' -- gold rose 3.6 pct this week; (d) the Oct 27-29 event cluster (FOMC, MSFT/GOOGL, GDP, PCE) has printed."
+    ]
+  },
+  "grading": {
+    "week": {
+      "gradeable": true,
+      "reason": "Values proposed Sun 2026-11-29 from the Fri 2026-11-27 close and approved unchanged by the owner Sun 2026-11-29 ~22:20 ET, before the Mon 2026-11-30 open; zero of five week-horizon sessions had traded. Clean ex-ante."
+    },
+    "month": {
+      "gradeable": true,
+      "reason": "Approved before any month-horizon session traded; clean ex-ante. Disclosure: Sunday's OPEC+ outcome postdates the pinned snapshot and was not consulted."
+    }
+  }
+}

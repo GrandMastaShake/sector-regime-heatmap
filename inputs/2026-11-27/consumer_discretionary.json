@@ -1,0 +1,127 @@
+{
+  "sector": "Consumer Discretionary",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 90.0,
+      "relative_momentum": 60.0,
+      "volume_confirmation": 99.3,
+      "regime_fit": 45,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 90.0,
+      "median_return_pct": 4.756,
+      "equal_weight_return_pct": 6.255,
+      "sector_return_vs_spy_pct": 0.672,
+      "sector_rank_among_eleven": 5,
+      "up_volume_share_pct": 99.3,
+      "top_two_contribution_pct": 42.7,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Conference Board 103.3 (consensus 92.5, best since January 2025), claims 189K; Ophelia moves from cautious to neutral on the non-megacap names (wiki/consumer-discretionary.md; wiki/synthesis.md Section 3).",
+      "Marky re-long at $116.93 on the first close over the 200-day; XLY +6.68 pct to $119.97; retail beats paid (DKS +14.6, DLTR +11.2, ANF +19.7) (wiki/synthesis.md Section 2 and Wire 5; macro/facts.json sector_etf)."
+    ],
+    "risks": [
+      "Payrolls over 150K with AHE >= +0.4 pct sends the 10Y over 5.00 pct and hits the housing names first (wiki/synthesis.md Section 4).",
+      "A close under the 200-day ($115.03) or no adds until VIX < 20 leaves the re-entry stranded (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 80.0,
+      "relative_momentum": 80.0,
+      "volume_confirmation": 79.7,
+      "regime_fit": 42,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 80.0,
+      "median_return_pct": 2.073,
+      "equal_weight_return_pct": 2.453,
+      "sector_return_vs_spy_pct": 6.078,
+      "sector_rank_among_eleven": 3,
+      "up_volume_share_pct": 79.7,
+      "top_two_contribution_pct": 39.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Real spending 0.0 pct in October, goods deficit -$149.5B, payrolls consensus 90K; the confidence survey closed Nov 17 before the worst of the selloff (wiki/synthesis.md Wire 5).",
+      "Ophelia stays underweight the index: 40 pct is two stocks, one up 16 pct on merger talk (wiki/consumer-discretionary.md)."
+    ],
+    "risks": [
+      "Holiday spending confirms Adobe's >$13B Black Friday forecast and mortgages keep easing (7.21 pct), broadening the rally (wiki/synthesis.md Wire 2 and Wire 5).",
+      "A weak payrolls print takes the 10Y under 4.75 pct, a rate tailwind for housing-linked names (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/consumer-discretionary.md",
+        "source_file_sha": "2a0b29913ad97918c04bf2e815e4f0b0ea36322c",
+        "lead_summary": "XLY rose 6.68% to $119.97, its second-best week on the two-year bars, and gave back every cent of last week's fall but one: the Nov 13 close was $119.98. Monday's $116.93 closed over the 200-day, so I'm long again from there. Tesla did almost half of it on SpaceX merger talk. Every name on this page rose. Confidence jumped to 103.3 and mortgages eased to 7.21%.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLY"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

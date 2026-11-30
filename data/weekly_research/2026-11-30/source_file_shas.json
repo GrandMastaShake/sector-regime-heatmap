@@ -1,0 +1,33 @@
+{
+  "source_repository": "GrandMastaShake/weekly-council-scan",
+  "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+  "files": {
+    "wiki/tech.md": "21db9cca3563724b2487b00e4f550936f951129a",
+    "wiki/semiconductors.md": "f8ea94b6078ae79f8c7db1359cf67faaa6db6c20",
+    "wiki/communication-services.md": "31007e949212ed9e8464d4b08ea22bbe2d94d65c",
+    "wiki/consumer-discretionary.md": "2a0b29913ad97918c04bf2e815e4f0b0ea36322c",
+    "wiki/consumer-staples.md": "58ebb3e116d5f8bba718d1577bd2967ab0417506",
+    "wiki/energy.md": "a5bf63abdc5ff827638f65bea87a0090765de77b",
+    "wiki/financials.md": "bbe0ba42b4b1764fba6264f25d8ea01166ebbdd7",
+    "wiki/healthcare.md": "d4c0d73ceef4dce61f26d4e0f0ce499b969ce4f3",
+    "wiki/industrials.md": "577c87269229efd39e7d9382b0b605b67849d33e",
+    "wiki/materials.md": "0184eebc739b946a8d1fe8d63e6914ba2dc10fa5",
+    "wiki/real-estate.md": "849f0c98bdb4861acc294587993ab0d3800c7e31",
+    "wiki/utilities.md": "349f3e39e2e5895369c0d8574871cdf6244a6db1",
+    "wiki/synthesis.md": "b94d3b428254cb839864485c7d76f61fb4271cb5",
+    "wiki/canary-watch.md": "a4e398d9e46bc2d332a220ca44165b6074e04d21",
+    "wiki/earnings-surveillance.md": "0a80b0877ca765cd8c88beb0625ac25015fd6044",
+    "wiki/economic-calendar.md": "309a9445be75211dd21f744976a65c65d3165210"
+  },
+  "source_age_spread": {
+    "days": 1,
+    "oldest": {
+      "path": "wiki/communication-services.md",
+      "last_updated": "2026-11-27"
+    },
+    "newest": {
+      "path": "wiki/synthesis.md",
+      "last_updated": "2026-11-28"
+    }
+  }
+}

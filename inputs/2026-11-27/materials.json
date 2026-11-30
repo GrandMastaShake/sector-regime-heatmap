@@ -1,0 +1,127 @@
+{
+  "sector": "Materials",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 80.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 35,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 7.001,
+      "equal_weight_return_pct": 7.398,
+      "sector_return_vs_spy_pct": 1.816,
+      "sector_rank_among_eleven": 3,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 31.5,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Ophelia's restriction on new commodity longs stays ON: DXY 104.01, a 52-week closing high (104.32) Monday; only a weekly close under 99 lifts it (wiki/materials.md COUNCIL READ; macro/facts.json cross_asset).",
+      "Friday's metals bounce was a China market-support headline and short covering, not stimulus; Saxo says it is early to call the low (wiki/materials.md; wiki/synthesis.md Section 7.B.6)."
+    ],
+    "risks": [
+      "XLB +7.88 pct and Marky long from $51.21 over the 200-day; the rate chain (VMC +8.9, MLM +8.4, CRH +11.4) carries the fund regardless of the dollar (wiki/synthesis.md Section 2 and Wire 2).",
+      "A close under the 200-day $50.91 ends the long (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 60.0,
+      "relative_momentum": 50.0,
+      "volume_confirmation": 34.7,
+      "regime_fit": 35,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 60.0,
+      "median_return_pct": 0.322,
+      "equal_weight_return_pct": -2.284,
+      "sector_return_vs_spy_pct": 1.342,
+      "sector_rank_among_eleven": 6,
+      "up_volume_share_pct": 34.7,
+      "top_two_contribution_pct": 44.2,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "The miners bounced on estimates that still have to come down; Deutsche Bank has started cutting (wiki/synthesis.md Section 1).",
+      "Gold +3.6 pct to $3,639.60 and copper +0.73 pct on the same contracts -- smaller than the pages' rolled figures (macro/facts.json; wiki/synthesis.md Section 7.A)."
+    ],
+    "risks": [
+      "A weekly DXY close under 99 lifts the restriction and NUE/STLD (under 11x) become starts (wiki/materials.md; wiki/synthesis.md Section 1).",
+      "Beijing's support turns into stimulus and copper breaks out (wiki/synthesis.md Wire 4)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/materials.md",
+        "source_file_sha": "0184eebc739b946a8d1fe8d63e6914ba2dc10fa5",
+        "lead_summary": "Every name on this page rose. XLB gained 7.88% to $52.15, its best week on the two-year bars, a week after its second-worst. The metals bounced on Friday when Beijing pledged to support its stock market: copper, gold and silver all jumped that day. The dollar read 104.01. The restriction on new commodity longs is still ON, and a one-day bounce on a policy headline is not what lifts it. Marky is back in on the 200-day.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLB (week ending 2026-11-27)"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

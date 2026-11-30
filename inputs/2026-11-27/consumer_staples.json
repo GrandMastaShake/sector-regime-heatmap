@@ -1,0 +1,127 @@
+{
+  "sector": "Consumer Staples",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 70.0,
+      "relative_momentum": 0.0,
+      "volume_confirmation": 92.9,
+      "regime_fit": 52,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 70.0,
+      "median_return_pct": 1.219,
+      "equal_weight_return_pct": 0.872,
+      "sector_return_vs_spy_pct": -4.711,
+      "sector_rank_among_eleven": 11,
+      "up_volume_share_pct": 92.9,
+      "top_two_contribution_pct": 43.0,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "XLP closed at a 52-week high ($92.68) in a risk-on week; Marky full size, Ophelia defensive-lean unchanged (wiki/consumer-staples.md COUNCIL READ; wiki/synthesis.md Section 2).",
+      "XLP correlation to SPY 0.168, one of two low readings: still a hedge with VIX at 23.81 (wiki/synthesis.md Section 2; macro/facts.json volatility)."
+    ],
+    "risks": [
+      "Sugar +10.2 pct and a dollar at a 52-week high hit HSY, MDLZ, KO and PEP margins and translation (wiki/consumer-staples.md; wiki/synthesis.md Wire 3).",
+      "A close under the 20-day ($91.10) takes the new half; a risk-on week pulls money out of shelters (wiki/synthesis.md Section 5 and 7.B.5)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 90.0,
+      "relative_momentum": 90.0,
+      "volume_confirmation": 91.3,
+      "regime_fit": 50,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 90.0,
+      "median_return_pct": 5.773,
+      "equal_weight_return_pct": 4.594,
+      "sector_return_vs_spy_pct": 8.219,
+      "sector_rank_among_eleven": 2,
+      "up_volume_share_pct": 91.3,
+      "top_two_contribution_pct": 29.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Staples' dividend sits -248 bps under the 10Y yet the fund rose: it trades as a low-beta stock, not a bond proxy (wiki/synthesis.md Section 1).",
+      "KR and DG report Thu Dec 3 after DLTR's +11 pct, testing grocer margins with food inflation (wiki/synthesis.md Section 5)."
+    ],
+    "risks": [
+      "Staples' own 30 pct scenario warns a risk-on month pulls money out of the sector (wiki/synthesis.md Section 4).",
+      "Costco at 44x and Campbell's 14 pct over target: valuation limits the shelter bid (wiki/synthesis.md Section 1)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/consumer-staples.md",
+        "source_file_sha": "58ebb3e116d5f8bba718d1577bd2967ab0417506",
+        "lead_summary": "XLP rose 2.45% to $92.68, a new 52-week closing high, in a week the index rose 5.58%. It lagged the rally the way it should, and still closed the week at the top. All ten of the largest holdings rose. Altria wants to buy Imperial Brands for about $30 billion. Sugar rose 10% on the March contract with no roll behind it, and that's the trigger. Costco paid a $30 special dividend and is still over its target at 44 times.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLP (week ending 2026-11-27)"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

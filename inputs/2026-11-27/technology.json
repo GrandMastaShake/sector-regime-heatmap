@@ -1,0 +1,141 @@
+{
+  "sector": "Technology",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 90.0,
+      "relative_momentum": 100.0,
+      "volume_confirmation": 96.9,
+      "regime_fit": 40,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 90.0,
+      "median_return_pct": 8.69,
+      "equal_weight_return_pct": 9.613,
+      "sector_return_vs_spy_pct": 4.03,
+      "sector_rank_among_eleven": 1,
+      "up_volume_share_pct": 96.9,
+      "top_two_contribution_pct": 37.3,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "XLK +7.48 pct to $160.15 but 6.5 pct under its 200-day; Ophelia 'reduced, no adds -- unchanged' with HY unread (wiki/tech.md COUNCIL READ; macro/facts.json sector_etf).",
+      "NVIDIA got one answer of three: Huang reinstated, S&P put the AA rating on watch negative, SEC scope and BIS licences open; Huang testifies to Senate Banking Thu Dec 3 (wiki/semiconductors.md; wiki/synthesis.md Section 4).",
+      "Higher low at $148.39 vs $148.09 and SMH +10.0 pct are the first buyers in three weeks, but Marky is flat 54 cents under $160.69 (wiki/synthesis.md Section 2)."
+    ],
+    "risks": [
+      "A close over $160.69 on volume with HY tightening Monday turns the rally into the start of a trend and the low regime_fit is wrong (wiki/tech.md; wiki/synthesis.md Section 5).",
+      "Huang's hearing or CRM/MRVL prints clear the governance and demand questions and the growth bloc (XLK corr 0.946) leads again (wiki/synthesis.md Section 8; wiki/earnings-surveillance.md)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 0.0,
+      "relative_momentum": 0.0,
+      "volume_confirmation": 0.0,
+      "regime_fit": 38,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 0.0,
+      "median_return_pct": -20.039,
+      "equal_weight_return_pct": -19.02,
+      "sector_return_vs_spy_pct": -15.395,
+      "sector_rank_among_eleven": 11,
+      "up_volume_share_pct": 0.0,
+      "top_two_contribution_pct": 33.5,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "The month window holds the Dec 9 hike (~95-99 pct priced) with Broadcom and Adobe that evening, CPI Dec 10, Oracle Dec 14 and Micron Dec 17 (macro/facts.json policy; wiki/synthesis.md Section 8).",
+      "Multiples rose on price alone: SMH 23.8x from 21.6x, XLK ~28.2x, no estimate raised; ADI fell 17.4 pct on a flat guide -- the market sells peaks (wiki/synthesis.md Section 1; wiki/semiconductors.md COUNCIL READ)."
+    ],
+    "risks": [
+      "Credit tightens with stocks and SPY regains $733.34: the single biggest opportunity in the synthesis would pull the month components (0/0/0) up fast (wiki/synthesis.md Section 4).",
+      "AI demand stays firm (Dell beat and raise, OpenAI-TensorWave 457MW) and the funding worry fades (wiki/synthesis.md Section 4 and 7.B.3)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/tech.md",
+        "source_file_sha": "21db9cca3563724b2487b00e4f550936f951129a",
+        "lead_summary": "XLK rose 7.48% to $160.15 in a four-session Thanksgiving week, its best week since May 8, after a 12.5% loss the week before. Almost all of it came Monday: Nvidia's board reinstated Jensen Huang as CEO less than two weeks after accepting his resignation, and NVDA rose 31.5% in a day, its best since 2003 (Yahoo Finance). XLK gained 9.0% that day, then gave back 4.1% on Tuesday and Wednesday as BNP Paribas cut Micron and S&P Global put Nvidia's credit rating on watch negative. The half-day Friday added 2.8%. All ten top holdings rose, though AMD by only 0.04%. NVDA finished +19.9% at $150.49, its best week on the two-year bars, and still 25.7% under its 200D. VIX fell from 35.89 to 23.81. The fund closed 54 cents under the $160.69 gap Marky wanted filled.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLK"
+        ]
+      },
+      {
+        "source_path": "wiki/semiconductors.md",
+        "source_file_sha": "f8ea94b6078ae79f8c7db1359cf67faaa6db6c20",
+        "lead_summary": "Semiconductors are the new oil. Every AI model, every data center, every autonomous car runs on silicon. When the chip cycle turns, the world feels it.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving SMH"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "sector": "Real Estate",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 20.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 48,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 3.89,
+      "equal_weight_return_pct": 3.464,
+      "sector_return_vs_spy_pct": -2.119,
+      "sector_rank_among_eleven": 9,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 30.6,
+      "constituents_used": 9,
+      "constituents_expected": 9,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Ophelia back to normal size: second Friday under 5.00 pct (10Y 4.936) and the fund over its 200-day ($44.14 vs $43.09) (wiki/real-estate.md COUNCIL READ; macro/facts.json rates).",
+      "Freddie Mac 30-year 7.21 pct from 7.28, new home sales +14.2 pct, SPG at a two-year high, O over its 200-day (wiki/synthesis.md Wire 2)."
+    ],
+    "risks": [
+      "Payrolls over 150K with AHE >= +0.4 pct puts the 10Y back over 5.00 pct and undoes the size; defensive over 5.30 pct or under $42.13 (wiki/synthesis.md Section 4; wiki/real-estate.md).",
+      "EQIX and DLR recovered less than a third of last week: data centers carry the AI-funding risk (wiki/synthesis.md Wire 1)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 55.6,
+      "relative_momentum": 70.0,
+      "volume_confirmation": 75.4,
+      "regime_fit": 45,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 55.6,
+      "median_return_pct": 2.698,
+      "equal_weight_return_pct": 2.067,
+      "sector_return_vs_spy_pct": 5.693,
+      "sector_rank_among_eleven": 4,
+      "up_volume_share_pct": 75.4,
+      "top_two_contribution_pct": 39.6,
+      "constituents_used": 9,
+      "constituents_expected": 9,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "The calendar starts a third of its duration add at a ~2.79 pct real 10Y; the rest waits for payrolls (wiki/synthesis.md Section 3 and 8).",
+      "Real estate's 3.34 pct yield sits -160 bps under the 10Y; the funds trade as low-beta stocks, not bonds (wiki/synthesis.md Section 1)."
+    ],
+    "risks": [
+      "A Fed that hikes Dec 9 with hawkish guidance and CPI Dec 10 hot again keeps the 10Y over 5.00 pct (wiki/synthesis.md Section 8).",
+      "A weak payrolls print takes the 10Y under 4.75 pct and makes this too low (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/real-estate.md",
+        "source_file_sha": "849f0c98bdb4861acc294587993ab0d3800c7e31",
+        "lead_summary": "The 10-year closed under 5% for a second Friday, 4.94%, and this time the fund went with it: XLRE rose 3.96% to $44.14, back over its 200-day on Tuesday. That's the condition I set last week, and I'm back to normal size. Every large name rose. Simon closed at a two-year high. Mortgages eased to 7.21%. The rally was a risk-on week, not a rates week, but the 10-year didn't fight it, and for this sector that's enough.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLRE (week ending 2026-11-27)"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}

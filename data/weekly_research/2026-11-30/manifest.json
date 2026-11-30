@@ -1,0 +1,236 @@
+{
+  "schema_version": 2,
+  "as_of_date": "2026-11-30",
+  "imported_at_utc": "2026-11-29T15:43:57.807370+00:00",
+  "source": {
+    "owner": "GrandMastaShake",
+    "repo": "weekly-council-scan",
+    "branch": "main",
+    "cadence": "weekly",
+    "role": "slow_moving_research_prior",
+    "required_provenance": [
+      "source_commit_sha",
+      "source_file_sha",
+      "source_path",
+      "imported_at_utc"
+    ]
+  },
+  "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+  "provenance_verified": true,
+  "files": [
+    {
+      "source_path": "wiki/tech.md",
+      "source_file_sha": "21db9cca3563724b2487b00e4f550936f951129a",
+      "content_sha256": "0512c2cc47c6894fe1f1cb8aebdff8cc207040750ba32da9b0fc4b2f85c9888f",
+      "snapshot_path": "technology.json",
+      "role": "sector",
+      "sector": "Technology"
+    },
+    {
+      "source_path": "wiki/semiconductors.md",
+      "source_file_sha": "f8ea94b6078ae79f8c7db1359cf67faaa6db6c20",
+      "content_sha256": "7eb14bd02fc69ac7e6fb8584ba27343ecb0adecd740c96b54d16f8cbd78c20cb",
+      "snapshot_path": "technology.json",
+      "role": "sector",
+      "sector": "Technology"
+    },
+    {
+      "source_path": "wiki/communication-services.md",
+      "source_file_sha": "31007e949212ed9e8464d4b08ea22bbe2d94d65c",
+      "content_sha256": "b4183839561d941a30b2667be80c0c4e3cc969404defd0c98b104cd4bab0bb56",
+      "snapshot_path": "communication_services.json",
+      "role": "sector",
+      "sector": "Communication Services"
+    },
+    {
+      "source_path": "wiki/consumer-discretionary.md",
+      "source_file_sha": "2a0b29913ad97918c04bf2e815e4f0b0ea36322c",
+      "content_sha256": "b2d9ae3ef9b2c22f84518ba3ccf63b743349b068beb68aaea8bf2d5e5ce4360e",
+      "snapshot_path": "consumer_discretionary.json",
+      "role": "sector",
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "source_path": "wiki/consumer-staples.md",
+      "source_file_sha": "58ebb3e116d5f8bba718d1577bd2967ab0417506",
+      "content_sha256": "df22ea77607d667121a1386c552eb79c456740a7abc22e971e212fe404a6948f",
+      "snapshot_path": "consumer_staples.json",
+      "role": "sector",
+      "sector": "Consumer Staples"
+    },
+    {
+      "source_path": "wiki/energy.md",
+      "source_file_sha": "a5bf63abdc5ff827638f65bea87a0090765de77b",
+      "content_sha256": "5f2a09ef82bd5fc94ded1f8c1f008cc292557862a8f93c7d263e67d280ce448a",
+      "snapshot_path": "energy.json",
+      "role": "sector",
+      "sector": "Energy"
+    },
+    {
+      "source_path": "wiki/financials.md",
+      "source_file_sha": "bbe0ba42b4b1764fba6264f25d8ea01166ebbdd7",
+      "content_sha256": "b20f73f05660fea5624ba69a108993e51500908acbd9e42d6aea7450493e15ed",
+      "snapshot_path": "financials.json",
+      "role": "sector",
+      "sector": "Financials"
+    },
+    {
+      "source_path": "wiki/healthcare.md",
+      "source_file_sha": "d4c0d73ceef4dce61f26d4e0f0ce499b969ce4f3",
+      "content_sha256": "d4669baa1405add2ddeabddee4fab14f0b8e9a19fc5e4a1c906f0e1093743ee6",
+      "snapshot_path": "healthcare.json",
+      "role": "sector",
+      "sector": "Healthcare"
+    },
+    {
+      "source_path": "wiki/industrials.md",
+      "source_file_sha": "577c87269229efd39e7d9382b0b605b67849d33e",
+      "content_sha256": "69580c93d68d858dda463832390a40d9de0ddc3ee3c622fd3303d00b94b1dfae",
+      "snapshot_path": "industrials.json",
+      "role": "sector",
+      "sector": "Industrials"
+    },
+    {
+      "source_path": "wiki/materials.md",
+      "source_file_sha": "0184eebc739b946a8d1fe8d63e6914ba2dc10fa5",
+      "content_sha256": "f6bb21a562c827d256a6f68d7c94a1d5c40ceb9003990fad1ada1081dd7f9ab8",
+      "snapshot_path": "materials.json",
+      "role": "sector",
+      "sector": "Materials"
+    },
+    {
+      "source_path": "wiki/real-estate.md",
+      "source_file_sha": "849f0c98bdb4861acc294587993ab0d3800c7e31",
+      "content_sha256": "9d7343e3e1a5d91092dd7cbe1e14b01c7a63696ce2c8342449b47b2bc02bde40",
+      "snapshot_path": "real_estate.json",
+      "role": "sector",
+      "sector": "Real Estate"
+    },
+    {
+      "source_path": "wiki/utilities.md",
+      "source_file_sha": "349f3e39e2e5895369c0d8574871cdf6244a6db1",
+      "content_sha256": "9aa56669bf5d9d3684b75278e7b8cad30721085d4ed85dc92130d24abaf9a0d7",
+      "snapshot_path": "utilities.json",
+      "role": "sector",
+      "sector": "Utilities"
+    },
+    {
+      "source_path": "wiki/synthesis.md",
+      "source_file_sha": "b94d3b428254cb839864485c7d76f61fb4271cb5",
+      "content_sha256": "7465f74cb36303ac3939d6be2c689be74f1add22e423907c4071742da9ff0c00",
+      "snapshot_path": "cross_sector.json",
+      "role": "cross_sector",
+      "sector": null
+    },
+    {
+      "source_path": "wiki/canary-watch.md",
+      "source_file_sha": "a4e398d9e46bc2d332a220ca44165b6074e04d21",
+      "content_sha256": "eaca319538c8021920f51b53600b938cd792c0f8a9a36c8e1ff86f7ce41cbf30",
+      "snapshot_path": "cross_sector.json",
+      "role": "cross_sector",
+      "sector": null
+    },
+    {
+      "source_path": "wiki/earnings-surveillance.md",
+      "source_file_sha": "0a80b0877ca765cd8c88beb0625ac25015fd6044",
+      "content_sha256": "85de60a2afc8e81885476d7afc643e54298da4a835175a8419af58043c18d954",
+      "snapshot_path": "cross_sector.json",
+      "role": "cross_sector",
+      "sector": null
+    },
+    {
+      "source_path": "wiki/economic-calendar.md",
+      "source_file_sha": "309a9445be75211dd21f744976a65c65d3165210",
+      "content_sha256": "5e511ea315bff0233bedd7ee49eec88b6b8154a8a44271ade0fdc03c11c8fdec",
+      "snapshot_path": "cross_sector.json",
+      "role": "cross_sector",
+      "sector": null
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Technology",
+      "snapshot_path": "technology.json",
+      "source_paths": [
+        "wiki/tech.md",
+        "wiki/semiconductors.md"
+      ]
+    },
+    {
+      "sector": "Communication Services",
+      "snapshot_path": "communication_services.json",
+      "source_paths": [
+        "wiki/communication-services.md"
+      ]
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "snapshot_path": "consumer_discretionary.json",
+      "source_paths": [
+        "wiki/consumer-discretionary.md"
+      ]
+    },
+    {
+      "sector": "Consumer Staples",
+      "snapshot_path": "consumer_staples.json",
+      "source_paths": [
+        "wiki/consumer-staples.md"
+      ]
+    },
+    {
+      "sector": "Energy",
+      "snapshot_path": "energy.json",
+      "source_paths": [
+        "wiki/energy.md"
+      ]
+    },
+    {
+      "sector": "Financials",
+      "snapshot_path": "financials.json",
+      "source_paths": [
+        "wiki/financials.md"
+      ]
+    },
+    {
+      "sector": "Healthcare",
+      "snapshot_path": "healthcare.json",
+      "source_paths": [
+        "wiki/healthcare.md"
+      ]
+    },
+    {
+      "sector": "Industrials",
+      "snapshot_path": "industrials.json",
+      "source_paths": [
+        "wiki/industrials.md"
+      ]
+    },
+    {
+      "sector": "Materials",
+      "snapshot_path": "materials.json",
+      "source_paths": [
+        "wiki/materials.md"
+      ]
+    },
+    {
+      "sector": "Real Estate",
+      "snapshot_path": "real_estate.json",
+      "source_paths": [
+        "wiki/real-estate.md"
+      ]
+    },
+    {
+      "sector": "Utilities",
+      "snapshot_path": "utilities.json",
+      "source_paths": [
+        "wiki/utilities.md"
+      ]
+    }
+  ],
+  "cross_sector_sources": [
+    "wiki/synthesis.md",
+    "wiki/canary-watch.md",
+    "wiki/earnings-surveillance.md",
+    "wiki/economic-calendar.md"
+  ]
+}

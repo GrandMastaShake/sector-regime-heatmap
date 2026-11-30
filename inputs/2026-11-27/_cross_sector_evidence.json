@@ -1,0 +1,58 @@
+{
+  "available": true,
+  "snapshot": "2026-11-30",
+  "extracts": [
+    {
+      "source_path": "wiki/synthesis.md",
+      "source_file_sha": "b94d3b428254cb839864485c7d76f61fb4271cb5",
+      "lead_summary": "",
+      "sections": [
+        "1. CECIL'S SYNTHESIS \u2014 Fundamentalist Lens",
+        "2. MARKY'S SYNTHESIS \u2014 Technician Lens",
+        "3. OPHELIA'S SYNTHESIS \u2014 Macro Lens",
+        "4. CONSENSUS SYNTHESIS",
+        "5. MONDAY WATCHLIST",
+        "6. CROSS-SECTOR CONNECTIONS \u2014 The Hidden Wires"
+      ]
+    },
+    {
+      "source_path": "wiki/canary-watch.md",
+      "source_file_sha": "a4e398d9e46bc2d332a220ca44165b6074e04d21",
+      "lead_summary": "The canary does not predict the mine collapse. It simply dies first. Watch the canary.",
+      "sections": [
+        "VOLATILITY REGIME",
+        "YIELD CURVE",
+        "CREDIT SPREADS",
+        "MARKET BREADTH",
+        "SECTOR CORRELATION MATRIX",
+        "SECTOR ROTATION FLOW"
+      ]
+    },
+    {
+      "source_path": "wiki/earnings-surveillance.md",
+      "source_file_sha": "0a80b0877ca765cd8c88beb0625ac25015fd6044",
+      "lead_summary": "Earnings are the moment of truth. Everything else is just opinion.",
+      "sections": [
+        "THIS WEEK'S EARNINGS GAUNTLET (Nov 30 \u2013 Dec 4)",
+        "NEXT WEEK'S EARNINGS PREVIEW (Dec 7 \u2013 Dec 11)",
+        "THE BIG 3 (+4): STATUS AND FORWARD LOOK",
+        "SECTOR EARNINGS DENSITY",
+        "CONSENSUS VS WHISPER",
+        "HISTORICAL BEAT RATES"
+      ]
+    },
+    {
+      "source_path": "wiki/economic-calendar.md",
+      "source_file_sha": "309a9445be75211dd21f744976a65c65d3165210",
+      "lead_summary": "The Fed doesn't care about your P/E ratios. The CPI does.",
+      "sections": [
+        "THIS WEEK IN REVIEW",
+        "NEXT WEEK'S GAUNTLET",
+        "REGIME RISK FLAGS",
+        "HISTORICAL SURPRISE LOG",
+        "FULL YEAR REFERENCE",
+        "COUNCIL READ"
+      ]
+    }
+  ]
+}

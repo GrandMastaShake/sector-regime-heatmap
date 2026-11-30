@@ -1,0 +1,127 @@
+{
+  "sector": "Utilities",
+  "as_of_date": "2026-11-27",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 121,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 10.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 45,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 2.783,
+      "equal_weight_return_pct": 2.959,
+      "sector_return_vs_spy_pct": -2.624,
+      "sector_rank_among_eleven": 10,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 38.7,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "Ophelia constructive on the regulated wires at half size, avoid the merchant pair; no trigger this week (wiki/utilities.md COUNCIL READ).",
+      "Marky flat: four up closes, none over the 200-day $43.91; XLU +2.44 pct caught under half the index bounce (wiki/utilities.md; macro/facts.json sector_etf)."
+    ],
+    "risks": [
+      "A close over $43.91 buys Marky's starter; Duke and WEC at highs show the sector's bid (wiki/utilities.md; wiki/synthesis.md Section 5).",
+      "XLU correlation to SPY rose to 0.591 (+0.246): it is no longer a hedge, and a risk-off week hits it with the index (wiki/synthesis.md Section 2)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 50.0,
+      "relative_momentum": 40.0,
+      "volume_confirmation": 52.5,
+      "regime_fit": 45,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 50.0,
+      "median_return_pct": -2.397,
+      "equal_weight_return_pct": -3.895,
+      "sector_return_vs_spy_pct": -0.269,
+      "sector_rank_among_eleven": 7,
+      "up_volume_share_pct": 52.5,
+      "top_two_contribution_pct": 45.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-10-30",
+      "window_to": "2026-11-27"
+    },
+    "why": [
+      "A Fed that leans to hikes on Dec 9 is not a reason to add duration; the 10Y under 5 pct has not been the driver (wiki/utilities.md Ophelia Verdict).",
+      "The AI-power pair did not heal: CEG a new 52-week closing low, VST -19.3 pct from Cecil's basis (wiki/synthesis.md Section 1 and 5)."
+    ],
+    "risks": [
+      "Utilities' own wild card: a risk-on month pulls money out and they lag outright (wiki/synthesis.md Section 7.B.5).",
+      "A close under the 50-day $42.09 turns Marky bearish (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-11-30",
+    "extracts": [
+      {
+        "source_path": "wiki/utilities.md",
+        "source_file_sha": "349f3e39e2e5895369c0d8574871cdf6244a6db1",
+        "lead_summary": "A four-session holiday week, and every one of the eighteen names on this page rose. XLU closed $43.73, +2.4%, and finished 18 cents under the 200-day it lost last week. The index bounced harder (SPY +5.6%), so this was a recovery week, not a defensive one. The 10-year barely moved: 4.94%, +3bp, still under 5%. Duke made new 52-week closing highs on three of the four days; WEC made one Wednesday. Constellation made a new 52-week closing low on Wednesday and finished up 0.3% on the week. Nothing new from the Eaton courtroom or for PG&E. Virginia's merger hearing ran into the holiday week.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLU"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-11-30",
+    "source_commit_sha": "3380bf6778e24e98124fa1efc5c10bb7febfcadd",
+    "provenance_verified": true
+  }
+}
