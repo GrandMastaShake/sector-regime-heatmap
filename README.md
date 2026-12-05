@@ -185,48 +185,44 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-03** -- observation, not a forecast -- `data/tape/2026-12-03.json`
+**As of 2026-12-04** -- observation, not a forecast -- `data/tape/2026-12-04.json`
 
-> 📏 &nbsp;**72 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
-> 
-> 📅 &nbsp;**More weekdays than sessions.** The 5d window runs from the 2026-11-25 close to the 2026-12-03 close: 6 weekdays, 5 sessions, so at least 1 weekday in it has no session in the panel. A weekday without a session is a market holiday or a session the feed never wrote, and the panel cannot tell which.
+> 📏 &nbsp;**73 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Technology              ·······│███████    +15.20    100%    100%
-Industrials             ·······│███····     +5.80    100%    100%
-Utilities               ·······│█······     +2.95     90%     98%
-Materials               ·······│█······     +2.35     80%     97%
-Energy                  ·······│█······     +1.87    100%    100%
-Communication Services  ·······│·······     -0.17    100%    100%
-Consumer Discretionary  ······█│·······     -1.16     40%     67%
-Healthcare              ······█│·······     -1.69     56%     65%
-Financials              ·····██│·······     -3.40     60%     60%
-Real Estate             ·····██│·······     -3.41     33%     21%
-Consumer Staples        ·····██│·······     -3.68     50%     26%
+Technology              ·······│███████     +7.14     80%     33%
+Materials               ·······│███····     +3.43     70%     92%
+Industrials             ·······│███····     +3.36     90%     34%
+Energy                  ·······│███····     +2.76     70%     70%
+Utilities               ·······│██·····     +2.36     80%     79%
+Healthcare              ·······│██·····     +1.97     67%     45%
+Communication Services  ·······│█······     +1.22     60%     25%
+Consumer Discretionary  ·······│·······     +0.36     70%     80%
+Real Estate             ·······│·······     +0.35     44%     35%
+Consumer Staples        ·······│·······     -0.16     50%     24%
+Financials              ····███│·······     -3.16     30%      9%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | +2.17% | +2.12 | +4.66% | +1.51 |
+| Gold | `series.GLD` SPDR Gold Shares | +1.23% | +2.74 | +3.74% | +3.77 |
 | US dollar | `fx.DXY` US Dollar Index | missing | missing | missing | missing |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -11.97% | -12.02 | -12.83% | -15.98 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -7.07% | -5.56 | -18.59% | -18.56 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
 
-- **US dollar**: absent from fx at 2026-12-03 (the feed says: DX-Y.NYB: the bar dated 2026-12-03 is a quote until the exchange settlement is loaded, and is not read before 2026-12-04T13:00Z (now 2026-12-03T21:10Z)).
+- **US dollar**: absent from fx at 2026-12-04 (the feed says: DX-Y.NYB: the bar dated 2026-12-04 is a quote until the exchange settlement is loaded, and is not read before 2026-12-05T13:00Z (now 2026-12-05T03:05Z)).
 
 <details>
-<summary><b>Panel warnings (3)</b></summary>
+<summary><b>Panel warnings (1)</b></summary>
 
-- Industrials/week: RKLB moved 27.88 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
-- Technology/week: CRWD moved 29.78 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
-- Technology/week: RGTI moved 53.25 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
+- Technology/week: RGTI moved 25.15 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
 
 </details>
 
