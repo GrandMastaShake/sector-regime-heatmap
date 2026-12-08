@@ -185,44 +185,45 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-04** -- observation, not a forecast -- `data/tape/2026-12-04.json`
+**As of 2026-12-07** -- observation, not a forecast -- `data/tape/2026-12-07.json`
 
-> 📏 &nbsp;**73 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
+> 📏 &nbsp;**74 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Technology              ·······│███████     +7.14     80%     33%
-Materials               ·······│███····     +3.43     70%     92%
-Industrials             ·······│███····     +3.36     90%     34%
-Energy                  ·······│███····     +2.76     70%     70%
-Utilities               ·······│██·····     +2.36     80%     79%
-Healthcare              ·······│██·····     +1.97     67%     45%
-Communication Services  ·······│█······     +1.22     60%     25%
-Consumer Discretionary  ·······│·······     +0.36     70%     80%
-Real Estate             ·······│·······     +0.35     44%     35%
-Consumer Staples        ·······│·······     -0.16     50%     24%
-Financials              ····███│·······     -3.16     30%      9%
+Industrials             ·······│███████     +4.29     70%     28%
+Healthcare              ·······│█████··     +3.35     67%     45%
+Materials               ·······│█████··     +3.01     60%     86%
+Energy                  ·······│█████··     +3.00     60%     69%
+Consumer Staples        ·······│█████··     +2.77     60%     46%
+Communication Services  ·······│████···     +2.71     60%     44%
+Real Estate             ·······│████···     +2.35     67%     58%
+Utilities               ·······│████···     +2.29     90%     81%
+Technology              ·······│███····     +1.99     60%     20%
+Consumer Discretionary  ······█│·······     -0.35     40%     11%
+Financials              ······█│·······     -0.73     20%      7%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | +1.23% | +2.74 | +3.74% | +3.77 |
+| Gold | `series.GLD` SPDR Gold Shares | -0.15% | +0.80 | +4.28% | +5.89 |
 | US dollar | `fx.DXY` US Dollar Index | missing | missing | missing | missing |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -7.07% | -5.56 | -18.59% | -18.56 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -2.23% | -1.27 | -18.21% | -16.61 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
 
-- **US dollar**: absent from fx at 2026-12-04 (the feed says: DX-Y.NYB: the bar dated 2026-12-04 is a quote until the exchange settlement is loaded, and is not read before 2026-12-05T13:00Z (now 2026-12-05T03:05Z)).
+- **US dollar**: absent from fx at 2026-12-07 (the feed says: DX-Y.NYB: the bar dated 2026-12-07 is a quote until the exchange settlement is loaded, and is not read before 2026-12-08T13:00Z (now 2026-12-08T07:17Z)).
 
 <details>
-<summary><b>Panel warnings (1)</b></summary>
+<summary><b>Panel warnings (2)</b></summary>
 
-- Technology/week: RGTI moved 25.15 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
+- Industrials/day: MOD moved 32.59 pct -- move beyond 25.0 pct over 1 session(s); check for an unhandled corporate action
+- Industrials/week: MOD moved 32.06 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
 
 </details>
 
