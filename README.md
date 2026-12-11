@@ -185,47 +185,46 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-09** -- observation, not a forecast -- `data/tape/2026-12-09.json`
+**As of 2026-12-10** -- observation, not a forecast -- `data/tape/2026-12-10.json`
 
-> 📏 &nbsp;**75 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
+> 📏 &nbsp;**76 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
 > 
-> 📅 &nbsp;**More weekdays than sessions.** The 1d window runs from the 2026-12-07 close to the 2026-12-09 close: 2 weekdays, 1 session, so at least 1 weekday in it has no session in the panel. The 5d window runs from the 2026-12-01 close to the 2026-12-09 close: 6 weekdays, 5 sessions, so at least 1 weekday in it has no session in the panel. A weekday without a session is a market holiday or a session the feed never wrote, and the panel cannot tell which.
+> 📅 &nbsp;**More weekdays than sessions.** The 5d window runs from the 2026-12-02 close to the 2026-12-10 close: 6 weekdays, 5 sessions, so at least 1 weekday in it has no session in the panel. A weekday without a session is a market holiday or a session the feed never wrote, and the panel cannot tell which.
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Industrials             ·······│███████     +8.98     60%     83%
-Consumer Staples        ·······│███····     +3.75     70%     53%
-Healthcare              ·······│███····     +3.27     78%     63%
-Real Estate             ·······│██·····     +3.09     56%     40%
-Materials               ·······│██·····     +2.98     50%     62%
-Communication Services  ·······│██·····     +2.80     60%     44%
-Energy                  ·······│█······     +1.06     30%     40%
-Financials              ·······│█······     +0.98     30%      9%
-Consumer Discretionary  ·······│·······     +0.61     50%     20%
-Utilities               ·······│·······     -0.09     30%     21%
-Technology              ·······│·······     -0.45     30%     13%
+Industrials             ·······│███████     +8.94     20%      7%
+Communication Services  ·······│████···     +4.61     60%     43%
+Consumer Staples        ·······│███····     +4.13     30%     25%
+Real Estate             ·······│███····     +4.00     33%     22%
+Consumer Discretionary  ·······│█······     +1.27     30%     12%
+Materials               ·······│█······     +1.01     10%      2%
+Energy                  ·······│█······     +0.98      0%      0%
+Healthcare              ·······│█······     +0.72     11%      2%
+Financials              ·······│·······     +0.63     10%     12%
+Utilities               ······█│·······     -1.05     10%      3%
+Technology              ····███│·······     -3.59     10%      5%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | +1.83% | +1.33 | +6.68% | +8.62 |
+| Gold | `series.GLD` SPDR Gold Shares | -4.13% | -1.20 | +0.81% | +5.60 |
 | US dollar | `fx.DXY` US Dollar Index | missing | missing | missing | missing |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | +5.27% | +4.77 | -17.03% | -15.09 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -5.68% | -2.75 | -20.59% | -15.80 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
 
-- **US dollar**: absent from fx at 2026-12-09 (the feed says: DX-Y.NYB: the bar dated 2026-12-09 is a quote until the exchange settlement is loaded, and is not read before 2026-12-10T13:00Z (now 2026-12-10T09:57Z)).
+- **US dollar**: absent from fx at 2026-12-10 (the feed says: DX-Y.NYB: the bar dated 2026-12-10 is a quote until the exchange settlement is loaded, and is not read before 2026-12-11T13:00Z (now 2026-12-11T11:09Z)).
 
 <details>
-<summary><b>Panel warnings (2)</b></summary>
+<summary><b>Panel warnings (1)</b></summary>
 
-- Industrials/day: MOD moved 32.76 pct -- move beyond 25.0 pct over 1 session(s); check for an unhandled corporate action
-- Industrials/week: MOD moved 72.7 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
+- Industrials/week: MOD moved 76.84 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
 
 </details>
 
