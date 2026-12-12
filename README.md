@@ -185,46 +185,44 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-10** -- observation, not a forecast -- `data/tape/2026-12-10.json`
+**As of 2026-12-11** -- observation, not a forecast -- `data/tape/2026-12-11.json`
 
-> 📏 &nbsp;**76 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
-> 
-> 📅 &nbsp;**More weekdays than sessions.** The 5d window runs from the 2026-12-02 close to the 2026-12-10 close: 6 weekdays, 5 sessions, so at least 1 weekday in it has no session in the panel. A weekday without a session is a market holiday or a session the feed never wrote, and the panel cannot tell which.
+> 📏 &nbsp;**78 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Industrials             ·······│███████     +8.94     20%      7%
-Communication Services  ·······│████···     +4.61     60%     43%
-Consumer Staples        ·······│███····     +4.13     30%     25%
-Real Estate             ·······│███····     +4.00     33%     22%
-Consumer Discretionary  ·······│█······     +1.27     30%     12%
-Materials               ·······│█······     +1.01     10%      2%
-Energy                  ·······│█······     +0.98      0%      0%
-Healthcare              ·······│█······     +0.72     11%      2%
-Financials              ·······│·······     +0.63     10%     12%
-Utilities               ······█│·······     -1.05     10%      3%
-Technology              ····███│·······     -3.59     10%      5%
+Industrials             ·······│███████     +8.63     30%     86%
+Communication Services  ·······│████···     +4.83     70%     87%
+Financials              ·······│█······     +1.70     20%     18%
+Real Estate             ·······│█······     +1.36     11%     11%
+Consumer Discretionary  ·······│█······     +1.12     30%     21%
+Consumer Staples        ······█│·······     -0.80      0%      0%
+Healthcare              ·····██│·······     -1.86     11%      2%
+Materials               ·····██│·······     -2.06     10%      4%
+Energy                  ·····██│·······     -3.00      0%      0%
+Utilities               ····███│·······     -3.49     10%      4%
+Technology              ···████│·······     -4.43     10%      4%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | -4.13% | -1.20 | +0.81% | +5.60 |
+| Gold | `series.GLD` SPDR Gold Shares | +0.78% | +0.53 | -1.76% | +1.37 |
 | US dollar | `fx.DXY` US Dollar Index | missing | missing | missing | missing |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -5.68% | -2.75 | -20.59% | -15.80 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -1.77% | -2.02 | -4.64% | -1.51 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
 
-- **US dollar**: absent from fx at 2026-12-10 (the feed says: DX-Y.NYB: the bar dated 2026-12-10 is a quote until the exchange settlement is loaded, and is not read before 2026-12-11T13:00Z (now 2026-12-11T11:09Z)).
+- **US dollar**: absent from fx at 2026-12-11 (the feed says: DX-Y.NYB: the bar dated 2026-12-11 is a quote until the exchange settlement is loaded, and is not read before 2026-12-12T13:00Z (now 2026-12-12T02:27Z)).
 
 <details>
 <summary><b>Panel warnings (1)</b></summary>
 
-- Industrials/week: MOD moved 76.84 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
+- Industrials/week: MOD moved 77.43 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
 
 </details>
 
