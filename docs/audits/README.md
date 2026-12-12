@@ -62,3 +62,4 @@ failed.
 | 2026-12-09 | 2026-12-04 | 333/338 | 7.0 (across both weeks) | -6.48% (ALERT; trigger fired 2026-11-20) | 8/0 | 1 (evaluation coverage) |
 | 2026-12-10 | 2026-12-04 | 333/338 | 7.0 (across both weeks) | -6.48% (ALERT; trigger fired 2026-11-20) | 8/0 | 1 (evaluation coverage); WARN lost daily session 2026-12-08 |
 | 2026-12-11 | 2026-12-04 | 333/338 | 7.0 (across both weeks) | -6.48% (ALERT; trigger fired 2026-11-20) | 8/0 | 1 (evaluation coverage); WARN lost daily session 2026-12-08 |
+| 2026-12-12 | 2026-12-04 | 333/338 | 7.0 (across both weeks) | -6.48% (ALERT; trigger fired 2026-11-20) | 8/0 | 1 (evaluation coverage) |
