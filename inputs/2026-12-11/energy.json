@@ -1,0 +1,127 @@
+{
+  "sector": "Energy",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 0.0,
+      "relative_momentum": 20.0,
+      "volume_confirmation": 0.0,
+      "regime_fit": 30,
+      "macro_catalyst": 35
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 0.0,
+      "median_return_pct": -6.31,
+      "equal_weight_return_pct": -6.127,
+      "sector_return_vs_spy_pct": -2.997,
+      "sector_rank_among_eleven": 9,
+      "up_volume_share_pct": 0.0,
+      "top_two_contribution_pct": 28.5,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "The war premium came out: WTI -7.2 pct to $77.20 on reported Iran de-escalation plus crude and distillate builds (macro/facts.json cross_asset; wiki/energy.md).",
+      "XLE -6.50 pct to $58.82, $1.00 under its 200-day on double volume (60.7M); all thirteen large caps fell and Marky stopped (wiki/energy.md; wiki/synthesis.md Section 2)."
+    ],
+    "risks": [
+      "The de-escalation is on secondary outlets only; the premium 'can come back as fast as it left' (wiki/synthesis.md Section 3 and 4).",
+      "A close back over $59.82 this week is a failed breakdown; WTI January expiry Dec 18-21 (wiki/synthesis.md Section 2 and 8)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 10.0,
+      "relative_momentum": 20.0,
+      "volume_confirmation": 3.9,
+      "regime_fit": 30,
+      "macro_catalyst": 35
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 10.0,
+      "median_return_pct": -10.38,
+      "equal_weight_return_pct": -10.08,
+      "sector_return_vs_spy_pct": -3.574,
+      "sector_rank_among_eleven": 9,
+      "up_volume_share_pct": 3.9,
+      "top_two_contribution_pct": 32.6,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "The war premium came out: WTI -7.2 pct to $77.20 on reported Iran de-escalation plus crude and distillate builds (macro/facts.json cross_asset; wiki/energy.md).",
+      "XLE -6.50 pct to $58.82, $1.00 under its 200-day on double volume (60.7M); all thirteen large caps fell and Marky stopped (wiki/energy.md; wiki/synthesis.md Section 2)."
+    ],
+    "risks": [
+      "The de-escalation is on secondary outlets only; the premium 'can come back as fast as it left' (wiki/synthesis.md Section 3 and 4).",
+      "A close back over $59.82 this week is a failed breakdown; WTI January expiry Dec 18-21 (wiki/synthesis.md Section 2 and 8)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/energy.md",
+        "source_file_sha": "931c726dab815ae771960f1a8cab668e6c5790c7",
+        "lead_summary": "The war premium came out of the barrel on Friday. Several outlets reported a U.S. House vote to curb involvement in the Iran war and a change of leadership in Israel, and crude fell about 6% on the day to its lowest since August. January WTI settled $83.15 last week and reads **$76.95** tonight (Fri evening): about -$6.20, provisional until Saturday's settlement load. February Brent about -$7.14. XLE fell 6.5% to $58.82, $1.00 under its 200-day, on 60.7M shares Friday, double its 20-day average. All thirteen large caps fell. Trigger met: the XLE move, the WTI move and a reported de-escalation.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLE"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "sector": "Consumer Discretionary",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 30.0,
+      "relative_momentum": 60.0,
+      "volume_confirmation": 21.4,
+      "regime_fit": 35,
+      "macro_catalyst": 38
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 30.0,
+      "median_return_pct": -1.253,
+      "equal_weight_return_pct": -2.007,
+      "sector_return_vs_spy_pct": 1.123,
+      "sector_rank_among_eleven": 5,
+      "up_volume_share_pct": 21.4,
+      "top_two_contribution_pct": 47.5,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLY -3.9 pct, mostly Tesla (-15 pct on the end of the SpaceX talks); Marky's long stopped Thursday at $114.36 under the 200-day (wiki/consumer-discretionary.md).",
+      "The consumer stress triangle: payrolls -6K, consumer credit +$6.15B vs $14B, Lululemon's third guide cut, Ross -7 pct a second week (wiki/synthesis.md Wire 5)."
+    ],
+    "risks": [
+      "Retail sales Wed Dec 16 with the control group over +0.5 pct = consumer firm, GDPNow back over 2 pct (wiki/synthesis.md Section 5).",
+      "UMich rose to 55.7 from 51.5 and gasoline is falling; a second straight close over $115.16 re-enters (wiki/synthesis.md Wire 5 and Section 5).",
+      "NKE reports Thu Dec 17 AMC, beat 8 of 8, but is ~1 pct of XLY (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 30.0,
+      "relative_momentum": 70.0,
+      "volume_confirmation": 16.9,
+      "regime_fit": 33,
+      "macro_catalyst": 38
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 30.0,
+      "median_return_pct": -3.075,
+      "equal_weight_return_pct": -4.12,
+      "sector_return_vs_spy_pct": 2.386,
+      "sector_rank_among_eleven": 4,
+      "up_volume_share_pct": 16.9,
+      "top_two_contribution_pct": 47.4,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLY -3.9 pct, mostly Tesla (-15 pct on the end of the SpaceX talks); Marky's long stopped Thursday at $114.36 under the 200-day (wiki/consumer-discretionary.md).",
+      "The consumer stress triangle: payrolls -6K, consumer credit +$6.15B vs $14B, Lululemon's third guide cut, Ross -7 pct a second week (wiki/synthesis.md Wire 5)."
+    ],
+    "risks": [
+      "Retail sales Wed Dec 16 with the control group over +0.5 pct = consumer firm, GDPNow back over 2 pct (wiki/synthesis.md Section 5).",
+      "UMich rose to 55.7 from 51.5 and gasoline is falling; a second straight close over $115.16 re-enters (wiki/synthesis.md Wire 5 and Section 5).",
+      "NKE reports Thu Dec 17 AMC, beat 8 of 8, but is ~1 pct of XLY (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/consumer-discretionary.md",
+        "source_file_sha": "003ddb80486678bf203e7168ab82665cb547e54c",
+        "lead_summary": "XLY closed at $115.27, down 3.9%, and most of that was one stock. Tesla ended the SpaceX talks on Monday and lost 15% on the week. The Fed hiked on Wednesday, CPI came in on Thursday and the whole market fell 2.9% that day. My long from $116.93 stopped out Thursday at $114.36, under the 200-day. Friday closed back over it by eleven cents. I'm not buying eleven cents.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLY"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}

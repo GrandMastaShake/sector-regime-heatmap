@@ -1,0 +1,46 @@
+{
+  "as_of_date": "2026-12-11",
+  "run_type": "manual",
+  "regime": {
+    "label": "Hiking cycle, December hike delivered with hawkish dots (2027 median 4.6 pct) -- a Fed tightening into a credit-led slowdown: the 10Y fell 13.9 bps to 4.883 pct in a hike week, GDPNow 1.5 pct, HY-IG 279 the widest of an eighteen-print run, S&P breadth 40.4 pct over the 50-day, DXY at a 52-week high; the forward-test trigger fired 2026-11-20 and SPY 705.29 sits 4.58 above it; archetype-1 label retained in name only pending taxonomy review",
+    "confidence": "low",
+    "evidence": [
+      "Policy: fed funds 4.00-4.25 pct after +25 bps unanimous on 2026-12-09, stance Hike; SEP median dot 2027 4.6 pct from 4.1, 2028 4.1, longer run 3.4 (macro/facts.json policy; wiki/economic-calendar.md).",
+      "Rates sided with growth: 10Y 4.883 pct (-13.9 bps), 5Y 4.734, 3M 4.245, 10Y-3M +64 from +80; the 10Y > 5.00 pct flag cleared (macro/facts.json rates; wiki/synthesis.md Section 3).",
+      "Growth broke in the data: GDPNow 3.1 -> 1.5 pct, existing home sales 3.49M, NFIB 95.2, consumer credit +$6.15B vs $14B, payrolls -6K (wiki/synthesis.md Section 3 and Wire 5).",
+      "Inflation cooled: November core CPI +0.2 pct m/m, 2.9 pct y/y; NY Fed 1-yr expectations 3.5 pct; the CPI flag cleared (wiki/economic-calendar.md).",
+      "Credit moved first: HY OAS 376 (+28), HY-IG 279 (Thursday print), HYG a 52-week closing low while Treasuries rallied (wiki/canary-watch.md CREDIT SPREADS; macro/facts.json cross_asset).",
+      "Breadth broke: S&P members over the 50-day 64.1 -> 40.4 pct, 29 of 503 up Thursday; SPY 705.29 (-3.13 pct), 4.1 pct under its 200-day; 11 of 12 sector funds fell (wiki/canary-watch.md MARKET BREADTH; macro/facts.json cross_asset).",
+      "Volatility spiked, not panic: VIX over 20 all five closes, 26.23 Thursday with VIX/VIX3M 1.015 for one close, 23.25 Friday (macro/facts.json volatility; wiki/canary-watch.md VOLATILITY REGIME).",
+      "Canary Watch moved HIGH CAUTION -> ELEVATED (two of four strict criteria; breadth green -> yellow, DXY yellow -> red); calendar flags two (VIX > 22 re-raised, NFP < 150K carried) (wiki/canary-watch.md; wiki/economic-calendar.md REGIME RISK FLAGS).",
+      "CLEAN EX-ANTE RUN: judgment proposed Sun 2026-12-13 evening ET from the Fri 2026-12-11 close and approved by the owner as drafted the same evening, before the Mon 2026-12-14 open; zero week-horizon and zero month-horizon sessions had traded."
+    ],
+    "disconfirming_evidence": [
+      "THE PRE-REGISTERED RE-EXAMINATION TRIGGER HAS FIRED (2026-09-16: priced hike delivered, 10Y close above 5.00 pct). The archetype-1 label is retained in name only pending a taxonomy review against the 44-episode set. Carried forward from 2026-09-18, unchanged.",
+      "THE FORWARD-TEST MECHANICAL TRIGGER HAS FIRED (2026-11-20 close, -11.40 pct from 778.57). SPY 705.29 on 2026-12-11 is -9.41 pct from the peak and only 4.58 above the 700.71 trigger; the mechanism diagnosis is still owed (macro/facts.json cross_asset). Carried forward and updated.",
+      "CREDIT VS EQUITIES -- STRENGTHENED. HY-IG 279, the widest of eighteen prints over 250, widening before Thursday's rout; HYG a 52-week closing low; TD calls an 'AI credit bust' in 2027; Friday's print posts Monday (wiki/canary-watch.md CREDIT SPREADS; wiki/synthesis.md Section 3). Carried forward and strengthened.",
+      "THE RATES OBJECTION -- MODIFIED. The 10Y is under 5.00 pct, but because GDPNow halved, not because the Fed eased; the Fed lifted its 2027 dot to 4.6 pct and the 3Y auction cleared 4.819 pct (wiki/synthesis.md Section 3 and 8). Carried forward and modified.",
+      "THE CONSUMER -- MODIFIED. Payrolls -6K, consumer credit miss, Tesla -15 pct, Target -7.1 pct; against it UMich 55.7 from 51.5 and falling gasoline; retail sales Wed Dec 16 sits 0.1 point above the flag line (wiki/synthesis.md Wire 5). Carried forward and modified.",
+      "THE LABOR FLAG -- CARRIED. NFP < 150K carried (Dec 4 print -6K); no NFP until January (wiki/economic-calendar.md REGIME RISK FLAGS).",
+      "CONCENTRATION RISK -- MODIFIED. The cyclical core is one trade (XLK 0.951, XLI 0.933, SMH 0.905, XLY 0.895); defensive correlations fell because they lost money their own way (XLU 0.518, XLV 0.300, XLE 0.140, XLP 0.022), not into protection (wiki/synthesis.md Section 2).",
+      "THE AI FUNDING LOOP -- STRENGTHENED. Nscale pauses Monarch, Blue Owl shelves a $25B data-center sale, CAT -9.6, GEV -12.8, CEG at a 52-week low, CRWV -15 pct; the market pays for AI backed by the largest balance sheets and sells AI that needs debt (wiki/synthesis.md Wire 1 and Section 4).",
+      "THE NVIDIA ITEM -- REFRAMED. The delayed 10-Q is filed with no restatement but flags possible material fines, and Vera Rubin systems will be rented rather than sold (StoneX: ~$31B of revenue in question); NVDA 4 cents over its 52-week closing low Thursday (wiki/synthesis.md Section 1 and 5; wiki/semiconductors.md).",
+      "THE FORMAL CONTRADICTION ON DURATION -- CARRIED. The same 10Y fall puts real estate up a size and the calendar's duration add complete, while utilities, financials, tech, healthcare and staples cut (wiki/synthesis.md Section 7.B.1).",
+      "VOLATILITY CUSHION -- MODIFIED. VIX 26.23 Thursday with one backwardated close (1.015); 23.25 Friday with VIX/VIX3M 0.960; a week under 22 is the first add condition (wiki/canary-watch.md VOLATILITY REGIME; wiki/synthesis.md Section 5).",
+      "THE DOLLAR AND THE GULF -- REFRAMED. DXY a 52-week closing high 105.67 (red) exporting the slowdown; the Gulf war premium came out of crude on reported de-escalation from secondary outlets with no primary-wire confirmation (wiki/synthesis.md Section 3 and Wire 3 and 4).",
+      "UPSTREAM FACTUAL DISPUTES OPEN: 2Y basis (4.78 FRED Thu vs 4.74 par Fri) and so 10Y-2Y (+10 mixed-day vs +14 par vs +15 same-day); 3M basis (4.245 ^IRX vs ~4.37 par); sector moving-average bases differ between Canary and the sector pages (XLRE, XLC, XLF); SPY 200-day 735.34 vs 733.24; Brent contract month (wiki/synthesis.md Section 7.A and 7.C).",
+      "DATA QUALITY (NEW): MOD $142.59 -> $253.00 (+77 pct) in the LF weekly panel with no mention in any pinned wiki drives Industrials' computed relative momentum (100) and volume confirmation (86) on both horizons; healthcare is missing BLFS (9 of 10). Flagged to the owner; scored as computed (staged data_quality).",
+      "RESOLVED AND DROPPED FROM THE CARRY-FORWARD SET: (a) the 10Y > 5.00 pct flag -- cleared on a 4.883 pct weekly close (macro/facts.json rates); (b) the CPI M/M > 0.3 pct flag -- core +0.2 pct (wiki/economic-calendar.md); (c) the Dec 1-3 NVIDIA hearings and the Dec 4 payrolls and Dec 9 FOMC events have printed; (d) OPEC+ Nov 29 is superseded by the de-escalation item."
+    ]
+  },
+  "grading": {
+    "week": {
+      "gradeable": true,
+      "reason": "Values proposed Sun 2026-12-13 from the Fri 2026-12-11 close and approved unchanged by the owner the same evening, before the Mon 2026-12-14 open; zero of five week-horizon sessions had traded. Clean ex-ante."
+    },
+    "month": {
+      "gradeable": true,
+      "reason": "Approved before any month-horizon session traded; clean ex-ante. Disclosure: Industrials' computed components carry an unresolved MOD price anomaly (+77 pct week) flagged before approval."
+    }
+  }
+}

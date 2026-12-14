@@ -1,0 +1,131 @@
+{
+  "sector": "Real Estate",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 11.1,
+      "relative_momentum": 70.0,
+      "volume_confirmation": 10.9,
+      "regime_fit": 50,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 11.1,
+      "median_return_pct": -2.259,
+      "equal_weight_return_pct": -1.771,
+      "sector_return_vs_spy_pct": 1.359,
+      "sector_rank_among_eleven": 4,
+      "up_volume_share_pct": 10.9,
+      "top_two_contribution_pct": 35.7,
+      "constituents_used": 9,
+      "constituents_expected": 9,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLRE -1.78 pct, less than half of SPY's loss, and never closed under its 200-day; the desk returns to normal size on a Friday 10Y under 5 pct with the fund over the 200-day (wiki/real-estate.md).",
+      "The 10Y fell 13.9 bps to 4.883 pct in a hike week; real estate is the one place the rate chain helped (macro/facts.json rates; wiki/synthesis.md Wire 2).",
+      "Trepp's November CMBS delinquency fell to 7.73 pct (wiki/real-estate.md; wiki/synthesis.md Section 7.B.2)."
+    ],
+    "risks": [
+      "Hot PPI Tue Dec 15 (core over +0.3 pct) puts the 10Y back over 4.95 pct; a close under $43.16 ends the long, defensive under $42.13 or 10Y over 5.30 pct (wiki/synthesis.md Section 5 and 8).",
+      "Data centers are the weakest group: DLR -4.0, EQIX -2.8 pct, both under all three averages on the AI financing wire (wiki/synthesis.md Wire 1).",
+      "Multifamily delinquency rose a third month; the averages hide the tail (wiki/synthesis.md Section 7.B.2)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 11.1,
+      "relative_momentum": 80.0,
+      "volume_confirmation": 8.1,
+      "regime_fit": 48,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 11.1,
+      "median_return_pct": -1.306,
+      "equal_weight_return_pct": -1.825,
+      "sector_return_vs_spy_pct": 4.681,
+      "sector_rank_among_eleven": 3,
+      "up_volume_share_pct": 8.1,
+      "top_two_contribution_pct": 50.5,
+      "constituents_used": 9,
+      "constituents_expected": 9,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLRE -1.78 pct, less than half of SPY's loss, and never closed under its 200-day; the desk returns to normal size on a Friday 10Y under 5 pct with the fund over the 200-day (wiki/real-estate.md).",
+      "The 10Y fell 13.9 bps to 4.883 pct in a hike week; real estate is the one place the rate chain helped (macro/facts.json rates; wiki/synthesis.md Wire 2).",
+      "Trepp's November CMBS delinquency fell to 7.73 pct (wiki/real-estate.md; wiki/synthesis.md Section 7.B.2)."
+    ],
+    "risks": [
+      "Hot PPI Tue Dec 15 (core over +0.3 pct) puts the 10Y back over 4.95 pct; a close under $43.16 ends the long, defensive under $42.13 or 10Y over 5.30 pct (wiki/synthesis.md Section 5 and 8).",
+      "Data centers are the weakest group: DLR -4.0, EQIX -2.8 pct, both under all three averages on the AI financing wire (wiki/synthesis.md Wire 1).",
+      "Multifamily delinquency rose a third month; the averages hide the tail (wiki/synthesis.md Section 7.B.2)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/real-estate.md",
+        "source_file_sha": "4aa25e6ad70daa5842e30bbcdd4b30d026d430e7",
+        "lead_summary": "The Fed hiked and the 10-year fell: 4.88% on Friday, from 5.02%. The fund fell too, 1.78% to $43.57, less than half of SPY's loss, and it never closed under its 200-day. That gives me both halves of my condition again, a Friday 10-year under 5% with the fund over the 200-day, so I go back to normal size, with Thursday's 2.9% market drop in mind. Trepp's November delinquency rate fell to 7.73%. Safehold made another two-year low.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLRE (week ending 2026-12-11)"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}

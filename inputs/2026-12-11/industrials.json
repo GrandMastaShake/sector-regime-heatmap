@@ -1,0 +1,140 @@
+{
+  "sector": "Industrials",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [
+      {
+        "horizon": "week",
+        "ticker": "MOD",
+        "return_pct": 77.43,
+        "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+      },
+      {
+        "horizon": "month",
+        "ticker": "MOD",
+        "return_pct": 86.5,
+        "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+      }
+    ],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 30.0,
+      "relative_momentum": 100.0,
+      "volume_confirmation": 86.0,
+      "regime_fit": 30,
+      "macro_catalyst": 35
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 30.0,
+      "median_return_pct": -2.407,
+      "equal_weight_return_pct": 5.501,
+      "sector_return_vs_spy_pct": 8.631,
+      "sector_rank_among_eleven": 1,
+      "up_volume_share_pct": 86.0,
+      "top_two_contribution_pct": 69.8,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "The AI sell-off reached the factory floor: CAT -7.8 pct Thursday on Nscale's Monarch pause, GEV -12.8 pct to its lowest close since Jan 26; 17 of 18 large names fell (wiki/industrials.md).",
+      "XLI -4.17 pct, a thirteenth straight Friday under the 200-day; Marky's second third went Monday under the 50-day (wiki/industrials.md)."
+    ],
+    "risks": [
+      "Monarch proves one-off, or two closes over $167.17 (wiki/synthesis.md Section 5).",
+      "DATA QUALITY: the computed components are likely contaminated. MOD $142.59 -> $253.00 (+77 pct) in the LF panel with no mention in any pinned wiki; median constituent -2.4 pct while relative_momentum reads 100 and top-two contribution 69.8 pct. Flagged to the owner 2026-12-13; scored as computed (staged data_quality anomalies)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 50.0,
+      "relative_momentum": 100.0,
+      "volume_confirmation": 86.9,
+      "regime_fit": 30,
+      "macro_catalyst": 35
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 50.0,
+      "median_return_pct": -2.099,
+      "equal_weight_return_pct": 5.584,
+      "sector_return_vs_spy_pct": 12.09,
+      "sector_rank_among_eleven": 1,
+      "up_volume_share_pct": 86.9,
+      "top_two_contribution_pct": 68.4,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "The AI sell-off reached the factory floor: CAT -7.8 pct Thursday on Nscale's Monarch pause, GEV -12.8 pct to its lowest close since Jan 26; 17 of 18 large names fell (wiki/industrials.md).",
+      "XLI -4.17 pct, a thirteenth straight Friday under the 200-day; Marky's second third went Monday under the 50-day (wiki/industrials.md)."
+    ],
+    "risks": [
+      "Monarch proves one-off, or two closes over $167.17 (wiki/synthesis.md Section 5).",
+      "DATA QUALITY: the computed components are likely contaminated. MOD $142.59 -> $253.00 (+77 pct) in the LF panel with no mention in any pinned wiki; median constituent -2.4 pct while relative_momentum reads 100 and top-two contribution 69.8 pct. Flagged to the owner 2026-12-13; scored as computed (staged data_quality anomalies)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/industrials.md",
+        "source_file_sha": "1a4b2b014834860676e4551aeeebbe12f230a089",
+        "lead_summary": "The AI sell-off reached the factory floor. XLI fell 4.17% to $163.53, and the day was Thursday: -3.6% on 1.5x normal volume, as Caterpillar fell 7.8% on a report that Nscale paused its Monarch AI data center (Proactive) and led the Dow's 1,613-point drop (MarketWatch). MarketWatch's headline: AI pressures now extend far beyond tech. GE Vernova fell 12.8% to its lowest close since Jan 26. Seventeen of the eighteen large names tracked here fell; only GE Aerospace rose. Monday's close under the 50D took Marky's second third. A thirteenth straight Friday under the 200D.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH (Sub-$5B)",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLI"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}

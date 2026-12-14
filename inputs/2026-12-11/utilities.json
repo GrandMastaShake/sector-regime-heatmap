@@ -1,0 +1,129 @@
+{
+  "sector": "Utilities",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 10.0,
+      "relative_momentum": 10.0,
+      "volume_confirmation": 3.5,
+      "regime_fit": 35,
+      "macro_catalyst": 38
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 10.0,
+      "median_return_pct": -7.762,
+      "equal_weight_return_pct": -6.617,
+      "sector_return_vs_spy_pct": -3.487,
+      "sector_rank_among_eleven": 10,
+      "up_volume_share_pct": 3.5,
+      "top_two_contribution_pct": 30.7,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLU -5.9 pct, its worst week in two years of bars, while the 10Y fell 14 bps: 'not a rate trade'; all 23 names fell and the starter stopped (wiki/utilities.md).",
+      "CEG -8.9 pct to a 52-week closing low on the AI financing wire; the fund closed under its 50-day Friday (wiki/synthesis.md Wire 1; wiki/utilities.md)."
+    ],
+    "risks": [
+      "A close over $42.87 on volume restarts the starter; regulated names at 14-17x are what Cecil wants once the tape stops (wiki/synthesis.md Section 4 and 5).",
+      "If the growth scare deepens and the 10Y goes under 4.75 pct, the duration-proxy bid can return (wiki/synthesis.md Section 4).",
+      "Virginia rules on NextEra-Dominion by Jan 11 (wiki/utilities.md)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 10.0,
+      "relative_momentum": 30.0,
+      "volume_confirmation": 3.5,
+      "regime_fit": 38,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 10.0,
+      "median_return_pct": -6.319,
+      "equal_weight_return_pct": -8.321,
+      "sector_return_vs_spy_pct": -1.815,
+      "sector_rank_among_eleven": 8,
+      "up_volume_share_pct": 3.5,
+      "top_two_contribution_pct": 46.2,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLU -5.9 pct, its worst week in two years of bars, while the 10Y fell 14 bps: 'not a rate trade'; all 23 names fell and the starter stopped (wiki/utilities.md).",
+      "CEG -8.9 pct to a 52-week closing low on the AI financing wire; the fund closed under its 50-day Friday (wiki/synthesis.md Wire 1; wiki/utilities.md)."
+    ],
+    "risks": [
+      "A close over $42.87 on volume restarts the starter; regulated names at 14-17x are what Cecil wants once the tape stops (wiki/synthesis.md Section 4 and 5).",
+      "If the growth scare deepens and the 10Y goes under 4.75 pct, the duration-proxy bid can return (wiki/synthesis.md Section 4).",
+      "Virginia rules on NextEra-Dominion by Jan 11 (wiki/utilities.md)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/utilities.md",
+        "source_file_sha": "e19978960f327fa34d0a742fdf41cb6f5e3efaea",
+        "lead_summary": "XLU fell 5.9% to $41.81, its worst week in the two years of bars we pull, and it did that while the 10-year fell 14 basis points to 4.88%. So this was not a rate trade. The Fed hiked a quarter point Wednesday, the S&P lost 2.9% Thursday with about 95% of its members down, and the shelter money we saw last week walked out. Every one of the 23 names on this page fell. The fund closed under its 200-day Tuesday and under its 50-day Friday, and Marky's starter is stopped. CEG made a 52-week closing low. Nothing new from the Eaton courtroom or for PG&E; Virginia still rules on NextEra\u2013Dominion by Jan 11.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLU"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}

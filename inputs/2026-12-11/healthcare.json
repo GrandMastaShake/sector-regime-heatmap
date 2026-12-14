@@ -1,0 +1,134 @@
+{
+  "sector": "Healthcare",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "warn",
+    "missing_tickers": [
+      "BLFS"
+    ],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": [
+      "week: 9 of 10",
+      "month: 9 of 10"
+    ]
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 11.1,
+      "relative_momentum": 40.0,
+      "volume_confirmation": 1.9,
+      "regime_fit": 42,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 11.1,
+      "median_return_pct": -4.743,
+      "equal_weight_return_pct": -4.992,
+      "sector_return_vs_spy_pct": -1.862,
+      "sector_rank_among_eleven": 7,
+      "up_volume_share_pct": 1.9,
+      "top_two_contribution_pct": 41.0,
+      "constituents_used": 9,
+      "constituents_expected": 10,
+      "coverage_pct": 90.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "The best fundamental week on the Grid: Lilly's retatrutide Phase 3 win, $30B buyback, 15 pct dividend raise and GLP-1 pill approval; REGN a record close (wiki/healthcare.md).",
+      "XLV fell on light volume, 'buyers leaving, not sellers rushing'; correlation fell to 0.300 (wiki/synthesis.md Section 2)."
+    ],
+    "risks": [
+      "The sector lost its shelter role to Treasuries; Lilly fell 3.5 pct on good news and managed care was worst again (CVS -6.8, CI -5.4, UNH -5.0 pct) (wiki/healthcare.md; wiki/synthesis.md Section 7.B.6).",
+      "A break of the $177.07 November shelf; Marky is flat after both halves stopped at $179.64 (wiki/synthesis.md Section 5).",
+      "Data quality: BLFS missing, 9 of 10 constituents used on both horizons (staged data_quality)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 22.2,
+      "relative_momentum": 40.0,
+      "volume_confirmation": 5.3,
+      "regime_fit": 45,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 22.2,
+      "median_return_pct": -4.755,
+      "equal_weight_return_pct": -7.871,
+      "sector_return_vs_spy_pct": -1.365,
+      "sector_rank_among_eleven": 7,
+      "up_volume_share_pct": 5.3,
+      "top_two_contribution_pct": 55.0,
+      "constituents_used": 9,
+      "constituents_expected": 10,
+      "coverage_pct": 90.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "The best fundamental week on the Grid: Lilly's retatrutide Phase 3 win, $30B buyback, 15 pct dividend raise and GLP-1 pill approval; REGN a record close (wiki/healthcare.md).",
+      "XLV fell on light volume, 'buyers leaving, not sellers rushing'; correlation fell to 0.300 (wiki/synthesis.md Section 2)."
+    ],
+    "risks": [
+      "The sector lost its shelter role to Treasuries; Lilly fell 3.5 pct on good news and managed care was worst again (CVS -6.8, CI -5.4, UNH -5.0 pct) (wiki/healthcare.md; wiki/synthesis.md Section 7.B.6).",
+      "A break of the $177.07 November shelf; Marky is flat after both halves stopped at $179.64 (wiki/synthesis.md Section 5).",
+      "Data quality: BLFS missing, 9 of 10 constituents used on both horizons (staged data_quality)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/healthcare.md",
+        "source_file_sha": "d4285bfa4be6c8004ac91a7937f47aaeeb7bd4a7",
+        "lead_summary": "The shelter leaked. XLV fell 3.19% to $179.46, its lowest close since Nov 23, in a week full of good company news: Eli Lilly's retatrutide beat its own Zepbound in a Phase 3 study (WSJ, Dec 7), Lilly launched a $30B buyback and raised its dividend 15% (Investing.com), and Friday its GLP-1 pill won FDA approval for type 2 diabetes (WSJ). Lilly still fell 3.5%. The fund went with the market on Thursday, -2.3% the day after the Fed's hike, and closed under both of Marky's lines; he is flat. Managed care was worst again: CVS -6.8%, CI -5.4%, UNH -5.0%. Regeneron set a record close Tuesday and was one of only three large names up on the week. XBI fell 4.96%.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLV"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}

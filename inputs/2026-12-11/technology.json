@@ -1,0 +1,144 @@
+{
+  "sector": "Technology",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 10.0,
+      "relative_momentum": 0.0,
+      "volume_confirmation": 4.3,
+      "regime_fit": 32,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 10.0,
+      "median_return_pct": -7.248,
+      "equal_weight_return_pct": -7.559,
+      "sector_return_vs_spy_pct": -4.429,
+      "sector_rank_among_eleven": 11,
+      "up_volume_share_pct": 4.3,
+      "top_two_contribution_pct": 34.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "AI is being sorted by customer credit: NVDA -8.1 pct on a rental model and possible material fines, AVGO +10.6 pct on cash customers; Microsoft closed under its 200-day (wiki/tech.md; wiki/synthesis.md Section 1).",
+      "XLK -4.15 pct Thursday, the worst day since Nov 20, the morning after the hike; only 29 S&P 500 stocks rose (wiki/tech.md).",
+      "Oracle Mon Dec 14 AMC (straddle +/-15.0 pct, put-heavy) and Micron Thu Dec 17 are two binary catalysts in the week (wiki/synthesis.md Section 5)."
+    ],
+    "risks": [
+      "Oracle shows funded backlog or Micron beats: the AI-debt worry narrows (wiki/synthesis.md Section 8).",
+      "A strong close over $160.69 on volume over 15.5M re-enters a third (wiki/synthesis.md Section 5).",
+      "Cool PPI plus a 10Y under 4.75 pct favors long-duration growth (wiki/synthesis.md Section 4)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 30.0,
+      "relative_momentum": 0.0,
+      "volume_confirmation": 10.3,
+      "regime_fit": 32,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 30.0,
+      "median_return_pct": -13.604,
+      "equal_weight_return_pct": -10.654,
+      "sector_return_vs_spy_pct": -4.148,
+      "sector_rank_among_eleven": 11,
+      "up_volume_share_pct": 10.3,
+      "top_two_contribution_pct": 34.3,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "AI is being sorted by customer credit: NVDA -8.1 pct on a rental model and possible material fines, AVGO +10.6 pct on cash customers; Microsoft closed under its 200-day (wiki/tech.md; wiki/synthesis.md Section 1).",
+      "XLK -4.15 pct Thursday, the worst day since Nov 20, the morning after the hike; only 29 S&P 500 stocks rose (wiki/tech.md).",
+      "Oracle Mon Dec 14 AMC (straddle +/-15.0 pct, put-heavy) and Micron Thu Dec 17 are two binary catalysts in the week (wiki/synthesis.md Section 5)."
+    ],
+    "risks": [
+      "Oracle shows funded backlog or Micron beats: the AI-debt worry narrows (wiki/synthesis.md Section 8).",
+      "A strong close over $160.69 on volume over 15.5M re-enters a third (wiki/synthesis.md Section 5).",
+      "Cool PPI plus a 10Y under 4.75 pct favors long-duration growth (wiki/synthesis.md Section 4)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/tech.md",
+        "source_file_sha": "66b042980291b7d8e5f01af3807cdd25c95f4675",
+        "lead_summary": "XLK fell 2.95% to $156.07. Through Wednesday the fund climbed back to $160.87, a close over Marky's $160.69 line at the top of the day's range, as Broadcom beat after the bell and Nvidia filed its delayed 10-Q. Thursday erased it: -4.15%, the worst day since Nov 20, the morning after the Fed raised rates a quarter point to 4.00\u20134.25% and its dots moved toward more hikes; MarketWatch counted only 29 S&P 500 stocks up that day. Friday bounced 1.2% as oil fell. NVDA -8.1% gave back everything since Huang's return (MarketWatch); AVGO +10.6% was the best of the top ten. Microsoft closed under its 200-day.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLK"
+        ]
+      },
+      {
+        "source_path": "wiki/semiconductors.md",
+        "source_file_sha": "fadd1de91341d329ab434551e878e20cfc94698d",
+        "lead_summary": "Semiconductors are the new oil. Every AI model, every data center, every autonomous car runs on silicon. When the chip cycle turns, the world feels it.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving SMH"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "sector": "Communication Services",
+  "as_of_date": "2026-12-11",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 123,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 70.0,
+      "relative_momentum": 90.0,
+      "volume_confirmation": 87.0,
+      "regime_fit": 45,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 70.0,
+      "median_return_pct": 1.37,
+      "equal_weight_return_pct": 1.699,
+      "sector_return_vs_spy_pct": 4.829,
+      "sector_rank_among_eleven": 2,
+      "up_volume_share_pct": 87.0,
+      "top_two_contribution_pct": 48.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-04",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLC +2.73 pct, the only sector fund up in an 11-of-12 down week; Meta +9.9 pct to its highest close since Oct 21 and cable (CMCSA +8.5, CHTR +11.5 pct Tuesday) did it (wiki/communication-services.md).",
+      "Marky's second half filled Tuesday at $111.77 over the 200-day; long full, and the fund held its 50-day on Thursday (wiki/synthesis.md Section 2).",
+      "The gain is a share shift inside telecom plus Meta, not a macro bid, which caps regime fit (wiki/synthesis.md Wire 6)."
+    ],
+    "risks": [
+      "GOOGL ($268.85) breaks its $265.09 52-week closing low: XLC's bear case, 19 pct of the fund (wiki/synthesis.md Section 5).",
+      "The fund closed 13 cents under its $111.11 200-day Friday; two closes under the 50-day tighten the stop to the 20-day (wiki/communication-services.md; wiki/synthesis.md Section 5).",
+      "XLC correlation to the cyclical core stays high; a second Thursday-style day takes it with the tape (wiki/synthesis.md Section 2)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 70.0,
+      "relative_momentum": 90.0,
+      "volume_confirmation": 37.4,
+      "regime_fit": 42,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 70.0,
+      "median_return_pct": 3.962,
+      "equal_weight_return_pct": 3.172,
+      "sector_return_vs_spy_pct": 9.678,
+      "sector_rank_among_eleven": 2,
+      "up_volume_share_pct": 37.4,
+      "top_two_contribution_pct": 38.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-13",
+      "window_to": "2026-12-11"
+    },
+    "why": [
+      "XLC +2.73 pct, the only sector fund up in an 11-of-12 down week; Meta +9.9 pct to its highest close since Oct 21 and cable (CMCSA +8.5, CHTR +11.5 pct Tuesday) did it (wiki/communication-services.md).",
+      "Marky's second half filled Tuesday at $111.77 over the 200-day; long full, and the fund held its 50-day on Thursday (wiki/synthesis.md Section 2).",
+      "The gain is a share shift inside telecom plus Meta, not a macro bid, which caps regime fit (wiki/synthesis.md Wire 6)."
+    ],
+    "risks": [
+      "GOOGL ($268.85) breaks its $265.09 52-week closing low: XLC's bear case, 19 pct of the fund (wiki/synthesis.md Section 5).",
+      "The fund closed 13 cents under its $111.11 200-day Friday; two closes under the 50-day tighten the stop to the 20-day (wiki/communication-services.md; wiki/synthesis.md Section 5).",
+      "XLC correlation to the cyclical core stays high; a second Thursday-style day takes it with the tape (wiki/synthesis.md Section 2)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-14",
+    "extracts": [
+      {
+        "source_path": "wiki/communication-services.md",
+        "source_file_sha": "d36dbb84df6b5de49f1c5dec5b7efc69a5fd7860",
+        "lead_summary": "The index lost 3.1% and XLC gained 2.7%. Meta did most of it: +9.9%, +5.9% on Friday alone, to its highest close since Oct 21, as the sector led Friday's bounce. Cable did the rest. Comcast +8.5% and Charter +11.5% on Tuesday, after a Wolfe upgrade of Comcast and AT&T's warning that its fiber revenue per customer would fall again. Alphabet went the other way, -5.7% to its lowest close since Nov 20, and T-Mobile -5.9%. The fund closed over its 200-day Tuesday and Wednesday, so Marky's second half is on, then slipped 13 cents under it Friday. WPP Media's 2027 forecast cuts growth, not budgets. No platform print, no ruling.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLC"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-14",
+    "source_commit_sha": "419de06eb3aee114bab1eee8286e9421f7ea67f4",
+    "provenance_verified": true
+  }
+}
