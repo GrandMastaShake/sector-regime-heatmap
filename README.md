@@ -194,46 +194,37 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-14** -- observation, not a forecast -- `data/tape/2026-12-14.json`
+**As of 2026-12-15** -- observation, not a forecast -- `data/tape/2026-12-15.json`
 
-> 📏 &nbsp;**79 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
+> 📏 &nbsp;**80 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Industrials             ·······│███████     +6.20     40%     87%
-Consumer Discretionary  ·······│████···     +3.30     50%     34%
-Real Estate             ·······│██·····     +2.04     22%     15%
-Communication Services  ·······│██·····     +1.93     50%     72%
-Financials              ·······│·······     -0.07      0%      0%
-Consumer Staples        ······█│·······     -0.61     10%     15%
-Utilities               ······█│·······     -0.71      0%      0%
-Materials               ·····██│·······     -1.97     10%      4%
-Technology              ·····██│·······     -2.07     10%      2%
-Healthcare              ····███│·······     -2.79      0%      0%
-Energy                  ···████│·······     -3.10      0%      0%
+Industrials             ·······│███████     +4.32     20%     70%
+Real Estate             ·······│██████·     +3.98     33%     16%
+Communication Services  ·······│███····     +2.05     20%      4%
+Consumer Discretionary  ·······│███····     +1.77     10%     25%
+Utilities               ·······│██·····     +0.98     10%      8%
+Consumer Staples        ·······│██·····     +0.95     20%     15%
+Materials               ······█│·······     -0.92     10%      3%
+Technology              ·····██│·······     -1.12      0%      0%
+Financials              ·····██│·······     -1.51      0%      0%
+Healthcare              ···████│·······     -2.39      0%      0%
+Energy                  ·██████│·······     -3.69      0%      0%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | -1.59% | -0.48 | -3.18% | +0.11 |
-| US dollar | `fx.DXY` US Dollar Index | missing | missing | missing | missing |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | +0.00% | +1.11 | -2.47% | +0.82 |
+| Gold | `series.GLD` SPDR Gold Shares | +1.12% | +2.40 | -1.59% | +3.35 |
+| US dollar | `fx.DXY` US Dollar Index | -0.19% | +1.08 | +0.94% | +5.88 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -2.39% | -1.11 | -4.43% | +0.51 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
-
-- **US dollar**: absent from fx at 2026-12-11 (the feed says: DX-Y.NYB: the bar dated 2026-12-11 is a quote until the exchange settlement is loaded, and is not read before 2026-12-12T13:00Z (now 2026-12-12T02:27Z)); absent from fx at 2026-12-07 (the feed says: DX-Y.NYB: the bar dated 2026-12-07 is a quote until the exchange settlement is loaded, and is not read before 2026-12-08T13:00Z (now 2026-12-08T07:17Z)).
-
-<details>
-<summary><b>Panel warnings (1)</b></summary>
-
-- Industrials/week: MOD moved 33.79 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
-
-</details>
 
 > This block records what traded. It scores nothing. The two judgment components have no daily source, and a daily artifact carrying them would be inventing them -- see `docs/decisions/2026-09-11-daily-observation-tape.md`.
 

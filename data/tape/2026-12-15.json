@@ -1,0 +1,612 @@
+{
+  "as_of": "2026-12-15",
+  "artifact_type": "daily_tape",
+  "is_forecast": false,
+  "note": "Observation only. Three arithmetic components over daily bars. No score, no regime_fit, no macro_catalyst -- those are judgment and have no daily source.",
+  "panel_sessions": 80,
+  "panel_from": "2026-08-24",
+  "adjustment_basis": "total_return",
+  "benchmark": "SPY",
+  "sectors": {
+    "Communication Services": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 10.0,
+        "median_return_pct": -1.168,
+        "equal_weight_return_pct": -1.004,
+        "sector_return_vs_spy_pct": 0.266,
+        "up_volume_share_pct": 5.3,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 37.2,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 5,
+        "_components": {
+          "breadth": 10.0,
+          "relative_momentum": 60.0,
+          "volume_confirmation": 5.3
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 20.0,
+        "median_return_pct": -2.004,
+        "equal_weight_return_pct": -2.891,
+        "sector_return_vs_spy_pct": 2.05,
+        "up_volume_share_pct": 4.5,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 54.9,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 3,
+        "_components": {
+          "breadth": 20.0,
+          "relative_momentum": 80.0,
+          "volume_confirmation": 4.5
+        }
+      }
+    },
+    "Consumer Discretionary": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 10.0,
+        "median_return_pct": -2.557,
+        "equal_weight_return_pct": -2.328,
+        "sector_return_vs_spy_pct": -1.058,
+        "up_volume_share_pct": 25.2,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 33.0,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 11,
+        "_components": {
+          "breadth": 10.0,
+          "relative_momentum": 0.0,
+          "volume_confirmation": 25.2
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 10.0,
+        "median_return_pct": -3.107,
+        "equal_weight_return_pct": -3.172,
+        "sector_return_vs_spy_pct": 1.769,
+        "up_volume_share_pct": 25.2,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 45.3,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 4,
+        "_components": {
+          "breadth": 10.0,
+          "relative_momentum": 70.0,
+          "volume_confirmation": 25.2
+        }
+      }
+    },
+    "Consumer Staples": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 40.0,
+        "median_return_pct": -0.308,
+        "equal_weight_return_pct": -0.088,
+        "sector_return_vs_spy_pct": 1.182,
+        "up_volume_share_pct": 18.7,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 52.7,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 2,
+        "_components": {
+          "breadth": 40.0,
+          "relative_momentum": 90.0,
+          "volume_confirmation": 18.7
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 20.0,
+        "median_return_pct": -4.066,
+        "equal_weight_return_pct": -3.993,
+        "sector_return_vs_spy_pct": 0.948,
+        "up_volume_share_pct": 14.7,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 37.7,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 6,
+        "_components": {
+          "breadth": 20.0,
+          "relative_momentum": 50.0,
+          "volume_confirmation": 14.7
+        }
+      }
+    },
+    "Energy": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 10.0,
+        "median_return_pct": -2.084,
+        "equal_weight_return_pct": -2.117,
+        "sector_return_vs_spy_pct": -0.846,
+        "up_volume_share_pct": 3.3,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 30.7,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 9,
+        "_components": {
+          "breadth": 10.0,
+          "relative_momentum": 20.0,
+          "volume_confirmation": 3.3
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 0.0,
+        "median_return_pct": -8.608,
+        "equal_weight_return_pct": -8.627,
+        "sector_return_vs_spy_pct": -3.686,
+        "up_volume_share_pct": 0.0,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 34.6,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 11,
+        "_components": {
+          "breadth": 0.0,
+          "relative_momentum": 0.0,
+          "volume_confirmation": 0.0
+        }
+      }
+    },
+    "Financials": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 10.0,
+        "median_return_pct": -2.331,
+        "equal_weight_return_pct": -2.131,
+        "sector_return_vs_spy_pct": -0.86,
+        "up_volume_share_pct": 2.5,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 36.9,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 10,
+        "_components": {
+          "breadth": 10.0,
+          "relative_momentum": 10.0,
+          "volume_confirmation": 2.5
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 0.0,
+        "median_return_pct": -6.029,
+        "equal_weight_return_pct": -6.448,
+        "sector_return_vs_spy_pct": -1.507,
+        "up_volume_share_pct": 0.0,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 29.1,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 9,
+        "_components": {
+          "breadth": 0.0,
+          "relative_momentum": 20.0,
+          "volume_confirmation": 0.0
+        }
+      }
+    },
+    "Healthcare": {
+      "day": {
+        "constituents_used": 9,
+        "constituents_expected": 10,
+        "coverage_pct": 90.0,
+        "missing": [
+          {
+            "ticker": "BLFS",
+            "reason": "absent from series at 2026-12-15"
+          }
+        ],
+        "anomalies": [],
+        "positive_return_breadth_pct": 0.0,
+        "median_return_pct": -1.446,
+        "equal_weight_return_pct": -1.233,
+        "sector_return_vs_spy_pct": 0.038,
+        "up_volume_share_pct": 0.0,
+        "volume_names_used": 9,
+        "top_two_contribution_pct": 39.7,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 6,
+        "_components": {
+          "breadth": 0.0,
+          "relative_momentum": 50.0,
+          "volume_confirmation": 0.0
+        }
+      },
+      "week": {
+        "constituents_used": 9,
+        "constituents_expected": 10,
+        "coverage_pct": 90.0,
+        "missing": [
+          {
+            "ticker": "BLFS",
+            "reason": "absent from series at 2026-12-15"
+          }
+        ],
+        "anomalies": [],
+        "positive_return_breadth_pct": 0.0,
+        "median_return_pct": -5.38,
+        "equal_weight_return_pct": -7.331,
+        "sector_return_vs_spy_pct": -2.39,
+        "up_volume_share_pct": 0.0,
+        "volume_names_used": 9,
+        "top_two_contribution_pct": 43.6,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 10,
+        "_components": {
+          "breadth": 0.0,
+          "relative_momentum": 10.0,
+          "volume_confirmation": 0.0
+        }
+      }
+    },
+    "Industrials": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 30.0,
+        "median_return_pct": -2.017,
+        "equal_weight_return_pct": -1.582,
+        "sector_return_vs_spy_pct": -0.311,
+        "up_volume_share_pct": 82.0,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 36.5,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 7,
+        "_components": {
+          "breadth": 30.0,
+          "relative_momentum": 40.0,
+          "volume_confirmation": 82.0
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 20.0,
+        "median_return_pct": -5.889,
+        "equal_weight_return_pct": -0.619,
+        "sector_return_vs_spy_pct": 4.322,
+        "up_volume_share_pct": 70.2,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 45.9,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 1,
+        "_components": {
+          "breadth": 20.0,
+          "relative_momentum": 100.0,
+          "volume_confirmation": 70.2
+        }
+      }
+    },
+    "Materials": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 0.0,
+        "median_return_pct": -2.393,
+        "equal_weight_return_pct": -2.079,
+        "sector_return_vs_spy_pct": -0.808,
+        "up_volume_share_pct": 0.0,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 25.0,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 8,
+        "_components": {
+          "breadth": 0.0,
+          "relative_momentum": 30.0,
+          "volume_confirmation": 0.0
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 10.0,
+        "median_return_pct": -6.031,
+        "equal_weight_return_pct": -5.864,
+        "sector_return_vs_spy_pct": -0.923,
+        "up_volume_share_pct": 3.4,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 29.3,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 7,
+        "_components": {
+          "breadth": 10.0,
+          "relative_momentum": 40.0,
+          "volume_confirmation": 3.4
+        }
+      }
+    },
+    "Real Estate": {
+      "day": {
+        "constituents_used": 9,
+        "constituents_expected": 9,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 33.3,
+        "median_return_pct": -0.83,
+        "equal_weight_return_pct": -0.313,
+        "sector_return_vs_spy_pct": 0.957,
+        "up_volume_share_pct": 30.9,
+        "volume_names_used": 9,
+        "top_two_contribution_pct": 50.6,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 3,
+        "_components": {
+          "breadth": 33.3,
+          "relative_momentum": 80.0,
+          "volume_confirmation": 30.9
+        }
+      },
+      "week": {
+        "constituents_used": 9,
+        "constituents_expected": 9,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 33.3,
+        "median_return_pct": -1.187,
+        "equal_weight_return_pct": -0.964,
+        "sector_return_vs_spy_pct": 3.976,
+        "up_volume_share_pct": 16.5,
+        "volume_names_used": 9,
+        "top_two_contribution_pct": 48.1,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 2,
+        "_components": {
+          "breadth": 33.3,
+          "relative_momentum": 90.0,
+          "volume_confirmation": 16.5
+        }
+      }
+    },
+    "Technology": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 50.0,
+        "median_return_pct": -0.166,
+        "equal_weight_return_pct": 0.484,
+        "sector_return_vs_spy_pct": 1.754,
+        "up_volume_share_pct": 16.5,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 42.2,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 1,
+        "_components": {
+          "breadth": 50.0,
+          "relative_momentum": 100.0,
+          "volume_confirmation": 16.5
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 0.0,
+        "median_return_pct": -5.464,
+        "equal_weight_return_pct": -6.059,
+        "sector_return_vs_spy_pct": -1.118,
+        "up_volume_share_pct": 0.0,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 43.3,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 8,
+        "_components": {
+          "breadth": 0.0,
+          "relative_momentum": 30.0,
+          "volume_confirmation": 0.0
+        }
+      }
+    },
+    "Utilities": {
+      "day": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 30.0,
+        "median_return_pct": -1.106,
+        "equal_weight_return_pct": -0.507,
+        "sector_return_vs_spy_pct": 0.764,
+        "up_volume_share_pct": 32.0,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 33.7,
+        "window_from": "2026-12-14",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 4,
+        "_components": {
+          "breadth": 30.0,
+          "relative_momentum": 70.0,
+          "volume_confirmation": 32.0
+        }
+      },
+      "week": {
+        "constituents_used": 10,
+        "constituents_expected": 10,
+        "coverage_pct": 100.0,
+        "missing": [],
+        "anomalies": [],
+        "positive_return_breadth_pct": 10.0,
+        "median_return_pct": -4.036,
+        "equal_weight_return_pct": -3.965,
+        "sector_return_vs_spy_pct": 0.976,
+        "up_volume_share_pct": 7.8,
+        "volume_names_used": 10,
+        "top_two_contribution_pct": 35.2,
+        "window_from": "2026-12-08",
+        "window_to": "2026-12-15",
+        "sector_rank_among_eleven": 5,
+        "_components": {
+          "breadth": 10.0,
+          "relative_momentum": 60.0,
+          "volume_confirmation": 7.8
+        }
+      }
+    }
+  },
+  "macro_comparisons": {
+    "is_sector": false,
+    "note": "Comparison rows, not sectors. Each is one instrument's return over the tape's windows and that return minus SPY's. No breadth, no volume confirmation, no rank, no score. Never an input to a forecast, an input payload or an evaluation.",
+    "benchmark": "SPY",
+    "rows": {
+      "GLD": {
+        "label": "Gold",
+        "name": "SPDR Gold Shares",
+        "source": "series.GLD",
+        "day": {
+          "sessions": 1,
+          "window_from": "2026-12-14",
+          "window_to": "2026-12-15",
+          "close_from": 335.36,
+          "close_to": 339.13,
+          "return_pct": 1.124,
+          "return_vs_spy_pct": 2.395,
+          "missing": []
+        },
+        "week": {
+          "sessions": 5,
+          "window_from": "2026-12-08",
+          "window_to": "2026-12-15",
+          "close_from": 344.61,
+          "close_to": 339.13,
+          "return_pct": -1.59,
+          "return_vs_spy_pct": 3.351,
+          "missing": []
+        }
+      },
+      "DXY": {
+        "label": "US dollar",
+        "name": "US Dollar Index",
+        "source": "fx.DXY",
+        "day": {
+          "sessions": 1,
+          "window_from": "2026-12-14",
+          "window_to": "2026-12-15",
+          "close_from": 105.92,
+          "close_to": 105.72,
+          "return_pct": -0.189,
+          "return_vs_spy_pct": 1.082,
+          "missing": []
+        },
+        "week": {
+          "sessions": 5,
+          "window_from": "2026-12-08",
+          "window_to": "2026-12-15",
+          "close_from": 104.74,
+          "close_to": 105.72,
+          "return_pct": 0.936,
+          "return_vs_spy_pct": 5.877,
+          "missing": []
+        }
+      },
+      "BTC": {
+        "label": "Bitcoin",
+        "name": "Grayscale Bitcoin Mini Trust ETF",
+        "source": "series.BTC",
+        "day": {
+          "sessions": 1,
+          "window_from": "2026-12-14",
+          "window_to": "2026-12-15",
+          "close_from": 20.54,
+          "close_to": 20.05,
+          "return_pct": -2.386,
+          "return_vs_spy_pct": -1.115,
+          "missing": []
+        },
+        "week": {
+          "sessions": 5,
+          "window_from": "2026-12-08",
+          "window_to": "2026-12-15",
+          "close_from": 20.98,
+          "close_to": 20.05,
+          "return_pct": -4.433,
+          "return_vs_spy_pct": 0.508,
+          "missing": []
+        }
+      }
+    },
+    "warnings": []
+  },
+  "warnings": []
+}
