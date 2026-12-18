@@ -69,3 +69,4 @@ failed.
 | 2026-12-15 | 2026-12-11 | 332/338 | 8.5 (across both weeks) | -9.41% (ALERT; 0.65% above trigger, which fired 2026-11-20) | 9/0 | 1 (evaluation coverage); WARN no daily file for 2026-12-14 |
 | 2026-12-16 | 2026-12-11 | 332/338 | 8.5 (across both weeks) | -9.41% (ALERT; 0.65% above trigger, which fired 2026-11-20) | 9/0 | 1 (evaluation coverage); WARN no daily file for 2026-12-15 |
 | 2026-12-17 | 2026-12-11 | 332/338 | 8.5 (across both weeks) | -9.41% (ALERT; 0.65% above trigger, which fired 2026-11-20) | 9/0 | 1 (evaluation coverage) |
+| 2026-12-18 | 2026-12-11 | 332/338 | 8.5 (across both weeks) | -9.41% (ALERT; 0.65% above trigger, which fired 2026-11-20) | 9/0 | 1 (evaluation coverage) |
