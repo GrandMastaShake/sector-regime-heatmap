@@ -184,7 +184,7 @@ not offered, never a zero.
 | | |
 |---|---|
 | Forecast artifacts | 10 |
-| After-close evaluations | 0 |
+| After-close evaluations | 7 |
 | Manual runs before automation | 10 of 10 |
 | Scheduled jobs | none enabled |
 | Weekly research snapshot | 2026-12-21, upstream `c4de7e3`, 16 files, provenance verified |

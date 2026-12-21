@@ -1,0 +1,292 @@
+{
+  "as_of_date": "2026-08-21",
+  "forecast_artifact": "data/forecasts/2026-08-21_manual.json",
+  "evaluated_at_utc": "2026-12-21T15:24:17.608203+00:00",
+  "benchmark_return": -0.5263020425220644,
+  "sector_outcomes": {
+    "week": {},
+    "month": {
+      "Communication Services": {
+        "graded": true,
+        "forecast_score": 56.9,
+        "forecast_rating": "constructive",
+        "forecast_confidence": "low",
+        "basket_return_pct": -2.432,
+        "return_vs_spy_pct": -1.906,
+        "outcome": "miss",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Consumer Discretionary": {
+        "graded": true,
+        "forecast_score": 60.4,
+        "forecast_rating": "constructive",
+        "forecast_confidence": "low",
+        "basket_return_pct": -7.411,
+        "return_vs_spy_pct": -6.884,
+        "outcome": "miss",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Consumer Staples": {
+        "graded": true,
+        "forecast_score": 37.1,
+        "forecast_rating": "unfavorable",
+        "forecast_confidence": "medium",
+        "basket_return_pct": -4.615,
+        "return_vs_spy_pct": -4.089,
+        "outcome": "hit",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Energy": {
+        "graded": true,
+        "forecast_score": 52.2,
+        "forecast_rating": "neutral",
+        "forecast_confidence": "low",
+        "basket_return_pct": -0.866,
+        "return_vs_spy_pct": -0.34,
+        "outcome": "hit",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Financials": {
+        "graded": true,
+        "forecast_score": 66.7,
+        "forecast_rating": "constructive",
+        "forecast_confidence": "medium",
+        "basket_return_pct": -5.336,
+        "return_vs_spy_pct": -4.81,
+        "outcome": "miss",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Healthcare": {
+        "graded": true,
+        "forecast_score": 62.5,
+        "forecast_rating": "constructive",
+        "forecast_confidence": "low",
+        "basket_return_pct": -4.061,
+        "return_vs_spy_pct": -3.535,
+        "outcome": "miss",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Industrials": {
+        "graded": true,
+        "forecast_score": 45.7,
+        "forecast_rating": "neutral",
+        "forecast_confidence": "low",
+        "basket_return_pct": -2.76,
+        "return_vs_spy_pct": -2.234,
+        "outcome": "partial",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Materials": {
+        "graded": true,
+        "forecast_score": 54.1,
+        "forecast_rating": "neutral",
+        "forecast_confidence": "low",
+        "basket_return_pct": -8.974,
+        "return_vs_spy_pct": -8.447,
+        "outcome": "partial",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Real Estate": {
+        "graded": true,
+        "forecast_score": 28.2,
+        "forecast_rating": "defensive",
+        "forecast_confidence": "medium",
+        "basket_return_pct": -5.938,
+        "return_vs_spy_pct": -5.412,
+        "outcome": "hit",
+        "constituents_used": 9,
+        "constituents_expected": 9
+      },
+      "Technology": {
+        "graded": true,
+        "forecast_score": 72.3,
+        "forecast_rating": "favorable",
+        "forecast_confidence": "low",
+        "basket_return_pct": 0.504,
+        "return_vs_spy_pct": 1.03,
+        "outcome": "hit",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      },
+      "Utilities": {
+        "graded": true,
+        "forecast_score": 18.8,
+        "forecast_rating": "defensive",
+        "forecast_confidence": "medium",
+        "basket_return_pct": -4.232,
+        "return_vs_spy_pct": -3.706,
+        "outcome": "hit",
+        "constituents_used": 10,
+        "constituents_expected": 10
+      }
+    }
+  },
+  "horizons": {
+    "week": {
+      "graded": false,
+      "refused": "declared ungradeable by the forecast",
+      "detail": "The week horizon is nonetheless NOT a clean ex-ante forecast and must not be graded as one."
+    },
+    "month": {
+      "graded": true,
+      "window_from": "2026-08-21",
+      "window_to": "2026-09-18",
+      "benchmark_return_pct": -0.5263020425220644,
+      "rank_correlation": 0.2,
+      "hits": 5,
+      "misses": 4,
+      "partial": 2,
+      "sectors_graded": 11,
+      "calibration_by_confidence": {
+        "low": {
+          "n": 7,
+          "hits": 2,
+          "misses": 3
+        },
+        "medium": {
+          "n": 4,
+          "hits": 3,
+          "misses": 1
+        }
+      },
+      "sectors": {
+        "Communication Services": {
+          "graded": true,
+          "forecast_score": 56.9,
+          "forecast_rating": "constructive",
+          "forecast_confidence": "low",
+          "basket_return_pct": -2.432,
+          "return_vs_spy_pct": -1.906,
+          "outcome": "miss",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Consumer Discretionary": {
+          "graded": true,
+          "forecast_score": 60.4,
+          "forecast_rating": "constructive",
+          "forecast_confidence": "low",
+          "basket_return_pct": -7.411,
+          "return_vs_spy_pct": -6.884,
+          "outcome": "miss",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Consumer Staples": {
+          "graded": true,
+          "forecast_score": 37.1,
+          "forecast_rating": "unfavorable",
+          "forecast_confidence": "medium",
+          "basket_return_pct": -4.615,
+          "return_vs_spy_pct": -4.089,
+          "outcome": "hit",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Energy": {
+          "graded": true,
+          "forecast_score": 52.2,
+          "forecast_rating": "neutral",
+          "forecast_confidence": "low",
+          "basket_return_pct": -0.866,
+          "return_vs_spy_pct": -0.34,
+          "outcome": "hit",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Financials": {
+          "graded": true,
+          "forecast_score": 66.7,
+          "forecast_rating": "constructive",
+          "forecast_confidence": "medium",
+          "basket_return_pct": -5.336,
+          "return_vs_spy_pct": -4.81,
+          "outcome": "miss",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Healthcare": {
+          "graded": true,
+          "forecast_score": 62.5,
+          "forecast_rating": "constructive",
+          "forecast_confidence": "low",
+          "basket_return_pct": -4.061,
+          "return_vs_spy_pct": -3.535,
+          "outcome": "miss",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Industrials": {
+          "graded": true,
+          "forecast_score": 45.7,
+          "forecast_rating": "neutral",
+          "forecast_confidence": "low",
+          "basket_return_pct": -2.76,
+          "return_vs_spy_pct": -2.234,
+          "outcome": "partial",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Materials": {
+          "graded": true,
+          "forecast_score": 54.1,
+          "forecast_rating": "neutral",
+          "forecast_confidence": "low",
+          "basket_return_pct": -8.974,
+          "return_vs_spy_pct": -8.447,
+          "outcome": "partial",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Real Estate": {
+          "graded": true,
+          "forecast_score": 28.2,
+          "forecast_rating": "defensive",
+          "forecast_confidence": "medium",
+          "basket_return_pct": -5.938,
+          "return_vs_spy_pct": -5.412,
+          "outcome": "hit",
+          "constituents_used": 9,
+          "constituents_expected": 9
+        },
+        "Technology": {
+          "graded": true,
+          "forecast_score": 72.3,
+          "forecast_rating": "favorable",
+          "forecast_confidence": "low",
+          "basket_return_pct": 0.504,
+          "return_vs_spy_pct": 1.03,
+          "outcome": "hit",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        },
+        "Utilities": {
+          "graded": true,
+          "forecast_score": 18.8,
+          "forecast_rating": "defensive",
+          "forecast_confidence": "medium",
+          "basket_return_pct": -4.232,
+          "return_vs_spy_pct": -3.706,
+          "outcome": "hit",
+          "constituents_used": 10,
+          "constituents_expected": 10
+        }
+      }
+    }
+  },
+  "error_labels": [],
+  "labels_required_for": [
+    "Communication Services",
+    "Consumer Discretionary",
+    "Financials",
+    "Healthcare"
+  ]
+}
