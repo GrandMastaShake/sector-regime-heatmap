@@ -1,0 +1,1532 @@
+{
+  "as_of_date": "2026-12-18",
+  "run_type": "manual",
+  "regime": {
+    "label": "Hiking cycle, Fed leaning in -- firm consumer, hot pipeline prices, housing breaking, a chip-led squeeze off a new low that is not yet a turn: the 10Y 4.979 pct sits 2.1 bps under 5.00 pct with core PCE Wed, S&P breadth 41.7 pct over the 50-day, DXY at a 52-week high, Canary HIGH CAUTION on volatility only, three calendar flags; the forward-test trigger fired 2026-11-20 and SPY closed under it again Tue 2026-12-15; archetype-1 label retained in name only pending taxonomy review",
+    "confidence": "low",
+    "evidence": [
+      "Policy: fed funds 4.00-4.25 pct, stance Hike (macro/facts.json policy); Musalem 'a few more', Williams says AI spending implies 'somewhat higher' rates; January about 85 pct priced, second-hand (wiki/synthesis.md Section 3).",
+      "Inflation turned up at the pipeline: core PPI +0.4 pct vs +0.2, import prices +0.8 pct vs -0.4 with the dollar at a one-year high (wiki/economic-calendar.md; wiki/synthesis.md Section 3).",
+      "Rates rose for inflation reasons: 10Y 4.979 pct (+9.6 bps), 5Y 4.818, 2Y 4.81, 3M 4.29 a 52-week closing high, 10Y-2Y +17, 10Y-3M +69 (macro/facts.json rates).",
+      "Growth split: retail control +0.7 pct, claims 181K, UMich 56.4 against starts and permits 1.191M, pending sales -18.8 pct y/y, NAHB 24, LEI -0.5; GDPNow 1.5 pct (wiki/economic-calendar.md; wiki/synthesis.md Section 3).",
+      "Equities: SPY 727.39 (+3.13 pct on price), 1.2 pct under its 200-day (735.89); only SMH and XLK beat SPY; S&P members over the 50-day 41.7 pct, under 40 on four of five closes (macro/facts.json cross_asset; wiki/synthesis.md Section 2 and 3).",
+      "Volatility unwound: VIX 24.61 -> 17.39, VIX/VIX3M 0.857, equity put/call 0.52 (macro/facts.json volatility; wiki/synthesis.md Section 2).",
+      "Canary Watch moved ELEVATED -> HIGH CAUTION on volatility alone (one strict criterion; HY-IG untested); calendar flags three, up from two -- Housing RAISED, VIX > 22 carried on the rule, NFP < 150K carried (wiki/canary-watch.md; wiki/economic-calendar.md REGIME RISK FLAGS).",
+      "CLEAN EX-ANTE RUN: judgment proposed Sun 2026-12-20 evening ET from the Fri 2026-12-18 close and approved by the owner as drafted Mon 2026-12-21 about 08:45 ET, before the 09:30 ET open; zero week-horizon and zero month-horizon sessions had traded."
+    ],
+    "disconfirming_evidence": [
+      "THE PRE-REGISTERED RE-EXAMINATION TRIGGER HAS FIRED (2026-09-16: priced hike delivered, 10Y close above 5.00 pct). The archetype-1 label is retained in name only pending a taxonomy review against the 44-episode set. Carried forward from 2026-09-18, unchanged.",
+      "THE FORWARD-TEST MECHANICAL TRIGGER HAS FIRED (2026-11-20 close, -11.40 pct from 778.57). SPY closed 688.57 on Tue 2026-12-15, under the 700.71 trigger, then 727.39 Friday, 26.68 above it and -6.6 pct from the 52-week closing high; the mechanism diagnosis is still owed (macro/facts.json cross_asset; wiki/synthesis.md Section 2). Carried forward and updated.",
+      "CREDIT VS EQUITIES -- NOW UNMEASURED. The last HY-IG print is 279 from Thu 2026-12-10, eight days stale (FRED refused the series); HYG 76.04 sits nine cents over its 52-week closing low and did not confirm the rally; CCC OAS 1,354 (wiki/canary-watch.md; wiki/synthesis.md Section 5 and 7.A). Carried forward and modified.",
+      "THE RATES OBJECTION -- REVERSED BACK. The 10Y rose to 4.979 pct for inflation reasons (core PPI, import prices, Fed speakers), not growth; 20Y auction Tue (prior 5.459 pct) and core PCE Wed are the tests (wiki/synthesis.md Section 3 and 8). Carried forward and modified.",
+      "THE CONSUMER -- MODIFIED TOWARD FIRM. Control +0.7 pct, claims 181K, UMich 56.4; against it goods brands broke (Nike 13-year low, GIS, CPB, HSY) and non-stockholders' current conditions matched a record low; confidence is one beat from a 'consensus stale' flag (wiki/synthesis.md Wire 5; wiki/economic-calendar.md).",
+      "THE LABOR FLAG -- CARRIED. NFP < 150K carried (Dec 4 print -6K); no NFP until January (wiki/economic-calendar.md REGIME RISK FLAGS).",
+      "CONCENTRATION RISK -- STRENGTHENED. Two funds led; correlations rose on ten of twelve (XLK 0.959, XLI 0.930, SMH 0.910, XLF 0.851 from 0.762); RSP +1.48 pct, under half of SPY (wiki/synthesis.md Section 2 and 3).",
+      "THE AI FUNDING LOOP -- REFRAMED. Oracle's $20B raise reversed the prior week's selling in the same names, but Williams turns AI capex into a rate risk and no contract or lease backs CEG, EQIX or DLR (wiki/synthesis.md Wire 1 and 7.B.2).",
+      "THE NVIDIA ITEM -- MODIFIED. 52-week closing low 119.22 Tue, +11.8 pct Thu, then Commerce's 47-entity chip-diversion blacklist Fri; the possible fines from the 10-Q are still unsized (wiki/synthesis.md Section 5 and 7.C).",
+      "THE FORMAL CONTRADICTION ON DURATION -- CARRIED. Nine funds rose with the factor that is the bear case on five pages (wiki/synthesis.md Section 7.B.1).",
+      "VOLATILITY CUSHION -- REVERSED INTO COMPLACENCY RISK. Hedges came off in three sessions (VIX 17.39, VIX/VIX3M 0.857, put/call 0.52) into a hot-leaning core PCE in a thin holiday tape (wiki/synthesis.md Section 2 and 4).",
+      "THE DOLLAR AND THE GULF -- MODIFIED. DXY 106.29 (52-week closing high 106.62 Wed) and import prices +0.8 pct anyway; the Gulf premium returned (WTI +5.2 pct) on secondary outlets with no primary-wire vessel count (macro/facts.json; wiki/synthesis.md Wire 3 and 4).",
+      "UPSTREAM FACTUAL DISPUTES OPEN: XLE 200-day basis (59.89 adjusted vs 60.30 unadjusted); SPY 200-day (735.89 vs 731.55); HYG/LQD price vs total-return week; 3M basis (4.29 ^IRX vs 4.42 par); Brent contract month; credit spreads not re-sourced (wiki/synthesis.md Section 7.A and 7.C).",
+      "DATA QUALITY: MOD +102 pct in the month window with no corporate action on file drives Industrials' computed components again; PLTR +42 pct and RGTI +84.5 pct flagged in Technology; healthcare and real estate breadth on 9 names; Friday's record $7.6T options-expiry volume inflates week-horizon volume confirmation (staged data_quality; wiki/synthesis.md Wire 6). Flagged to the owner before approval; scored as computed.",
+      "HOUSING FLAG RAISED (NEW): starts under 1.20M with pending sales negative; five straight housing releases under consensus, so 'consensus may be too optimistic' on Wednesday's new home sales (wiki/economic-calendar.md).",
+      "RESOLVED AND DROPPED FROM THE CARRY-FORWARD SET: (a) the Dec 9 FOMC event has printed; (b) the prior week's 'growth broke, 10Y fell in a hike week' framing is superseded by the rates item above."
+    ]
+  },
+  "grading": {
+    "week": {
+      "gradeable": true,
+      "reason": "Values proposed Sun 2026-12-20 from the Fri 2026-12-18 close and approved unchanged by the owner Mon 2026-12-21 about 08:45 ET, before the 09:30 ET open; zero of the holiday week's 3.5 sessions had traded. Clean ex-ante. Disclosure: Friday's computed volume includes a record options expiry."
+    },
+    "month": {
+      "gradeable": true,
+      "reason": "Approved before any month-horizon session traded; clean ex-ante. Disclosure: Industrials' computed components carry an unresolved MOD price anomaly (+102 pct month window); PLTR and RGTI flagged in Technology; all flagged before approval."
+    }
+  },
+  "weights_config_version": 2,
+  "weights": {
+    "day": {
+      "regime_fit": 0.2,
+      "breadth": 0.25,
+      "relative_momentum": 0.25,
+      "volume_confirmation": 0.2,
+      "macro_catalyst": 0.1,
+      "risk_penalty_max": 0.05
+    },
+    "week": {
+      "regime_fit": 0.35,
+      "breadth": 0.2,
+      "relative_momentum": 0.2,
+      "volume_confirmation": 0.15,
+      "macro_catalyst": 0.1,
+      "risk_penalty_max": 0.05
+    },
+    "month": {
+      "regime_fit": 0.45,
+      "breadth": 0.15,
+      "relative_momentum": 0.15,
+      "volume_confirmation": 0.1,
+      "macro_catalyst": 0.15,
+      "risk_penalty_max": 0.05
+    }
+  },
+  "bands": {
+    "favorable": 70,
+    "constructive": 55,
+    "neutral": 45,
+    "unfavorable": 30,
+    "defensive": 0
+  },
+  "sectors": {
+    "Communication Services": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 30.0,
+          "relative_momentum": 0.0,
+          "volume_confirmation": 25.7,
+          "regime_fit": 45,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 30.0,
+          "median_return_pct": -2.187,
+          "equal_weight_return_pct": -0.711,
+          "sector_return_vs_spy_pct": -3.845,
+          "sector_rank_among_eleven": 11,
+          "up_volume_share_pct": 25.7,
+          "top_two_contribution_pct": 46.1,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "XLC is Marky's only full-size long, avg $110.52, close $113.99, target $119.00 (wiki/synthesis.md Section 2 and 5).",
+          "Cecil's Comcast starter filled at $25.54 (7.5x, 5.2 pct yield), now +4.2 pct; TMUS +12.6 pct, VZ +20.3 pct in his book (wiki/synthesis.md Section 1).",
+          "Meta +3.7 pct and AppLovin +9.6 pct despite softer ad-budget surveys (wiki/synthesis.md Wire 5)."
+        ],
+        "risks": [
+          "GOOGL losing its $262.57 closing low is XLC's bear case; it is still under its 50-day ($297.30) (wiki/synthesis.md Section 5).",
+          "WFA: 37 pct of multinationals plan bigger 2027 media budgets, from 46 pct; NFLX half -13.5 pct (wiki/synthesis.md Section 1 and Wire 5)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 90.0,
+          "relative_momentum": 80.0,
+          "volume_confirmation": 91.8,
+          "regime_fit": 42,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 90.0,
+          "median_return_pct": 8.447,
+          "equal_weight_return_pct": 9.568,
+          "sector_return_vs_spy_pct": 4.12,
+          "sector_rank_among_eleven": 3,
+          "up_volume_share_pct": 91.8,
+          "top_two_contribution_pct": 55.4,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "XLC is Marky's only full-size long, avg $110.52, close $113.99, target $119.00 (wiki/synthesis.md Section 2 and 5).",
+          "Cecil's Comcast starter filled at $25.54 (7.5x, 5.2 pct yield), now +4.2 pct; TMUS +12.6 pct, VZ +20.3 pct in his book (wiki/synthesis.md Section 1).",
+          "Meta +3.7 pct and AppLovin +9.6 pct despite softer ad-budget surveys (wiki/synthesis.md Wire 5)."
+        ],
+        "risks": [
+          "GOOGL losing its $262.57 closing low is XLC's bear case; it is still under its 50-day ($297.30) (wiki/synthesis.md Section 5).",
+          "WFA: 37 pct of multinationals plan bigger 2027 media budgets, from 46 pct; NFLX half -13.5 pct (wiki/synthesis.md Section 1 and Wire 5)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/communication-services.md",
+            "source_file_sha": "815403bf7398df4add42bc0e988ab1cbc42ca645",
+            "lead_summary": "XLC rose 2.7% to $113.99, its highest close since Sep 24, and for the first time in seven weeks it trailed the index: SPY +3.5%. This week Alphabet carried it. GOOGL made a 52-week closing low Tuesday, then rallied 7.6% in three sessions to finish +5.1%. AppLovin +9.6%, Meta +3.7%, and all three carriers +4% to +5% on huge Friday volume. Take-Two took it back: -9.4% Monday after a report on GTA VI's online timing, -9.5% on the week. The fund's weekly close over $112.21 is the one Marky asked for. No platform print, no ruling, no announced budget cut.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLC"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Consumer Discretionary": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 40.0,
+          "relative_momentum": 40.0,
+          "volume_confirmation": 57.6,
+          "regime_fit": 40,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 40.0,
+          "median_return_pct": -0.339,
+          "equal_weight_return_pct": 0.489,
+          "sector_return_vs_spy_pct": -2.644,
+          "sector_rank_among_eleven": 7,
+          "up_volume_share_pct": 57.6,
+          "top_two_contribution_pct": 53.6,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Retail control +0.7 pct, claims 181K, UMich 56.4 a 10-month high (wiki/synthesis.md Section 3; wiki/economic-calendar.md).",
+          "XLY re-entered Friday at $117.67, over all three averages (wiki/synthesis.md Section 2).",
+          "Services and bargains held: CarMax beat, Carnival and Darden +6 pct, TJX +3.6, Ross +4.7 pct (wiki/synthesis.md Wire 5)."
+        ],
+        "risks": [
+          "Nike -7.1 pct to a 13-year low; the sentiment gain was among stockholders while non-stockholders matched a record low (wiki/synthesis.md Wire 5).",
+          "Housing: HD -4.0, LOW -4.6 pct for a second week (wiki/synthesis.md Wire 2); Conference Board confidence under 95 Tue; a close under $115.16 (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 70.0,
+          "relative_momentum": 60.0,
+          "volume_confirmation": 69.8,
+          "regime_fit": 35,
+          "macro_catalyst": 38
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 70.0,
+          "median_return_pct": 4.58,
+          "equal_weight_return_pct": 4.878,
+          "sector_return_vs_spy_pct": -0.57,
+          "sector_rank_among_eleven": 5,
+          "up_volume_share_pct": 69.8,
+          "top_two_contribution_pct": 46.1,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Retail control +0.7 pct, claims 181K, UMich 56.4 a 10-month high (wiki/synthesis.md Section 3; wiki/economic-calendar.md).",
+          "XLY re-entered Friday at $117.67, over all three averages (wiki/synthesis.md Section 2).",
+          "Services and bargains held: CarMax beat, Carnival and Darden +6 pct, TJX +3.6, Ross +4.7 pct (wiki/synthesis.md Wire 5)."
+        ],
+        "risks": [
+          "Nike -7.1 pct to a 13-year low; the sentiment gain was among stockholders while non-stockholders matched a record low (wiki/synthesis.md Wire 5).",
+          "Housing: HD -4.0, LOW -4.6 pct for a second week (wiki/synthesis.md Wire 2); Conference Board confidence under 95 Tue; a close under $115.16 (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/consumer-discretionary.md",
+            "source_file_sha": "b70f2d0864ad34f1dd8411a5f8050995f5e333fb",
+            "lead_summary": "XLY closed at $117.67, up 2.1%, and once again it was mostly one stock. Tesla got back 12.7% of the 15% it lost. The rules had me in Monday and out Tuesday for $1.77. Thursday and Friday were two more closes over the 200-day, so I'm long again at $117.67, over all three averages for the first time since November. Nike closed at a 13-year low the same day.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLY"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Consumer Staples": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 30.0,
+          "relative_momentum": 10.0,
+          "volume_confirmation": 30.8,
+          "regime_fit": 38,
+          "macro_catalyst": 35
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 30.0,
+          "median_return_pct": -0.652,
+          "equal_weight_return_pct": -0.59,
+          "sector_return_vs_spy_pct": -3.723,
+          "sector_rank_among_eleven": 10,
+          "up_volume_share_pct": 30.8,
+          "top_two_contribution_pct": 52.4,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Staples trailed SPY by 3.3 points; XLP half stopped Monday at $89.05 (wiki/synthesis.md Section 2 and 4).",
+          "Carry gap widened to -257bp vs the 10Y at 4.979 pct (wiki/synthesis.md Section 1).",
+          "Food makers broke: GIS sales miss, Campbell's -8.9, Hershey -6.1 pct; Hormuz brings freight and input-cost relief to an end (wiki/synthesis.md Wire 3 and 5)."
+        ],
+        "risks": [
+          "A cool core PCE and a broadening rally: XLP 45 cents under its $89.59 line; GIS 9.8x with a 7.9 pct yield (wiki/synthesis.md Section 4 and 5).",
+          "XLP correlation 0.146 -- a defensive bid could return if the chip squeeze fails (wiki/synthesis.md Section 2)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 10.0,
+          "relative_momentum": 0.0,
+          "volume_confirmation": 12.7,
+          "regime_fit": 38,
+          "macro_catalyst": 35
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 10.0,
+          "median_return_pct": -4.266,
+          "equal_weight_return_pct": -3.913,
+          "sector_return_vs_spy_pct": -9.361,
+          "sector_rank_among_eleven": 11,
+          "up_volume_share_pct": 12.7,
+          "top_two_contribution_pct": 37.5,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Staples trailed SPY by 3.3 points; XLP half stopped Monday at $89.05 (wiki/synthesis.md Section 2 and 4).",
+          "Carry gap widened to -257bp vs the 10Y at 4.979 pct (wiki/synthesis.md Section 1).",
+          "Food makers broke: GIS sales miss, Campbell's -8.9, Hershey -6.1 pct; Hormuz brings freight and input-cost relief to an end (wiki/synthesis.md Wire 3 and 5)."
+        ],
+        "risks": [
+          "A cool core PCE and a broadening rally: XLP 45 cents under its $89.59 line; GIS 9.8x with a 7.9 pct yield (wiki/synthesis.md Section 4 and 5).",
+          "XLP correlation 0.146 -- a defensive bid could return if the chip squeeze fails (wiki/synthesis.md Section 2)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/consumer-staples.md",
+            "source_file_sha": "7e311d2aefde950ab5d186d82c32fdf0eb23238b",
+            "lead_summary": "The market had its best three days since April 2025 and XLP finished down 14 cents at $89.14. Monday's close was four cents under the 50-day, which ended Marky's half from $81.70 with seven dollars in it. General Mills beat on tax and missed on sales and is at a 52-week low with a 7.9% yield. That's my kind of trouble. Elliott is pushing PepsiCo, and it was the best of the big names.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLP (week ending 2026-12-18)"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Energy": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 90.0,
+          "relative_momentum": 80.0,
+          "volume_confirmation": 73.9,
+          "regime_fit": 42,
+          "macro_catalyst": 45
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 90.0,
+          "median_return_pct": 2.517,
+          "equal_weight_return_pct": 3.323,
+          "sector_return_vs_spy_pct": 0.19,
+          "sector_rank_among_eleven": 3,
+          "up_volume_share_pct": 73.9,
+          "top_two_contribution_pct": 40.7,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "WTI $81.25 (CLF27), +5.2 pct on reported Iranian attacks on Hormuz shipping (macro/facts.json; wiki/synthesis.md Wire 3).",
+          "XLE +2.09 pct, back over its 200-day ($59.89) by 16 cents; Marky took a half at $60.05 (wiki/synthesis.md Section 2 and 5).",
+          "Refiners and pipelines led: VLO +7.5, WMB +5.1 pct (wiki/synthesis.md Wire 3)."
+        ],
+        "risks": [
+          "No primary-wire vessel count; the premium left and returned within two weeks; gold -1.7 pct and natural gas about -10 pct did not believe it (wiki/synthesis.md Section 3 and Wire 3).",
+          "Canary reads XLE 25 cents under its 200-day on unadjusted bars; a close under $58.75 stops the half (wiki/synthesis.md Section 5 and 7.C)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 60.0,
+          "relative_momentum": 40.0,
+          "volume_confirmation": 48.1,
+          "regime_fit": 35,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 60.0,
+          "median_return_pct": 2.437,
+          "equal_weight_return_pct": 3.524,
+          "sector_return_vs_spy_pct": -1.924,
+          "sector_rank_among_eleven": 7,
+          "up_volume_share_pct": 48.1,
+          "top_two_contribution_pct": 45.5,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "WTI $81.25 (CLF27), +5.2 pct on reported Iranian attacks on Hormuz shipping (macro/facts.json; wiki/synthesis.md Wire 3).",
+          "XLE +2.09 pct, back over its 200-day ($59.89) by 16 cents; Marky took a half at $60.05 (wiki/synthesis.md Section 2 and 5).",
+          "Refiners and pipelines led: VLO +7.5, WMB +5.1 pct (wiki/synthesis.md Wire 3)."
+        ],
+        "risks": [
+          "No primary-wire vessel count; the premium left and returned within two weeks; gold -1.7 pct and natural gas about -10 pct did not believe it (wiki/synthesis.md Section 3 and Wire 3).",
+          "Canary reads XLE 25 cents under its 200-day on unadjusted bars; a close under $58.75 stops the half (wiki/synthesis.md Section 5 and 7.C)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/energy.md",
+            "source_file_sha": "4b1443f830ac4155ca35bac5958ecbcc79ba7241",
+            "lead_summary": "The premium that left last Friday came back by this Friday. Crude made a four-month low Tuesday, then Iran stepped up attacks on shipping in and around Hormuz (The National, FinScans, Dec 18; the IRGC itself claimed hits on tankers) and February Brent ran from $83.17 to **$90.48** Fri evening. January WTI settled **$77.20** last Friday (market_state.json) and reads **$81.60** tonight: about **+$4.40**, provisional, short of the $5 line. XLE rose 2.1% to $60.05 and closed back over its 200-day by 16 cents, on 50.2M shares on quad-witching Friday. All thirteen large caps rose. Trigger met on the reported escalation; not on the XLE move or WTI.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLE"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Financials": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 70.0,
+          "relative_momentum": 60.0,
+          "volume_confirmation": 77.6,
+          "regime_fit": 32,
+          "macro_catalyst": 35
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 70.0,
+          "median_return_pct": 1.521,
+          "equal_weight_return_pct": 1.681,
+          "sector_return_vs_spy_pct": -1.453,
+          "sector_rank_among_eleven": 5,
+          "up_volume_share_pct": 77.6,
+          "top_two_contribution_pct": 47.5,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "XLF core exited at Monday's $53.66 under the 200-day, confirmed Tuesday at $52.81 on 1.8x volume; Friday's reclaim was options-expiry volume (wiki/synthesis.md Section 2 and Wire 6).",
+          "KRE -2.16 pct in a week XLF rose, RSI 23.8; origination depressed with MBA 30Y 7.32 pct (wiki/synthesis.md Section 5 and Wire 2).",
+          "Citi and BAC kept off by the WSJ Russian-scheme account; credit prints unread since Dec 10 (wiki/synthesis.md Section 1 and 7.A)."
+        ],
+        "risks": [
+          "The curve at +17 is 'the shape banks need'; a full-session close over $56.18 re-enters (wiki/synthesis.md Section 5 and 7.B.1).",
+          "Bank earnings Jan 14-15 fall inside the month horizon (wiki/synthesis.md Section 8)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 70.0,
+          "relative_momentum": 20.0,
+          "volume_confirmation": 78.6,
+          "regime_fit": 30,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 70.0,
+          "median_return_pct": 3.491,
+          "equal_weight_return_pct": 2.612,
+          "sector_return_vs_spy_pct": -2.836,
+          "sector_rank_among_eleven": 9,
+          "up_volume_share_pct": 78.6,
+          "top_two_contribution_pct": 44.8,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "XLF core exited at Monday's $53.66 under the 200-day, confirmed Tuesday at $52.81 on 1.8x volume; Friday's reclaim was options-expiry volume (wiki/synthesis.md Section 2 and Wire 6).",
+          "KRE -2.16 pct in a week XLF rose, RSI 23.8; origination depressed with MBA 30Y 7.32 pct (wiki/synthesis.md Section 5 and Wire 2).",
+          "Citi and BAC kept off by the WSJ Russian-scheme account; credit prints unread since Dec 10 (wiki/synthesis.md Section 1 and 7.A)."
+        ],
+        "risks": [
+          "The curve at +17 is 'the shape banks need'; a full-session close over $56.18 re-enters (wiki/synthesis.md Section 5 and 7.B.1).",
+          "Bank earnings Jan 14-15 fall inside the month horizon (wiki/synthesis.md Section 8)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/financials.md",
+            "source_file_sha": "36075e352d2de72762ec78a2d562fb83332e8581",
+            "lead_summary": "XLF rose 1.10% to $54.91, but the week's shape matters more than its number. Monday closed $53.66, under the 200-day; Tuesday closed $52.81 \u2014 the lowest close since June 11, at the day's low, on 79.9M shares, the heaviest volume of the week. That took Marky's core out. Then Thursday's broad rally lifted the big banks (MarketWatch) and the fund closed back over its 200D Friday. KRE fell 2.16% to $61.19 after a $60.24 Tuesday close, its lowest in more than a year. The curve steepened a little \u2014 2s10s +17bp from +14 \u2014 on a rising long end. Thirteen of seventeen large names rose; the regionals did not.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLF"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Healthcare": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "warn",
+        "missing_tickers": [
+          "BLFS"
+        ],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": [
+          "week: 9 of 10",
+          "month: 9 of 10"
+        ]
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 55.6,
+          "relative_momentum": 30.0,
+          "volume_confirmation": 55.8,
+          "regime_fit": 38,
+          "macro_catalyst": 38
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 55.6,
+          "median_return_pct": 0.687,
+          "equal_weight_return_pct": 0.439,
+          "sector_return_vs_spy_pct": -2.694,
+          "sector_rank_among_eleven": 8,
+          "up_volume_share_pct": 55.8,
+          "top_two_contribution_pct": 39.5,
+          "constituents_used": 9,
+          "constituents_expected": 10,
+          "coverage_pct": 90.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Healthcare trailed SPY by 4.3 points and every defensive Marky position is flat (wiki/synthesis.md Section 2 and 4).",
+          "Pfizer put a $5B patent cliff in its 2027 guide (-7.3 pct); Bristol lost milvexian (-8.2 pct); UNH -14.7, ELV -11.7 pct in Cecil's book (wiki/synthesis.md Section 1).",
+          "LLY down five straight days after Novo's Glemway approval (wiki/synthesis.md Section 5)."
+        ],
+        "risks": [
+          "Two closes over $181.40 re-open a half; the 200-day $162.50 is far below (wiki/synthesis.md Section 5).",
+          "UNH opens the season Jan 12, inside the month horizon (wiki/synthesis.md Section 8). Breadth computed on 9 names (staged data_quality)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 66.7,
+          "relative_momentum": 10.0,
+          "volume_confirmation": 42.8,
+          "regime_fit": 40,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 66.7,
+          "median_return_pct": 2.186,
+          "equal_weight_return_pct": 1.678,
+          "sector_return_vs_spy_pct": -3.77,
+          "sector_rank_among_eleven": 10,
+          "up_volume_share_pct": 42.8,
+          "top_two_contribution_pct": 41.7,
+          "constituents_used": 9,
+          "constituents_expected": 10,
+          "coverage_pct": 90.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Healthcare trailed SPY by 4.3 points and every defensive Marky position is flat (wiki/synthesis.md Section 2 and 4).",
+          "Pfizer put a $5B patent cliff in its 2027 guide (-7.3 pct); Bristol lost milvexian (-8.2 pct); UNH -14.7, ELV -11.7 pct in Cecil's book (wiki/synthesis.md Section 1).",
+          "LLY down five straight days after Novo's Glemway approval (wiki/synthesis.md Section 5)."
+        ],
+        "risks": [
+          "Two closes over $181.40 re-open a half; the 200-day $162.50 is far below (wiki/synthesis.md Section 5).",
+          "UNH opens the season Jan 12, inside the month horizon (wiki/synthesis.md Section 8). Breadth computed on 9 names (staged data_quality)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/healthcare.md",
+            "source_file_sha": "a5134f5819680b44dd84fc167c62a032ad05ae9d",
+            "lead_summary": "XLV fell 0.79% to $178.04 in a week SPY rose 3.47%: a 4.3-point lag, the second straight week the shelter did not shelter. Monday's news set the tone. Bristol Myers and J&J's blood thinner milvexian missed its primary goal in a Phase 3 stroke-prevention study (WSJ, Proactive) and BMY fell 8.4%, its worst day in nearly eight years (Stocktwits). Pfizer guided 2027 revenue and earnings lower on a $5B patent hit and fell 7.3% for the week. Novo Nordisk's new weight-loss shot won FDA approval Thursday (WSJ), and Lilly fell all five days. Tuesday's $175.89 close broke the November shelf at $177.07 on volume, the lowest close since Oct 19. UnitedHealth set a 2027 profit floor above estimates (Reuters). The tools names rallied: TMO +6.2%.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLV"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Industrials": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [
+          {
+            "horizon": "month",
+            "ticker": "MOD",
+            "return_pct": 102.13,
+            "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+          }
+        ],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 40.0,
+          "relative_momentum": 70.0,
+          "volume_confirmation": 90.3,
+          "regime_fit": 38,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 40.0,
+          "median_return_pct": -0.255,
+          "equal_weight_return_pct": 2.065,
+          "sector_return_vs_spy_pct": -1.069,
+          "sector_rank_among_eleven": 4,
+          "up_volume_share_pct": 90.3,
+          "top_two_contribution_pct": 47.7,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "GE Vernova doubled its dividend (+19.4 pct), Barclays upgraded Caterpillar (+7.8 pct), ETN +4.7 pct (wiki/synthesis.md Wire 1).",
+          "Industrials' Ophelia lifts machinery to neutral on Barclays and Philly's capex index (wiki/synthesis.md Section 4).",
+          "XLI one third from $162.47; two closes over $166.44 add the second (wiki/synthesis.md Section 2 and 5)."
+        ],
+        "risks": [
+          "The calendar keeps cyclicals lean: Philly 2.3, production -0.1 pct; 'a doubled dividend is not a financed data center' (wiki/synthesis.md Section 4 and 7.B.5).",
+          "Hormuz fuel costs for airlines and transports (wiki/synthesis.md Wire 3); a close under $162 on volume.",
+          "Data quality: MOD +102.13 pct in the month window with no corporate action on file drives the computed components (staged data_quality)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 90.0,
+          "relative_momentum": 90.0,
+          "volume_confirmation": 95.1,
+          "regime_fit": 35,
+          "macro_catalyst": 38
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 90.0,
+          "median_return_pct": 8.672,
+          "equal_weight_return_pct": 19.735,
+          "sector_return_vs_spy_pct": 14.287,
+          "sector_rank_among_eleven": 2,
+          "up_volume_share_pct": 95.1,
+          "top_two_contribution_pct": 66.6,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "GE Vernova doubled its dividend (+19.4 pct), Barclays upgraded Caterpillar (+7.8 pct), ETN +4.7 pct (wiki/synthesis.md Wire 1).",
+          "Industrials' Ophelia lifts machinery to neutral on Barclays and Philly's capex index (wiki/synthesis.md Section 4).",
+          "XLI one third from $162.47; two closes over $166.44 add the second (wiki/synthesis.md Section 2 and 5)."
+        ],
+        "risks": [
+          "The calendar keeps cyclicals lean: Philly 2.3, production -0.1 pct; 'a doubled dividend is not a financed data center' (wiki/synthesis.md Section 4 and 7.B.5).",
+          "Hormuz fuel costs for airlines and transports (wiki/synthesis.md Wire 3); a close under $162 on volume.",
+          "Data quality: MOD +102.13 pct in the month window with no corporate action on file drives the computed components (staged data_quality)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/industrials.md",
+            "source_file_sha": "21d24694df3eef1ed6cb67b34e550e3a08d0a32e",
+            "lead_summary": "Last week's AI sell-off reversed in the same names. XLI rose 1.50% to $165.98, but only after a Tuesday close of $159.19, its lowest since Nov 20. GE Vernova rose 19.4% after doubling its dividend and naming its CEO chair (InvestorsHub), and IBD wrote that AI infrastructure stocks were powering up again Wednesday; Barclays \u2014 last week's backlog worrier \u2014 upgraded Caterpillar on a broadening machinery cycle (Investing.com), and CAT rose 7.8%. The leadership was narrow: six of eighteen tracked large names rose. Boeing fell 5.4% Monday when a GE9X engine fix for the 777X failed testing (WSJ). A fourteenth straight Friday under the 200D.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH (Sub-$5B)",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLI"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Materials": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 20.0,
+          "relative_momentum": 20.0,
+          "volume_confirmation": 15.0,
+          "regime_fit": 25,
+          "macro_catalyst": 30
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 20.0,
+          "median_return_pct": -1.113,
+          "equal_weight_return_pct": -0.583,
+          "sector_return_vs_spy_pct": -3.716,
+          "sector_rank_among_eleven": 9,
+          "up_volume_share_pct": 15.0,
+          "top_two_contribution_pct": 42.2,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "DXY 106.29, a 52-week closing high of 106.62 Wednesday, keeps the new-commodity-long restriction on; copper made a one-year closing low (macro/facts.json; wiki/synthesis.md Wire 4).",
+          "Housing-linked names fell: CRH -5.1, Vulcan -4.1, PPG -3.8, Sherwin -3.2 pct (wiki/synthesis.md Wire 2).",
+          "Materials -1.81 pct, the worst of twelve funds (wiki/synthesis.md Section 3)."
+        ],
+        "risks": [
+          "Nucor guided up 16 pct and Cliffs rose 14.3 pct -- the steel story the rule forbids (wiki/synthesis.md Wire 4).",
+          "A dollar reversal or a close over $50.79 (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 80.0,
+          "relative_momentum": 50.0,
+          "volume_confirmation": 90.3,
+          "regime_fit": 25,
+          "macro_catalyst": 30
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 80.0,
+          "median_return_pct": 2.95,
+          "equal_weight_return_pct": 4.603,
+          "sector_return_vs_spy_pct": -0.845,
+          "sector_rank_among_eleven": 6,
+          "up_volume_share_pct": 90.3,
+          "top_two_contribution_pct": 41.6,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "DXY 106.29, a 52-week closing high of 106.62 Wednesday, keeps the new-commodity-long restriction on; copper made a one-year closing low (macro/facts.json; wiki/synthesis.md Wire 4).",
+          "Housing-linked names fell: CRH -5.1, Vulcan -4.1, PPG -3.8, Sherwin -3.2 pct (wiki/synthesis.md Wire 2).",
+          "Materials -1.81 pct, the worst of twelve funds (wiki/synthesis.md Section 3)."
+        ],
+        "risks": [
+          "Nucor guided up 16 pct and Cliffs rose 14.3 pct -- the steel story the rule forbids (wiki/synthesis.md Wire 4).",
+          "A dollar reversal or a close over $50.79 (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/materials.md",
+            "source_file_sha": "0aee884548c398b3c5cf51921be6918ccca40677",
+            "lead_summary": "The market had its best three days since April 2025 and XLB still fell 1.8%, to $48.96. Wednesday's $47.94 was its lowest close since March 23, under the November low. Steel was the exception: Nucor guided the quarter well above its October outlook and Goldman upgraded Cliffs. The dollar made another 52-week closing high Wednesday, at 106.62. The restriction on new commodity longs stays ON. Natural gas gave back last week's gain and then some.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLB (week ending 2026-12-18)"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Real Estate": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 44.4,
+          "relative_momentum": 50.0,
+          "volume_confirmation": 39.9,
+          "regime_fit": 42,
+          "macro_catalyst": 38
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 44.4,
+          "median_return_pct": -1.106,
+          "equal_weight_return_pct": 0.784,
+          "sector_return_vs_spy_pct": -2.349,
+          "sector_rank_among_eleven": 6,
+          "up_volume_share_pct": 39.9,
+          "top_two_contribution_pct": 49.2,
+          "constituents_used": 9,
+          "constituents_expected": 9,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "XLRE long from $43.46, close $44.30, normal size on a short leash (wiki/synthesis.md Section 2 and 5).",
+          "Prologis back over its 50-day at $128.86, Cecil's only add on the Grid (wiki/synthesis.md Section 1).",
+          "EQIX +7.0 and DLR +7.1 pct on the AI funding chain (wiki/synthesis.md Wire 1)."
+        ],
+        "risks": [
+          "The 10Y is 2.1bp under 5.00 pct with core PCE Wed; a Friday close over 5 pct means half size (wiki/synthesis.md Section 5 and 8).",
+          "Bond proxies fell (Realty Income, Simon, Public Storage; Safehold a two-year low); the housing flag was raised while the page never mentions starts; the AI bid is 'the tape, not a deal' (wiki/synthesis.md Wire 2 and 7.B.2, 7.B.4). Breadth computed on 9 names."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 66.7,
+          "relative_momentum": 30.0,
+          "volume_confirmation": 59.2,
+          "regime_fit": 42,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 66.7,
+          "median_return_pct": 2.011,
+          "equal_weight_return_pct": 2.753,
+          "sector_return_vs_spy_pct": -2.695,
+          "sector_rank_among_eleven": 8,
+          "up_volume_share_pct": 59.2,
+          "top_two_contribution_pct": 48.6,
+          "constituents_used": 9,
+          "constituents_expected": 9,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "XLRE long from $43.46, close $44.30, normal size on a short leash (wiki/synthesis.md Section 2 and 5).",
+          "Prologis back over its 50-day at $128.86, Cecil's only add on the Grid (wiki/synthesis.md Section 1).",
+          "EQIX +7.0 and DLR +7.1 pct on the AI funding chain (wiki/synthesis.md Wire 1)."
+        ],
+        "risks": [
+          "The 10Y is 2.1bp under 5.00 pct with core PCE Wed; a Friday close over 5 pct means half size (wiki/synthesis.md Section 5 and 8).",
+          "Bond proxies fell (Realty Income, Simon, Public Storage; Safehold a two-year low); the housing flag was raised while the page never mentions starts; the AI bid is 'the tape, not a deal' (wiki/synthesis.md Wire 2 and 7.B.2, 7.B.4). Breadth computed on 9 names."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/real-estate.md",
+            "source_file_sha": "a5a50b9c115a337d2b71700b771c7329c254fb16",
+            "lead_summary": "The 10-year rose ten basis points to 4.98% and the fund rose anyway, 1.7% to $44.30, its highest close since Dec 4. The data centers and towers did it: Equinix and Digital Realty up 7%, American Tower at a 52-week closing high. My condition held on Friday, a 10-year under 5% with the fund over its 200-day, so I stay at normal size. But two basis points is not much room, and a Fed president said Friday that rates likely have to go higher.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLRE (week ending 2026-12-18)"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Technology": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [
+          {
+            "horizon": "month",
+            "ticker": "PLTR",
+            "return_pct": 42.35,
+            "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+          },
+          {
+            "horizon": "month",
+            "ticker": "RGTI",
+            "return_pct": 84.5,
+            "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+          }
+        ],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 100.0,
+          "relative_momentum": 100.0,
+          "volume_confirmation": 100.0,
+          "regime_fit": 40,
+          "macro_catalyst": 42
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 100.0,
+          "median_return_pct": 11.989,
+          "equal_weight_return_pct": 13.869,
+          "sector_return_vs_spy_pct": 10.735,
+          "sector_rank_among_eleven": 1,
+          "up_volume_share_pct": 100.0,
+          "top_two_contribution_pct": 37.1,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Only SMH (+10.21 pct) and XLK (+7.82 pct) beat SPY in a nine-of-twelve up week (wiki/synthesis.md Section 3).",
+          "Marky bought XLK one third at $165.48 on all three conditions and SMH one third at $468.28 on volume (wiki/synthesis.md Section 2).",
+          "ORCL +24.0 pct on a $20B raise said to fund the build-out through FY2030; NVDA +10.7, AMD +22.0 pct (wiki/synthesis.md Section 1 and Wire 1)."
+        ],
+        "risks": [
+          "Core PCE Wed at +0.3 pct or 3.4 pct y/y puts the 10Y over 5.00 pct and hits the widest stops, XLK 12.0 pct away (wiki/synthesis.md Section 8).",
+          "XLK back under $160.69 is a failed breakout; Commerce's 47-entity blacklist and unsized NVDA fines; Micron trimmed 2027-28 demand (wiki/synthesis.md Section 1, 5 and 7.C).",
+          "Data quality: PLTR +42.35 pct and RGTI +84.5 pct flagged in the month window (staged data_quality)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 100.0,
+          "relative_momentum": 100.0,
+          "volume_confirmation": 100.0,
+          "regime_fit": 35,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 100.0,
+          "median_return_pct": 15.247,
+          "equal_weight_return_pct": 24.056,
+          "sector_return_vs_spy_pct": 18.608,
+          "sector_rank_among_eleven": 1,
+          "up_volume_share_pct": 100.0,
+          "top_two_contribution_pct": 52.7,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "Only SMH (+10.21 pct) and XLK (+7.82 pct) beat SPY in a nine-of-twelve up week (wiki/synthesis.md Section 3).",
+          "Marky bought XLK one third at $165.48 on all three conditions and SMH one third at $468.28 on volume (wiki/synthesis.md Section 2).",
+          "ORCL +24.0 pct on a $20B raise said to fund the build-out through FY2030; NVDA +10.7, AMD +22.0 pct (wiki/synthesis.md Section 1 and Wire 1)."
+        ],
+        "risks": [
+          "Core PCE Wed at +0.3 pct or 3.4 pct y/y puts the 10Y over 5.00 pct and hits the widest stops, XLK 12.0 pct away (wiki/synthesis.md Section 8).",
+          "XLK back under $160.69 is a failed breakout; Commerce's 47-entity blacklist and unsized NVDA fines; Micron trimmed 2027-28 demand (wiki/synthesis.md Section 1, 5 and 7.C).",
+          "Data quality: PLTR +42.35 pct and RGTI +84.5 pct flagged in the month window (staged data_quality)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/tech.md",
+            "source_file_sha": "ecd6ff26954043444569f6b1272a955e4c22da92",
+            "lead_summary": "XLK rose 7.82% to $168.27, its best week since May. It did not start that way: Monday and Tuesday fell to $152.00, and Nvidia closed Tuesday at $119.22, its lowest close on the 52-week bars. Then Xi said Trump told him at the G20 that the U.S. could export more chips to China (Korea Times, Boston Globe), and the fund rose +3.0% Wednesday and +5.7% Thursday, the best day since Nov 23. Thursday closed at the top of its range on volume over the 20-day: Marky's three conditions, all met. Oracle beat Monday night; Micron beat Thursday night and still fell 6.2% Friday on its outlook. Nine of the top ten rose; only Apple did not.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLK"
+            ]
+          },
+          {
+            "source_path": "wiki/semiconductors.md",
+            "source_file_sha": "419077d36e3a8a8dc8c867af5291ac030ce16a04",
+            "lead_summary": "Semiconductors are the new oil. Every AI model, every data center, every autonomous car runs on silicon. When the chip cycle turns, the world feels it.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving SMH"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    },
+    "Utilities": {
+      "as_of_date": "2026-12-18",
+      "data_quality": {
+        "status": "pass",
+        "missing_tickers": [],
+        "stale_tickers": [],
+        "anomalies": [],
+        "coverage_notes": []
+      },
+      "provenance": {
+        "price_panel_weeks": 124,
+        "adjustment_basis": "total_return",
+        "computed_components": [
+          "breadth",
+          "relative_momentum",
+          "volume_confirmation"
+        ],
+        "judgment_components": [
+          "regime_fit",
+          "macro_catalyst"
+        ],
+        "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+      },
+      "day": {
+        "components": {
+          "breadth": null,
+          "relative_momentum": null,
+          "volume_confirmation": null,
+          "regime_fit": null,
+          "macro_catalyst": null
+        },
+        "risk_penalty": 0.0,
+        "metrics": {},
+        "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+        "why": [],
+        "risks": []
+      },
+      "week": {
+        "components": {
+          "breadth": 80.0,
+          "relative_momentum": 90.0,
+          "volume_confirmation": 93.4,
+          "regime_fit": 38,
+          "macro_catalyst": 38
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 80.0,
+          "median_return_pct": 2.997,
+          "equal_weight_return_pct": 6.953,
+          "sector_return_vs_spy_pct": 3.819,
+          "sector_rank_among_eleven": 2,
+          "up_volume_share_pct": 93.4,
+          "top_two_contribution_pct": 54.7,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-12-11",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "CEG +21.1 and VST +11.5 pct, back over or near their 200-days, carried the fund (wiki/synthesis.md Wire 1).",
+          "XLU $42.97, seven cents under its $43.04 starter line (wiki/synthesis.md Section 5).",
+          "The fund rose 2.8 pct while its regulated core fell (SO, DUK, ED, WEC) (wiki/synthesis.md Section 7.B.1 and Wire 2)."
+        ],
+        "risks": [
+          "No contract behind CEG's move; carry gap -220bp; Williams makes AI spending a reason for higher rates (wiki/synthesis.md Section 1, 3 and 7.B.2).",
+          "A 10Y weekly close over 5.00 pct (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "month": {
+        "components": {
+          "breadth": 60.0,
+          "relative_momentum": 70.0,
+          "volume_confirmation": 52.9,
+          "regime_fit": 38,
+          "macro_catalyst": 40
+        },
+        "risk_penalty": 0.0,
+        "metrics": {
+          "positive_return_breadth_pct": 60.0,
+          "median_return_pct": 2.656,
+          "equal_weight_return_pct": 5.067,
+          "sector_return_vs_spy_pct": -0.38,
+          "sector_rank_among_eleven": 4,
+          "up_volume_share_pct": 52.9,
+          "top_two_contribution_pct": 55.5,
+          "constituents_used": 10,
+          "constituents_expected": 10,
+          "coverage_pct": 100.0,
+          "window_from": "2026-11-20",
+          "window_to": "2026-12-18"
+        },
+        "why": [
+          "CEG +21.1 and VST +11.5 pct, back over or near their 200-days, carried the fund (wiki/synthesis.md Wire 1).",
+          "XLU $42.97, seven cents under its $43.04 starter line (wiki/synthesis.md Section 5).",
+          "The fund rose 2.8 pct while its regulated core fell (SO, DUK, ED, WEC) (wiki/synthesis.md Section 7.B.1 and Wire 2)."
+        ],
+        "risks": [
+          "No contract behind CEG's move; carry gap -220bp; Williams makes AI spending a reason for higher rates (wiki/synthesis.md Section 1, 3 and 7.B.2).",
+          "A 10Y weekly close over 5.00 pct (wiki/synthesis.md Section 5)."
+        ]
+      },
+      "evidence": {
+        "available": true,
+        "snapshot": "2026-12-21",
+        "extracts": [
+          {
+            "source_path": "wiki/utilities.md",
+            "source_file_sha": "e73e51ba5a96d60aa7801598b3bf7323aa86ea87",
+            "lead_summary": "XLU got back 2.8% to $42.97, less than half of last week's 5.9% loss, and it lagged the index again: SPY rose 3.5%. The bounce was not in the bond proxies. The 10-year rose 10 basis points to 4.98%, and SO, DUK, ED and WEC all fell. It was in the AI-power names: CEG +21.1%, its second-best week in two years of bars, on a Morgan Stanley target raise and Thursday's chip rally. PG&E +8.3% and Edison +5.1% with no court ruling; the California liability fight is waiting on the new legislative session. The fund closed seven cents under its 50-day. Marky stays flat.",
+            "sections": [
+              "ETF SNAPSHOT",
+              "TOP HOLDINGS & MOMENTUM",
+              "SMALL/MID-CAP WATCH",
+              "TECHNICAL LEVELS",
+              "MACRO OVERLAY",
+              "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLU"
+            ]
+          }
+        ]
+      },
+      "research_snapshot": {
+        "as_of": "2026-12-21",
+        "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+        "provenance_verified": true
+      }
+    }
+  }
+}
