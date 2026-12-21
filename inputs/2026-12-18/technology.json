@@ -1,0 +1,157 @@
+{
+  "sector": "Technology",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [
+      {
+        "horizon": "month",
+        "ticker": "PLTR",
+        "return_pct": 42.35,
+        "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+      },
+      {
+        "horizon": "month",
+        "ticker": "RGTI",
+        "return_pct": 84.5,
+        "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+      }
+    ],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 100.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 40,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 11.989,
+      "equal_weight_return_pct": 13.869,
+      "sector_return_vs_spy_pct": 10.735,
+      "sector_rank_among_eleven": 1,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 37.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "Only SMH (+10.21 pct) and XLK (+7.82 pct) beat SPY in a nine-of-twelve up week (wiki/synthesis.md Section 3).",
+      "Marky bought XLK one third at $165.48 on all three conditions and SMH one third at $468.28 on volume (wiki/synthesis.md Section 2).",
+      "ORCL +24.0 pct on a $20B raise said to fund the build-out through FY2030; NVDA +10.7, AMD +22.0 pct (wiki/synthesis.md Section 1 and Wire 1)."
+    ],
+    "risks": [
+      "Core PCE Wed at +0.3 pct or 3.4 pct y/y puts the 10Y over 5.00 pct and hits the widest stops, XLK 12.0 pct away (wiki/synthesis.md Section 8).",
+      "XLK back under $160.69 is a failed breakout; Commerce's 47-entity blacklist and unsized NVDA fines; Micron trimmed 2027-28 demand (wiki/synthesis.md Section 1, 5 and 7.C).",
+      "Data quality: PLTR +42.35 pct and RGTI +84.5 pct flagged in the month window (staged data_quality)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 100.0,
+      "relative_momentum": 100.0,
+      "volume_confirmation": 100.0,
+      "regime_fit": 35,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 100.0,
+      "median_return_pct": 15.247,
+      "equal_weight_return_pct": 24.056,
+      "sector_return_vs_spy_pct": 18.608,
+      "sector_rank_among_eleven": 1,
+      "up_volume_share_pct": 100.0,
+      "top_two_contribution_pct": 52.7,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "Only SMH (+10.21 pct) and XLK (+7.82 pct) beat SPY in a nine-of-twelve up week (wiki/synthesis.md Section 3).",
+      "Marky bought XLK one third at $165.48 on all three conditions and SMH one third at $468.28 on volume (wiki/synthesis.md Section 2).",
+      "ORCL +24.0 pct on a $20B raise said to fund the build-out through FY2030; NVDA +10.7, AMD +22.0 pct (wiki/synthesis.md Section 1 and Wire 1)."
+    ],
+    "risks": [
+      "Core PCE Wed at +0.3 pct or 3.4 pct y/y puts the 10Y over 5.00 pct and hits the widest stops, XLK 12.0 pct away (wiki/synthesis.md Section 8).",
+      "XLK back under $160.69 is a failed breakout; Commerce's 47-entity blacklist and unsized NVDA fines; Micron trimmed 2027-28 demand (wiki/synthesis.md Section 1, 5 and 7.C).",
+      "Data quality: PLTR +42.35 pct and RGTI +84.5 pct flagged in the month window (staged data_quality)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/tech.md",
+        "source_file_sha": "ecd6ff26954043444569f6b1272a955e4c22da92",
+        "lead_summary": "XLK rose 7.82% to $168.27, its best week since May. It did not start that way: Monday and Tuesday fell to $152.00, and Nvidia closed Tuesday at $119.22, its lowest close on the 52-week bars. Then Xi said Trump told him at the G20 that the U.S. could export more chips to China (Korea Times, Boston Globe), and the fund rose +3.0% Wednesday and +5.7% Thursday, the best day since Nov 23. Thursday closed at the top of its range on volume over the 20-day: Marky's three conditions, all met. Oracle beat Monday night; Micron beat Thursday night and still fell 6.2% Friday on its outlook. Nine of the top ten rose; only Apple did not.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLK"
+        ]
+      },
+      {
+        "source_path": "wiki/semiconductors.md",
+        "source_file_sha": "419077d36e3a8a8dc8c867af5291ac030ce16a04",
+        "lead_summary": "Semiconductors are the new oil. Every AI model, every data center, every autonomous car runs on silicon. When the chip cycle turns, the world feels it.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving SMH"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

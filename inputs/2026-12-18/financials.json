@@ -1,0 +1,129 @@
+{
+  "sector": "Financials",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 70.0,
+      "relative_momentum": 60.0,
+      "volume_confirmation": 77.6,
+      "regime_fit": 32,
+      "macro_catalyst": 35
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 70.0,
+      "median_return_pct": 1.521,
+      "equal_weight_return_pct": 1.681,
+      "sector_return_vs_spy_pct": -1.453,
+      "sector_rank_among_eleven": 5,
+      "up_volume_share_pct": 77.6,
+      "top_two_contribution_pct": 47.5,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "XLF core exited at Monday's $53.66 under the 200-day, confirmed Tuesday at $52.81 on 1.8x volume; Friday's reclaim was options-expiry volume (wiki/synthesis.md Section 2 and Wire 6).",
+      "KRE -2.16 pct in a week XLF rose, RSI 23.8; origination depressed with MBA 30Y 7.32 pct (wiki/synthesis.md Section 5 and Wire 2).",
+      "Citi and BAC kept off by the WSJ Russian-scheme account; credit prints unread since Dec 10 (wiki/synthesis.md Section 1 and 7.A)."
+    ],
+    "risks": [
+      "The curve at +17 is 'the shape banks need'; a full-session close over $56.18 re-enters (wiki/synthesis.md Section 5 and 7.B.1).",
+      "Bank earnings Jan 14-15 fall inside the month horizon (wiki/synthesis.md Section 8)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 70.0,
+      "relative_momentum": 20.0,
+      "volume_confirmation": 78.6,
+      "regime_fit": 30,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 70.0,
+      "median_return_pct": 3.491,
+      "equal_weight_return_pct": 2.612,
+      "sector_return_vs_spy_pct": -2.836,
+      "sector_rank_among_eleven": 9,
+      "up_volume_share_pct": 78.6,
+      "top_two_contribution_pct": 44.8,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "XLF core exited at Monday's $53.66 under the 200-day, confirmed Tuesday at $52.81 on 1.8x volume; Friday's reclaim was options-expiry volume (wiki/synthesis.md Section 2 and Wire 6).",
+      "KRE -2.16 pct in a week XLF rose, RSI 23.8; origination depressed with MBA 30Y 7.32 pct (wiki/synthesis.md Section 5 and Wire 2).",
+      "Citi and BAC kept off by the WSJ Russian-scheme account; credit prints unread since Dec 10 (wiki/synthesis.md Section 1 and 7.A)."
+    ],
+    "risks": [
+      "The curve at +17 is 'the shape banks need'; a full-session close over $56.18 re-enters (wiki/synthesis.md Section 5 and 7.B.1).",
+      "Bank earnings Jan 14-15 fall inside the month horizon (wiki/synthesis.md Section 8)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/financials.md",
+        "source_file_sha": "36075e352d2de72762ec78a2d562fb83332e8581",
+        "lead_summary": "XLF rose 1.10% to $54.91, but the week's shape matters more than its number. Monday closed $53.66, under the 200-day; Tuesday closed $52.81 \u2014 the lowest close since June 11, at the day's low, on 79.9M shares, the heaviest volume of the week. That took Marky's core out. Then Thursday's broad rally lifted the big banks (MarketWatch) and the fund closed back over its 200D Friday. KRE fell 2.16% to $61.19 after a $60.24 Tuesday close, its lowest in more than a year. The curve steepened a little \u2014 2s10s +17bp from +14 \u2014 on a rising long end. Thirteen of seventeen large names rose; the regionals did not.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLF"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

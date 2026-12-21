@@ -1,0 +1,129 @@
+{
+  "sector": "Communication Services",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 30.0,
+      "relative_momentum": 0.0,
+      "volume_confirmation": 25.7,
+      "regime_fit": 45,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 30.0,
+      "median_return_pct": -2.187,
+      "equal_weight_return_pct": -0.711,
+      "sector_return_vs_spy_pct": -3.845,
+      "sector_rank_among_eleven": 11,
+      "up_volume_share_pct": 25.7,
+      "top_two_contribution_pct": 46.1,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "XLC is Marky's only full-size long, avg $110.52, close $113.99, target $119.00 (wiki/synthesis.md Section 2 and 5).",
+      "Cecil's Comcast starter filled at $25.54 (7.5x, 5.2 pct yield), now +4.2 pct; TMUS +12.6 pct, VZ +20.3 pct in his book (wiki/synthesis.md Section 1).",
+      "Meta +3.7 pct and AppLovin +9.6 pct despite softer ad-budget surveys (wiki/synthesis.md Wire 5)."
+    ],
+    "risks": [
+      "GOOGL losing its $262.57 closing low is XLC's bear case; it is still under its 50-day ($297.30) (wiki/synthesis.md Section 5).",
+      "WFA: 37 pct of multinationals plan bigger 2027 media budgets, from 46 pct; NFLX half -13.5 pct (wiki/synthesis.md Section 1 and Wire 5)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 90.0,
+      "relative_momentum": 80.0,
+      "volume_confirmation": 91.8,
+      "regime_fit": 42,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 90.0,
+      "median_return_pct": 8.447,
+      "equal_weight_return_pct": 9.568,
+      "sector_return_vs_spy_pct": 4.12,
+      "sector_rank_among_eleven": 3,
+      "up_volume_share_pct": 91.8,
+      "top_two_contribution_pct": 55.4,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "XLC is Marky's only full-size long, avg $110.52, close $113.99, target $119.00 (wiki/synthesis.md Section 2 and 5).",
+      "Cecil's Comcast starter filled at $25.54 (7.5x, 5.2 pct yield), now +4.2 pct; TMUS +12.6 pct, VZ +20.3 pct in his book (wiki/synthesis.md Section 1).",
+      "Meta +3.7 pct and AppLovin +9.6 pct despite softer ad-budget surveys (wiki/synthesis.md Wire 5)."
+    ],
+    "risks": [
+      "GOOGL losing its $262.57 closing low is XLC's bear case; it is still under its 50-day ($297.30) (wiki/synthesis.md Section 5).",
+      "WFA: 37 pct of multinationals plan bigger 2027 media budgets, from 46 pct; NFLX half -13.5 pct (wiki/synthesis.md Section 1 and Wire 5)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/communication-services.md",
+        "source_file_sha": "815403bf7398df4add42bc0e988ab1cbc42ca645",
+        "lead_summary": "XLC rose 2.7% to $113.99, its highest close since Sep 24, and for the first time in seven weeks it trailed the index: SPY +3.5%. This week Alphabet carried it. GOOGL made a 52-week closing low Tuesday, then rallied 7.6% in three sessions to finish +5.1%. AppLovin +9.6%, Meta +3.7%, and all three carriers +4% to +5% on huge Friday volume. Take-Two took it back: -9.4% Monday after a report on GTA VI's online timing, -9.5% on the week. The fund's weekly close over $112.21 is the one Marky asked for. No platform print, no ruling, no announced budget cut.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLC"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

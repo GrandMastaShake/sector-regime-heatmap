@@ -1,0 +1,129 @@
+{
+  "sector": "Real Estate",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 44.4,
+      "relative_momentum": 50.0,
+      "volume_confirmation": 39.9,
+      "regime_fit": 42,
+      "macro_catalyst": 38
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 44.4,
+      "median_return_pct": -1.106,
+      "equal_weight_return_pct": 0.784,
+      "sector_return_vs_spy_pct": -2.349,
+      "sector_rank_among_eleven": 6,
+      "up_volume_share_pct": 39.9,
+      "top_two_contribution_pct": 49.2,
+      "constituents_used": 9,
+      "constituents_expected": 9,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "XLRE long from $43.46, close $44.30, normal size on a short leash (wiki/synthesis.md Section 2 and 5).",
+      "Prologis back over its 50-day at $128.86, Cecil's only add on the Grid (wiki/synthesis.md Section 1).",
+      "EQIX +7.0 and DLR +7.1 pct on the AI funding chain (wiki/synthesis.md Wire 1)."
+    ],
+    "risks": [
+      "The 10Y is 2.1bp under 5.00 pct with core PCE Wed; a Friday close over 5 pct means half size (wiki/synthesis.md Section 5 and 8).",
+      "Bond proxies fell (Realty Income, Simon, Public Storage; Safehold a two-year low); the housing flag was raised while the page never mentions starts; the AI bid is 'the tape, not a deal' (wiki/synthesis.md Wire 2 and 7.B.2, 7.B.4). Breadth computed on 9 names."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 66.7,
+      "relative_momentum": 30.0,
+      "volume_confirmation": 59.2,
+      "regime_fit": 42,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 66.7,
+      "median_return_pct": 2.011,
+      "equal_weight_return_pct": 2.753,
+      "sector_return_vs_spy_pct": -2.695,
+      "sector_rank_among_eleven": 8,
+      "up_volume_share_pct": 59.2,
+      "top_two_contribution_pct": 48.6,
+      "constituents_used": 9,
+      "constituents_expected": 9,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "XLRE long from $43.46, close $44.30, normal size on a short leash (wiki/synthesis.md Section 2 and 5).",
+      "Prologis back over its 50-day at $128.86, Cecil's only add on the Grid (wiki/synthesis.md Section 1).",
+      "EQIX +7.0 and DLR +7.1 pct on the AI funding chain (wiki/synthesis.md Wire 1)."
+    ],
+    "risks": [
+      "The 10Y is 2.1bp under 5.00 pct with core PCE Wed; a Friday close over 5 pct means half size (wiki/synthesis.md Section 5 and 8).",
+      "Bond proxies fell (Realty Income, Simon, Public Storage; Safehold a two-year low); the housing flag was raised while the page never mentions starts; the AI bid is 'the tape, not a deal' (wiki/synthesis.md Wire 2 and 7.B.2, 7.B.4). Breadth computed on 9 names."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/real-estate.md",
+        "source_file_sha": "a5a50b9c115a337d2b71700b771c7329c254fb16",
+        "lead_summary": "The 10-year rose ten basis points to 4.98% and the fund rose anyway, 1.7% to $44.30, its highest close since Dec 4. The data centers and towers did it: Equinix and Digital Realty up 7%, American Tower at a 52-week closing high. My condition held on Friday, a 10-year under 5% with the fund over its 200-day, so I stay at normal size. But two basis points is not much room, and a Fed president said Friday that rates likely have to go higher.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLRE (week ending 2026-12-18)"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

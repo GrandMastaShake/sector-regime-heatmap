@@ -1,0 +1,134 @@
+{
+  "sector": "Healthcare",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "warn",
+    "missing_tickers": [
+      "BLFS"
+    ],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": [
+      "week: 9 of 10",
+      "month: 9 of 10"
+    ]
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 55.6,
+      "relative_momentum": 30.0,
+      "volume_confirmation": 55.8,
+      "regime_fit": 38,
+      "macro_catalyst": 38
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 55.6,
+      "median_return_pct": 0.687,
+      "equal_weight_return_pct": 0.439,
+      "sector_return_vs_spy_pct": -2.694,
+      "sector_rank_among_eleven": 8,
+      "up_volume_share_pct": 55.8,
+      "top_two_contribution_pct": 39.5,
+      "constituents_used": 9,
+      "constituents_expected": 10,
+      "coverage_pct": 90.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "Healthcare trailed SPY by 4.3 points and every defensive Marky position is flat (wiki/synthesis.md Section 2 and 4).",
+      "Pfizer put a $5B patent cliff in its 2027 guide (-7.3 pct); Bristol lost milvexian (-8.2 pct); UNH -14.7, ELV -11.7 pct in Cecil's book (wiki/synthesis.md Section 1).",
+      "LLY down five straight days after Novo's Glemway approval (wiki/synthesis.md Section 5)."
+    ],
+    "risks": [
+      "Two closes over $181.40 re-open a half; the 200-day $162.50 is far below (wiki/synthesis.md Section 5).",
+      "UNH opens the season Jan 12, inside the month horizon (wiki/synthesis.md Section 8). Breadth computed on 9 names (staged data_quality)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 66.7,
+      "relative_momentum": 10.0,
+      "volume_confirmation": 42.8,
+      "regime_fit": 40,
+      "macro_catalyst": 42
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 66.7,
+      "median_return_pct": 2.186,
+      "equal_weight_return_pct": 1.678,
+      "sector_return_vs_spy_pct": -3.77,
+      "sector_rank_among_eleven": 10,
+      "up_volume_share_pct": 42.8,
+      "top_two_contribution_pct": 41.7,
+      "constituents_used": 9,
+      "constituents_expected": 10,
+      "coverage_pct": 90.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "Healthcare trailed SPY by 4.3 points and every defensive Marky position is flat (wiki/synthesis.md Section 2 and 4).",
+      "Pfizer put a $5B patent cliff in its 2027 guide (-7.3 pct); Bristol lost milvexian (-8.2 pct); UNH -14.7, ELV -11.7 pct in Cecil's book (wiki/synthesis.md Section 1).",
+      "LLY down five straight days after Novo's Glemway approval (wiki/synthesis.md Section 5)."
+    ],
+    "risks": [
+      "Two closes over $181.40 re-open a half; the 200-day $162.50 is far below (wiki/synthesis.md Section 5).",
+      "UNH opens the season Jan 12, inside the month horizon (wiki/synthesis.md Section 8). Breadth computed on 9 names (staged data_quality)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/healthcare.md",
+        "source_file_sha": "a5134f5819680b44dd84fc167c62a032ad05ae9d",
+        "lead_summary": "XLV fell 0.79% to $178.04 in a week SPY rose 3.47%: a 4.3-point lag, the second straight week the shelter did not shelter. Monday's news set the tone. Bristol Myers and J&J's blood thinner milvexian missed its primary goal in a Phase 3 stroke-prevention study (WSJ, Proactive) and BMY fell 8.4%, its worst day in nearly eight years (Stocktwits). Pfizer guided 2027 revenue and earnings lower on a $5B patent hit and fell 7.3% for the week. Novo Nordisk's new weight-loss shot won FDA approval Thursday (WSJ), and Lilly fell all five days. Tuesday's $175.89 close broke the November shelf at $177.07 on volume, the lowest close since Oct 19. UnitedHealth set a 2027 profit floor above estimates (Reuters). The tools names rallied: TMO +6.2%.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLV"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

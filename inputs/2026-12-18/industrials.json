@@ -1,0 +1,138 @@
+{
+  "sector": "Industrials",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [
+      {
+        "horizon": "month",
+        "ticker": "MOD",
+        "return_pct": 102.13,
+        "reason": "weekly move beyond 40.0 pct; check for an unhandled corporate action"
+      }
+    ],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 40.0,
+      "relative_momentum": 70.0,
+      "volume_confirmation": 90.3,
+      "regime_fit": 38,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 40.0,
+      "median_return_pct": -0.255,
+      "equal_weight_return_pct": 2.065,
+      "sector_return_vs_spy_pct": -1.069,
+      "sector_rank_among_eleven": 4,
+      "up_volume_share_pct": 90.3,
+      "top_two_contribution_pct": 47.7,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "GE Vernova doubled its dividend (+19.4 pct), Barclays upgraded Caterpillar (+7.8 pct), ETN +4.7 pct (wiki/synthesis.md Wire 1).",
+      "Industrials' Ophelia lifts machinery to neutral on Barclays and Philly's capex index (wiki/synthesis.md Section 4).",
+      "XLI one third from $162.47; two closes over $166.44 add the second (wiki/synthesis.md Section 2 and 5)."
+    ],
+    "risks": [
+      "The calendar keeps cyclicals lean: Philly 2.3, production -0.1 pct; 'a doubled dividend is not a financed data center' (wiki/synthesis.md Section 4 and 7.B.5).",
+      "Hormuz fuel costs for airlines and transports (wiki/synthesis.md Wire 3); a close under $162 on volume.",
+      "Data quality: MOD +102.13 pct in the month window with no corporate action on file drives the computed components (staged data_quality)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 90.0,
+      "relative_momentum": 90.0,
+      "volume_confirmation": 95.1,
+      "regime_fit": 35,
+      "macro_catalyst": 38
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 90.0,
+      "median_return_pct": 8.672,
+      "equal_weight_return_pct": 19.735,
+      "sector_return_vs_spy_pct": 14.287,
+      "sector_rank_among_eleven": 2,
+      "up_volume_share_pct": 95.1,
+      "top_two_contribution_pct": 66.6,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "GE Vernova doubled its dividend (+19.4 pct), Barclays upgraded Caterpillar (+7.8 pct), ETN +4.7 pct (wiki/synthesis.md Wire 1).",
+      "Industrials' Ophelia lifts machinery to neutral on Barclays and Philly's capex index (wiki/synthesis.md Section 4).",
+      "XLI one third from $162.47; two closes over $166.44 add the second (wiki/synthesis.md Section 2 and 5)."
+    ],
+    "risks": [
+      "The calendar keeps cyclicals lean: Philly 2.3, production -0.1 pct; 'a doubled dividend is not a financed data center' (wiki/synthesis.md Section 4 and 7.B.5).",
+      "Hormuz fuel costs for airlines and transports (wiki/synthesis.md Wire 3); a close under $162 on volume.",
+      "Data quality: MOD +102.13 pct in the month window with no corporate action on file drives the computed components (staged data_quality)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/industrials.md",
+        "source_file_sha": "21d24694df3eef1ed6cb67b34e550e3a08d0a32e",
+        "lead_summary": "Last week's AI sell-off reversed in the same names. XLI rose 1.50% to $165.98, but only after a Tuesday close of $159.19, its lowest since Nov 20. GE Vernova rose 19.4% after doubling its dividend and naming its CEO chair (InvestorsHub), and IBD wrote that AI infrastructure stocks were powering up again Wednesday; Barclays \u2014 last week's backlog worrier \u2014 upgraded Caterpillar on a broadening machinery cycle (Investing.com), and CAT rose 7.8%. The leadership was narrow: six of eighteen tracked large names rose. Boeing fell 5.4% Monday when a GE9X engine fix for the 777X failed testing (WSJ). A fourteenth straight Friday under the 200D.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH (Sub-$5B)",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLI"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

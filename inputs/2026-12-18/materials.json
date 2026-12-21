@@ -1,0 +1,129 @@
+{
+  "sector": "Materials",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 20.0,
+      "relative_momentum": 20.0,
+      "volume_confirmation": 15.0,
+      "regime_fit": 25,
+      "macro_catalyst": 30
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 20.0,
+      "median_return_pct": -1.113,
+      "equal_weight_return_pct": -0.583,
+      "sector_return_vs_spy_pct": -3.716,
+      "sector_rank_among_eleven": 9,
+      "up_volume_share_pct": 15.0,
+      "top_two_contribution_pct": 42.2,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "DXY 106.29, a 52-week closing high of 106.62 Wednesday, keeps the new-commodity-long restriction on; copper made a one-year closing low (macro/facts.json; wiki/synthesis.md Wire 4).",
+      "Housing-linked names fell: CRH -5.1, Vulcan -4.1, PPG -3.8, Sherwin -3.2 pct (wiki/synthesis.md Wire 2).",
+      "Materials -1.81 pct, the worst of twelve funds (wiki/synthesis.md Section 3)."
+    ],
+    "risks": [
+      "Nucor guided up 16 pct and Cliffs rose 14.3 pct -- the steel story the rule forbids (wiki/synthesis.md Wire 4).",
+      "A dollar reversal or a close over $50.79 (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 80.0,
+      "relative_momentum": 50.0,
+      "volume_confirmation": 90.3,
+      "regime_fit": 25,
+      "macro_catalyst": 30
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 80.0,
+      "median_return_pct": 2.95,
+      "equal_weight_return_pct": 4.603,
+      "sector_return_vs_spy_pct": -0.845,
+      "sector_rank_among_eleven": 6,
+      "up_volume_share_pct": 90.3,
+      "top_two_contribution_pct": 41.6,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "DXY 106.29, a 52-week closing high of 106.62 Wednesday, keeps the new-commodity-long restriction on; copper made a one-year closing low (macro/facts.json; wiki/synthesis.md Wire 4).",
+      "Housing-linked names fell: CRH -5.1, Vulcan -4.1, PPG -3.8, Sherwin -3.2 pct (wiki/synthesis.md Wire 2).",
+      "Materials -1.81 pct, the worst of twelve funds (wiki/synthesis.md Section 3)."
+    ],
+    "risks": [
+      "Nucor guided up 16 pct and Cliffs rose 14.3 pct -- the steel story the rule forbids (wiki/synthesis.md Wire 4).",
+      "A dollar reversal or a close over $50.79 (wiki/synthesis.md Section 5)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/materials.md",
+        "source_file_sha": "0aee884548c398b3c5cf51921be6918ccca40677",
+        "lead_summary": "The market had its best three days since April 2025 and XLB still fell 1.8%, to $48.96. Wednesday's $47.94 was its lowest close since March 23, under the November low. Steel was the exception: Nucor guided the quarter well above its October outlook and Goldman upgraded Cliffs. The dollar made another 52-week closing high Wednesday, at 106.62. The restriction on new commodity longs stays ON. Natural gas gave back last week's gain and then some.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLB (week ending 2026-12-18)"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "sector": "Consumer Staples",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 30.0,
+      "relative_momentum": 10.0,
+      "volume_confirmation": 30.8,
+      "regime_fit": 38,
+      "macro_catalyst": 35
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 30.0,
+      "median_return_pct": -0.652,
+      "equal_weight_return_pct": -0.59,
+      "sector_return_vs_spy_pct": -3.723,
+      "sector_rank_among_eleven": 10,
+      "up_volume_share_pct": 30.8,
+      "top_two_contribution_pct": 52.4,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "Staples trailed SPY by 3.3 points; XLP half stopped Monday at $89.05 (wiki/synthesis.md Section 2 and 4).",
+      "Carry gap widened to -257bp vs the 10Y at 4.979 pct (wiki/synthesis.md Section 1).",
+      "Food makers broke: GIS sales miss, Campbell's -8.9, Hershey -6.1 pct; Hormuz brings freight and input-cost relief to an end (wiki/synthesis.md Wire 3 and 5)."
+    ],
+    "risks": [
+      "A cool core PCE and a broadening rally: XLP 45 cents under its $89.59 line; GIS 9.8x with a 7.9 pct yield (wiki/synthesis.md Section 4 and 5).",
+      "XLP correlation 0.146 -- a defensive bid could return if the chip squeeze fails (wiki/synthesis.md Section 2)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 10.0,
+      "relative_momentum": 0.0,
+      "volume_confirmation": 12.7,
+      "regime_fit": 38,
+      "macro_catalyst": 35
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 10.0,
+      "median_return_pct": -4.266,
+      "equal_weight_return_pct": -3.913,
+      "sector_return_vs_spy_pct": -9.361,
+      "sector_rank_among_eleven": 11,
+      "up_volume_share_pct": 12.7,
+      "top_two_contribution_pct": 37.5,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "Staples trailed SPY by 3.3 points; XLP half stopped Monday at $89.05 (wiki/synthesis.md Section 2 and 4).",
+      "Carry gap widened to -257bp vs the 10Y at 4.979 pct (wiki/synthesis.md Section 1).",
+      "Food makers broke: GIS sales miss, Campbell's -8.9, Hershey -6.1 pct; Hormuz brings freight and input-cost relief to an end (wiki/synthesis.md Wire 3 and 5)."
+    ],
+    "risks": [
+      "A cool core PCE and a broadening rally: XLP 45 cents under its $89.59 line; GIS 9.8x with a 7.9 pct yield (wiki/synthesis.md Section 4 and 5).",
+      "XLP correlation 0.146 -- a defensive bid could return if the chip squeeze fails (wiki/synthesis.md Section 2)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/consumer-staples.md",
+        "source_file_sha": "7e311d2aefde950ab5d186d82c32fdf0eb23238b",
+        "lead_summary": "The market had its best three days since April 2025 and XLP finished down 14 cents at $89.14. Monday's close was four cents under the 50-day, which ended Marky's half from $81.70 with seven dollars in it. General Mills beat on tax and missed on sales and is at a 52-week low with a 7.9% yield. That's my kind of trouble. Elliott is pushing PepsiCo, and it was the best of the big names.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLP (week ending 2026-12-18)"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}

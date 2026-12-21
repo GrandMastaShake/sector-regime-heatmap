@@ -1,0 +1,129 @@
+{
+  "sector": "Energy",
+  "as_of_date": "2026-12-18",
+  "data_quality": {
+    "status": "pass",
+    "missing_tickers": [],
+    "stale_tickers": [],
+    "anomalies": [],
+    "coverage_notes": []
+  },
+  "provenance": {
+    "price_panel_weeks": 124,
+    "adjustment_basis": "total_return",
+    "computed_components": [
+      "breadth",
+      "relative_momentum",
+      "volume_confirmation"
+    ],
+    "judgment_components": [
+      "regime_fit",
+      "macro_catalyst"
+    ],
+    "note": "Arithmetic components are derived from the price panel. Judgment components are null and must be supplied with sourced reasoning before this file can be scored."
+  },
+  "day": {
+    "components": {
+      "breadth": null,
+      "relative_momentum": null,
+      "volume_confirmation": null,
+      "regime_fit": null,
+      "macro_catalyst": null
+    },
+    "risk_penalty": 0.0,
+    "metrics": {},
+    "unavailable": "The day horizon needs daily bars; the upstream feed commits Friday closes only.",
+    "why": [],
+    "risks": []
+  },
+  "week": {
+    "components": {
+      "breadth": 90.0,
+      "relative_momentum": 80.0,
+      "volume_confirmation": 73.9,
+      "regime_fit": 42,
+      "macro_catalyst": 45
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 90.0,
+      "median_return_pct": 2.517,
+      "equal_weight_return_pct": 3.323,
+      "sector_return_vs_spy_pct": 0.19,
+      "sector_rank_among_eleven": 3,
+      "up_volume_share_pct": 73.9,
+      "top_two_contribution_pct": 40.7,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-12-11",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "WTI $81.25 (CLF27), +5.2 pct on reported Iranian attacks on Hormuz shipping (macro/facts.json; wiki/synthesis.md Wire 3).",
+      "XLE +2.09 pct, back over its 200-day ($59.89) by 16 cents; Marky took a half at $60.05 (wiki/synthesis.md Section 2 and 5).",
+      "Refiners and pipelines led: VLO +7.5, WMB +5.1 pct (wiki/synthesis.md Wire 3)."
+    ],
+    "risks": [
+      "No primary-wire vessel count; the premium left and returned within two weeks; gold -1.7 pct and natural gas about -10 pct did not believe it (wiki/synthesis.md Section 3 and Wire 3).",
+      "Canary reads XLE 25 cents under its 200-day on unadjusted bars; a close under $58.75 stops the half (wiki/synthesis.md Section 5 and 7.C)."
+    ]
+  },
+  "month": {
+    "components": {
+      "breadth": 60.0,
+      "relative_momentum": 40.0,
+      "volume_confirmation": 48.1,
+      "regime_fit": 35,
+      "macro_catalyst": 40
+    },
+    "risk_penalty": 0.0,
+    "metrics": {
+      "positive_return_breadth_pct": 60.0,
+      "median_return_pct": 2.437,
+      "equal_weight_return_pct": 3.524,
+      "sector_return_vs_spy_pct": -1.924,
+      "sector_rank_among_eleven": 7,
+      "up_volume_share_pct": 48.1,
+      "top_two_contribution_pct": 45.5,
+      "constituents_used": 10,
+      "constituents_expected": 10,
+      "coverage_pct": 100.0,
+      "window_from": "2026-11-20",
+      "window_to": "2026-12-18"
+    },
+    "why": [
+      "WTI $81.25 (CLF27), +5.2 pct on reported Iranian attacks on Hormuz shipping (macro/facts.json; wiki/synthesis.md Wire 3).",
+      "XLE +2.09 pct, back over its 200-day ($59.89) by 16 cents; Marky took a half at $60.05 (wiki/synthesis.md Section 2 and 5).",
+      "Refiners and pipelines led: VLO +7.5, WMB +5.1 pct (wiki/synthesis.md Wire 3)."
+    ],
+    "risks": [
+      "No primary-wire vessel count; the premium left and returned within two weeks; gold -1.7 pct and natural gas about -10 pct did not believe it (wiki/synthesis.md Section 3 and Wire 3).",
+      "Canary reads XLE 25 cents under its 200-day on unadjusted bars; a close under $58.75 stops the half (wiki/synthesis.md Section 5 and 7.C)."
+    ]
+  },
+  "evidence": {
+    "available": true,
+    "snapshot": "2026-12-21",
+    "extracts": [
+      {
+        "source_path": "wiki/energy.md",
+        "source_file_sha": "4b1443f830ac4155ca35bac5958ecbcc79ba7241",
+        "lead_summary": "The premium that left last Friday came back by this Friday. Crude made a four-month low Tuesday, then Iran stepped up attacks on shipping in and around Hormuz (The National, FinScans, Dec 18; the IRGC itself claimed hits on tankers) and February Brent ran from $83.17 to **$90.48** Fri evening. January WTI settled **$77.20** last Friday (market_state.json) and reads **$81.60** tonight: about **+$4.40**, provisional, short of the $5 line. XLE rose 2.1% to $60.05 and closed back over its 200-day by 16 cents, on 50.2M shares on quad-witching Friday. All thirteen large caps rose. Trigger met on the reported escalation; not on the XLE move or WTI.",
+        "sections": [
+          "ETF SNAPSHOT",
+          "TOP HOLDINGS & MOMENTUM",
+          "SMALL/MID-CAP WATCH",
+          "TECHNICAL LEVELS",
+          "MACRO OVERLAY",
+          "THE WEEKLY NARRATIVE \u2014 What's Actually Moving XLE"
+        ]
+      }
+    ]
+  },
+  "research_snapshot": {
+    "as_of": "2026-12-21",
+    "source_commit_sha": "c4de7e337fd7fdebadc1c77427c7ecac2dbe7959",
+    "provenance_verified": true
+  }
+}
