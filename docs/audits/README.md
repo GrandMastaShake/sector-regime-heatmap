@@ -73,3 +73,4 @@ failed.
 | 2026-12-19 | 2026-12-11 | 332/338 | 8.5 (across both weeks) | -9.41% (ALERT; 0.65% above trigger, which fired 2026-11-20) | 9/0 | 1 (evaluation coverage); WARN no daily tape for 2026-12-17 |
 | 2026-12-20 | 2026-12-18 | 332/338 | 5.5 (across both weeks) | -6.57% (ALERT; 3.81% above trigger, which fired 2026-11-20) | 9/0 | 1 (evaluation coverage); WARN no daily tape for 2026-12-17 |
 | 2026-12-21 | 2026-12-18 | 332/338 | 5.5 (across both weeks) | -6.57% (ALERT; 3.81% above trigger, which fired 2026-11-20) | 9/0 | 1 (evaluation coverage); WARN no daily tape for 2026-12-17 |
+| 2026-12-22 | 2026-12-18 | 332/338 | 5.5 (across both weeks) | -6.57% (ALERT; 3.81% above trigger, which fired 2026-11-20) | 10/7 | 0; WARN evaluation coverage (2 held, 0/40 error_labels); WARN no daily tape for 2026-12-17 |
