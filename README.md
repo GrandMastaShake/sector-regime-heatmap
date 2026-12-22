@@ -199,44 +199,44 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-18** -- observation, not a forecast -- `data/tape/2026-12-18.json`
+**As of 2026-12-21** -- observation, not a forecast -- `data/tape/2026-12-21.json`
 
-> 📏 &nbsp;**83 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
+> 📏 &nbsp;**84 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Technology              ·······│███████    +10.73    100%    100%
-Utilities               ·······│██·····     +3.82     80%     93%
-Energy                  ·······│·······     +0.19     90%     74%
-Industrials             ······█│·······     -1.07     40%     90%
-Financials              ······█│·······     -1.45     70%     78%
-Real Estate             ·····██│·······     -2.35     44%     40%
-Consumer Discretionary  ·····██│·······     -2.64     40%     58%
-Healthcare              ·····██│·······     -2.69     56%     56%
-Materials               ·····██│·······     -3.72     20%     15%
-Consumer Staples        ·····██│·······     -3.72     30%     31%
-Communication Services  ····███│·······     -3.85     30%     26%
+Technology              ·······│███████    +11.18    100%    100%
+Utilities               ·······│█······     +1.43     80%     95%
+Energy                  ·······│█······     +0.90    100%    100%
+Financials              ·······│·······     -0.66    100%    100%
+Communication Services  ······█│·······     -0.85     50%     80%
+Industrials             ······█│·······     -1.68     80%     98%
+Healthcare              ······█│·······     -2.25     56%     64%
+Materials               ······█│·······     -2.40     60%     87%
+Real Estate             ····███│·······     -4.11     56%     39%
+Consumer Discretionary  ····███│·······     -5.08     30%     57%
+Consumer Staples        ···████│·······     -6.36     10%     10%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | -1.53% | -2.68 | -2.00% | -5.13 |
+| Gold | `series.GLD` SPDR Gold Shares | -0.81% | -1.37 | -1.21% | -6.10 |
 | US dollar | `fx.DXY` US Dollar Index | missing | missing | missing | missing |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -0.98% | -2.13 | -1.80% | -4.93 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -2.13% | -2.69 | -3.90% | -8.78 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
 
-- **US dollar**: absent from fx at 2026-12-18 (the feed says: DX-Y.NYB: the bar dated 2026-12-18 is a quote until the exchange settlement is loaded, and is not read before 2026-12-19T13:00Z (now 2026-12-19T00:53Z)).
+- **US dollar**: absent from fx at 2026-12-21 (the feed says: DX-Y.NYB: the bar dated 2026-12-21 is a quote until the exchange settlement is loaded, and is not read before 2026-12-22T13:00Z (now 2026-12-22T02:52Z)).
 
 <details>
 <summary><b>Panel warnings (1)</b></summary>
 
-- Technology/week: RGTI moved 28.63 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
+- Technology/week: RGTI moved 28.06 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
 
 </details>
 
