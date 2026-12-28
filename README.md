@@ -4,8 +4,8 @@ An auditable research system for the 11 GICS sectors, in two layers.
 
 **The forecast** scores expected relative opportunity across the week and month
 horizons from five components -- three arithmetic, two judgment. It is manual and
-deliberately slow: 1 of 10 review cycles, and no schedule is enabled until those
-are done.
+deliberately slow: the runbook's 10 manual review cycles are done (see Run status
+below), and no schedule is enabled yet.
 
 **The daily tape** records what actually traded, every session. It computes the
 three arithmetic components over daily bars and shows them against the declared
