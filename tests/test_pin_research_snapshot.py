@@ -144,9 +144,15 @@ def test_manifest_is_ascii_and_lf(tmp_path, upstream):
 def test_stale_sources_travel_with_the_manifest(tmp_path, upstream):
     """Staleness recorded in the file, not just printed to one terminal."""
     out = tmp_path / "out"
+    # The fixture's commits are dated today, so the as-of date must sit well
+    # past STALE_WARN_DAYS from today. A fixed date (it was 2027-01-01) turns
+    # this test red once the calendar gets within a week of it, which is what
+    # failed CI from 2026-12-25.
+    import datetime
+    as_of = (datetime.date.today() + datetime.timedelta(days=90)).isoformat()
     run(["--upstream", str(upstream), "--commit", head(upstream),
-         "--as-of-date", "2027-01-01", "--output-root", str(out)])
-    doc = json.loads((out / "2027-01-01" / "source_file_shas.json")
+         "--as-of-date", as_of, "--output-root", str(out)])
+    doc = json.loads((out / as_of / "source_file_shas.json")
                      .read_text(encoding="utf-8"))
     assert doc["stale_sources"], "every wiki is months old against that date"
     assert all(e["age_days"] > pin.STALE_WARN_DAYS for e in doc["stale_sources"])
