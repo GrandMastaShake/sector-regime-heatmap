@@ -199,44 +199,46 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-21** -- observation, not a forecast -- `data/tape/2026-12-21.json`
+**As of 2026-12-28** -- observation, not a forecast -- `data/tape/2026-12-28.json`
 
-> 📏 &nbsp;**84 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
+> 📏 &nbsp;**87 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
+> 
+> 📅 &nbsp;**More weekdays than sessions.** The 1d window runs from the 2026-12-24 close to the 2026-12-28 close: 2 weekdays, 1 session, so at least 1 weekday in it has no session in the panel. The 5d window runs from the 2026-12-17 close to the 2026-12-28 close: 7 weekdays, 5 sessions, so at least 2 weekdays in it have no session in the panel. A weekday without a session is a market holiday or a session the feed never wrote, and the panel cannot tell which.
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Technology              ·······│███████    +11.18    100%    100%
-Utilities               ·······│█······     +1.43     80%     95%
-Energy                  ·······│█······     +0.90    100%    100%
-Financials              ·······│·······     -0.66    100%    100%
-Communication Services  ······█│·······     -0.85     50%     80%
-Industrials             ······█│·······     -1.68     80%     98%
-Healthcare              ······█│·······     -2.25     56%     64%
-Materials               ······█│·······     -2.40     60%     87%
-Real Estate             ····███│·······     -4.11     56%     39%
-Consumer Discretionary  ····███│·······     -5.08     30%     57%
-Consumer Staples        ···████│·······     -6.36     10%     10%
+Materials               ·······│███████     +2.97    100%    100%
+Communication Services  ·······│██████·     +2.73     90%     99%
+Energy                  ·······│██████·     +2.69     90%     96%
+Financials              ·······│██·····     +1.06    100%    100%
+Industrials             ·······│█······     +0.56     90%     86%
+Real Estate             ·······│·······     +0.00    100%    100%
+Utilities               ······█│·······     -0.33     90%     91%
+Consumer Staples        ····███│·······     -1.40     70%     93%
+Healthcare              ···████│·······     -1.83     67%     52%
+Consumer Discretionary  ·██████│·······     -2.68     60%     70%
+Technology              ███████│·······     -3.00     40%     74%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | -0.81% | -1.37 | -1.21% | -6.10 |
+| Gold | `series.GLD` SPDR Gold Shares | -1.03% | -0.81 | -3.00% | -5.70 |
 | US dollar | `fx.DXY` US Dollar Index | missing | missing | missing | missing |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -2.13% | -2.69 | -3.90% | -8.78 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | -1.92% | -1.69 | +5.55% | +2.84 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
 
-- **US dollar**: absent from fx at 2026-12-21 (the feed says: DX-Y.NYB: the bar dated 2026-12-21 is a quote until the exchange settlement is loaded, and is not read before 2026-12-22T13:00Z (now 2026-12-22T02:52Z)).
+- **US dollar**: absent from fx at 2026-12-28 (the feed says: DX-Y.NYB: the bar dated 2026-12-28 is a quote until the exchange settlement is loaded, and is not read before 2026-12-29T13:00Z (now 2026-12-29T04:00Z)).
 
 <details>
 <summary><b>Panel warnings (1)</b></summary>
 
-- Technology/week: RGTI moved 28.06 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
+- Materials/week: MP moved 26.78 pct -- move beyond 25.0 pct over 5 session(s); check for an unhandled corporate action
 
 </details>
 
