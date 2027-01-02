@@ -199,37 +199,37 @@ not offered, never a zero.
 
 ## 📈 Daily tape
 
-**As of 2026-12-30** -- observation, not a forecast -- `data/tape/2026-12-30.json`
+**As of 2026-12-31** -- observation, not a forecast -- `data/tape/2026-12-31.json`
 
-> 📏 &nbsp;**90 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
+> 📏 &nbsp;**91 sessions** from 2026-08-24 &nbsp;&nbsp;•&nbsp;&nbsp; three arithmetic components over daily bars &nbsp;&nbsp;•&nbsp;&nbsp; no score, no `regime_fit`, no `macro_catalyst`
 > 
-> 📅 &nbsp;**More weekdays than sessions.** The 5d window runs from the 2026-12-22 close to the 2026-12-30 close: 6 weekdays, 5 sessions, so at least 1 weekday in it has no session in the panel. A weekday without a session is a market holiday or a session the feed never wrote, and the panel cannot tell which.
+> 📅 &nbsp;**More weekdays than sessions.** The 5d window runs from the 2026-12-23 close to the 2026-12-31 close: 6 weekdays, 5 sessions, so at least 1 weekday in it has no session in the panel. A weekday without a session is a market holiday or a session the feed never wrote, and the panel cannot tell which.
 > 
 > ⚠️ &nbsp;**No declared regime.** the declared regime label carries no 'archetype N'; refusing to infer one from price action The tape below is arithmetic only.
 
 ```
 SECTOR                     5d vs SPY       EXCESS   BRDTH   UPVOL
 ─────────────────────────────────────────────────────────────────
-Energy                  ·······│██·····     +0.57     70%     86%
-Industrials             ·······│█······     +0.28     70%     88%
-Materials               ······█│·······     -0.17     50%     46%
-Real Estate             ······█│·······     -0.22     44%     35%
-Consumer Staples        ······█│·······     -0.25     60%     70%
-Healthcare              ······█│·······     -0.33     56%     43%
-Technology              ·····██│·······     -0.70     40%     69%
-Financials              ···████│·······     -1.16     50%     20%
-Communication Services  ··█████│·······     -1.46     30%     16%
-Utilities               ·██████│·······     -1.95     30%     38%
-Consumer Discretionary  ███████│·······     -2.18     10%      2%
+Energy                  ·······│███████     +2.24     70%     88%
+Materials               ·······│█████··     +1.46     20%     84%
+Consumer Staples        ·······│██·····     +0.55     20%      4%
+Healthcare              ······█│·······     -0.24     33%     36%
+Technology              ······█│·······     -0.26     30%     11%
+Real Estate             ·····██│·······     -0.73      0%      0%
+Industrials             ····███│·······     -1.11     20%      8%
+Financials              ···████│·······     -1.15     10%      2%
+Communication Services  ···████│·······     -1.36     10%      1%
+Consumer Discretionary  ···████│·······     -1.41     10%      2%
+Utilities               ··█████│·······     -1.72      0%      0%
 ```
 
 **Comparison rows -- not sectors.** Each instrument over the tape's own windows, and against SPY. No breadth, no volume confirmation, no score; never an input to a forecast, a payload or an evaluation.
 
 | Comparison | Reads | 1d | 1d vs SPY | 5d | 5d vs SPY |
 |---|---|---:|---:|---:|---:|
-| Gold | `series.GLD` SPDR Gold Shares | -0.62% | +0.28 | -2.26% | -2.38 |
-| US dollar | `fx.DXY` US Dollar Index | +0.18% | +1.08 | +0.84% | +0.71 |
-| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | +0.66% | +1.57 | +2.45% | +2.33 |
+| Gold | `series.GLD` SPDR Gold Shares | +1.44% | +2.29 | -1.34% | +0.17 |
+| US dollar | `fx.DXY` US Dollar Index | +0.41% | +1.26 | +1.01% | +2.51 |
+| Bitcoin | `series.BTC` Grayscale Bitcoin Mini Trust ETF | +2.02% | +2.87 | +4.27% | +5.77 |
 
 Returns in percent. *vs SPY* is in percentage points, the same subtraction as a sector's EXCESS.
 
